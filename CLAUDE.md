@@ -22,7 +22,7 @@ python -m ruff check .
 python -m ruff format --check .
 python -m mypy earthsciencekit --ignore-missing-imports --follow-imports=silent --check-untyped-defs
 
-# Docs: warnings are errors and all gallery scripts are executed
+# Docs: warnings are errors and new or affected gallery scripts are executed
 cd docs && make html
 make -C docs doctest
 
@@ -48,7 +48,7 @@ CI (`.github/workflows/ci.yml`) runs pytest+coverage on Python 3.10–3.14, the 
 
 **Conventions**: SI units throughout; angles and latitude in radians. Conversions are explicit through `units.convert(value, from_unit, to_unit)`, never implicit. Shared physical constants live in `earthsciencekit.constants`. Runtime formula evaluation and network access are not allowed.
 
-**Docs**: `docs/source/conf.py` owns the `SUBPACKAGES` registry. At `builder-inited` it generates the domain hubs, card grids and nav into `docs/source/_generated/`, and Sphinx-Gallery executes `examples/<domain>/plot_*.py` into `docs/source/api/gallery/<domain>/`. Both output directories are gitignored, and any failing example aborts the build. The handwritten pages are `docs/source/guides/<domain>.rst` (equations, conventions, checks), `docs/source/history/<domain>_breakthroughs.rst`, `docs/source/api/<domain>.rst` and `docs/source/limitations.rst`. Adding a domain means updating `SUBPACKAGES` as well as adding those pages and an examples directory.
+**Docs**: `docs/source/conf.py` owns the `SUBPACKAGES` registry. At `builder-inited` it generates the domain hubs, card grids and nav into `docs/source/_generated/`, and Sphinx-Gallery executes `examples/<domain>/plot_*.py` into `docs/source/api/gallery/<domain>/`, rerunning only new examples and those whose code changed (`docs/gallery_cache.py`). Both output directories are gitignored, and any failing example aborts the build. The handwritten pages are `docs/source/guides/<domain>.rst` (equations, conventions, checks), `docs/source/history/<domain>_breakthroughs.rst`, `docs/source/api/<domain>.rst` and `docs/source/limitations.rst`. Adding a domain means updating `SUBPACKAGES` as well as adding those pages and an examples directory.
 
 ## Contribution expectations (from CONTRIBUTING.md)
 

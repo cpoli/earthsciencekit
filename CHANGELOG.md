@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Building the documentation runs only the new gallery examples and those that ran code
+  changed since; the other plots are reused.
 - Releases (ROADMAP item 1): `CITATION.cff` and the README badge cite the
   0.3.0 version DOI 10.5281/zenodo.23465493; a `zenodo-doi` job in
   `release.yml` records each later release's version DOI automatically;
