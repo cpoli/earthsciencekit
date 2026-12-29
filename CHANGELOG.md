@@ -54,6 +54,9 @@
   17 breakthroughs, from Playfair's accordant junctions (1802) to Lal's
   cosmogenic erosion rates (1991), each with its own executed example.
 - New constant `LAMBDA_BE10`.
+- The documentation homepage declares the site root, not `/index.html`, as
+  its canonical URL, `og:url` and sitemap entry, so search engines can
+  index the address that other sites link to.
 
 ## [0.3.0] - 2026-10-18
 
