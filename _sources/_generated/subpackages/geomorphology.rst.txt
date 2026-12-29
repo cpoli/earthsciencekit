@@ -1,0 +1,28 @@
+earthsciencekit.geomorphology
+=============================
+
+Settling, the Shields threshold, suspension and bedload, hillslope creep and scarps, stream power and river profiles, network scaling, blown sand and cosmogenic erosion rates.
+
+.. grid:: 1 2 3 3
+   :gutter: 2
+
+   .. grid-item-card:: History
+      :link: /history/geomorphology_breakthroughs
+      :link-type: doc
+
+      Foundational ideas linked to the implementation.
+
+   .. grid-item-card:: Examples
+      :link: /api/gallery/geomorphology/index
+      :link-type: doc
+
+      Executed scripts, plots, source and notebook downloads.
+
+   .. grid-item-card:: API reference
+      :link: /api/geomorphology
+      :link-type: doc
+
+      Public classes, functions and result objects.
+
+
+:doc:`Units, assumptions and numerical validation </guides/geomorphology>`.

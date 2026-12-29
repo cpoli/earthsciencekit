@@ -24,9 +24,9 @@
     </style>
   </noscript>
   
-  <!-- Loaded before other Sphinx assets -->
-  <link href="_static/styles/theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
-<link href="_static/styles/pydata-sphinx-theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
+  
+  <link href="_static/styles/theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
+<link href="_static/styles/pydata-sphinx-theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
 
     <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx_autodoc_typehints.css?v=057ac668" />
@@ -36,23 +36,24 @@
     <link rel="stylesheet" type="text/css" href="_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="_static/sg_gallery-rendered-html.css?v=1277b6f3" />
-    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="_static/earthsciencekit.css?v=62935cec" />
   
-  <!-- So that users can add custom icons -->
-  <script defer src="_static/scripts/fontawesome.js?digest=18bd87630a240e9c25be"></script>
-  <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
-<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
+  
+  <script defer src="_static/scripts/fontawesome.js?digest=366ec14ee10bffa6bf17"></script>
+  
+  <link rel=preload as=script href="_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17">
+<link rel=preload as=script href="_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17">
 
     <script src="_static/documentation_options.js?v=f129cdf0"></script>
     <script src="_static/doctools.js?v=fd6eb6e6"></script>
     <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/sg-tags.js?v=d80f6fa4"></script>
     <script src="_static/jupyterlite_sphinx.js?v=96e329c5"></script>
-    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'genindex';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
     <link rel="canonical" href="https://cpoli.github.io/earthsciencekit/genindex.html" />
     <link rel="index" title="Index" href="#" />
     <link rel="search" title="Search" href="search.html" />
@@ -81,7 +82,8 @@
   
   
   
-  <dialog id="pst-search-dialog">
+  
+  <dialog id="pst-search-dialog" tabindex="-1">
     
 <form class="bd-search d-flex align-items-center"
       action="search.html"
@@ -96,7 +98,7 @@
          autocorrect="off"
          autocapitalize="off"
          spellcheck="false"/>
-  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+  <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
 </form>
   </dialog>
 
@@ -107,7 +109,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -126,8 +128,14 @@
   
   
   
+    
+    
+      
+    
+    
+    <img src="_static/earthsciencekit_logo_transparent.png" class="logo__image only-light" alt="earthsciencekit logo"/>
+    <img src="_static/earthsciencekit_logo_transparent.png" class="logo__image only-dark pst-js-only" alt="earthsciencekit logo"/>
   
-    <p class="title logo__title">earthsciencekit</p>
   
 </a></div>
     
@@ -179,10 +187,10 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
         </div>
       
@@ -191,14 +199,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -226,6 +234,17 @@
           
           <a href="https://pypi.org/project/earthsciencekit/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
         </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
 </ul></div>
       
     </div>
@@ -235,10 +254,10 @@
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
     </div>
   
@@ -256,7 +275,7 @@
       
         
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
         
 
@@ -313,14 +332,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -347,6 +366,17 @@
           
           
           <a href="https://pypi.org/project/earthsciencekit/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
         </li>
 </ul></div>
         
@@ -395,6 +425,7 @@
  | <a href="#G"><strong>G</strong></a>
  | <a href="#H"><strong>H</strong></a>
  | <a href="#I"><strong>I</strong></a>
+ | <a href="#K"><strong>K</strong></a>
  | <a href="#L"><strong>L</strong></a>
  | <a href="#M"><strong>M</strong></a>
  | <a href="#N"><strong>N</strong></a>
@@ -442,16 +473,22 @@
 <h2 id="B">B</h2>
 <table style="width: 100%" class="indextable genindextable"><tr>
   <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.bagnold_sand_flux">bagnold_sand_flux() (in module earthsciencekit.geomorphology)</a>
+</li>
       <li><a href="api/atmosphere.html#earthsciencekit.atmosphere.barometer_column_height">barometer_column_height() (in module earthsciencekit.atmosphere)</a>
 </li>
       <li><a href="api/atmosphere.html#earthsciencekit.atmosphere.barometric_pressure">barometric_pressure() (in module earthsciencekit.atmosphere)</a>
 </li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.bed_shear_stress">bed_shear_stress() (in module earthsciencekit.geomorphology)</a>
+</li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.bedload_flux">bedload_flux() (in module earthsciencekit.geomorphology)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="api/geophysics.html#earthsciencekit.geophysics.block_magnetic_anomaly">block_magnetic_anomaly() (in module earthsciencekit.geophysics)</a>
 </li>
       <li><a href="api/geophysics.html#earthsciencekit.geophysics.bouguer_anomaly">bouguer_anomaly() (in module earthsciencekit.geophysics)</a>
 </li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="api/geophysics.html#earthsciencekit.geophysics.bouguer_correction">bouguer_correction() (in module earthsciencekit.geophysics)</a>
 </li>
       <li><a href="api/atmosphere.html#earthsciencekit.atmosphere.brunt_vaisala_squared">brunt_vaisala_squared() (in module earthsciencekit.atmosphere)</a>
@@ -476,17 +513,25 @@
 </li>
       <li><a href="api/hydrology.html#earthsciencekit.hydrology.chezy_velocity">chezy_velocity() (in module earthsciencekit.hydrology)</a>
 </li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.chi_coordinate">chi_coordinate() (in module earthsciencekit.geomorphology)</a>
+</li>
       <li><a href="api/geophysics.html#earthsciencekit.geophysics.clairaut_gravity">clairaut_gravity() (in module earthsciencekit.geophysics)</a>
 </li>
       <li><a href="api/climate.html#earthsciencekit.climate.co2_forcing">co2_forcing() (in module earthsciencekit.climate)</a>
 </li>
       <li><a href="api/volcanology.html#earthsciencekit.volcanology.column_height">column_height() (in module earthsciencekit.volcanology)</a>
 </li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="api/plate_tectonics.html#earthsciencekit.plate_tectonics.compose_euler_vectors">compose_euler_vectors() (in module earthsciencekit.plate_tectonics)</a>
 </li>
+      <li><a href="api/plate_tectonics.html#earthsciencekit.plate_tectonics.compose_finite_rotations">compose_finite_rotations() (in module earthsciencekit.plate_tectonics)</a>
+</li>
       <li><a href="api/volcanology.html#earthsciencekit.volcanology.concordia_ratios">concordia_ratios() (in module earthsciencekit.volcanology)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="api/atmosphere.html#earthsciencekit.atmosphere.convective_available_potential_energy">convective_available_potential_energy() (in module earthsciencekit.atmosphere)</a>
+</li>
+      <li><a href="api/atmosphere.html#earthsciencekit.atmosphere.convective_inhibition">convective_inhibition() (in module earthsciencekit.atmosphere)</a>
 </li>
       <li><a href="api/plate_tectonics.html#earthsciencekit.plate_tectonics.convergence_rate">convergence_rate() (in module earthsciencekit.plate_tectonics)</a>
 </li>
@@ -498,7 +543,13 @@
 </li>
       <li><a href="api/atmosphere.html#earthsciencekit.atmosphere.coriolis_parameter">coriolis_parameter() (in module earthsciencekit.atmosphere)</a>
 </li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.cosmogenic_concentration">cosmogenic_concentration() (in module earthsciencekit.geomorphology)</a>
+</li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.cosmogenic_production_at_depth">cosmogenic_production_at_depth() (in module earthsciencekit.geomorphology)</a>
+</li>
       <li><a href="api/seismology.html#earthsciencekit.seismology.critical_angle">critical_angle() (in module earthsciencekit.seismology)</a>
+</li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.critical_shields_number">critical_shields_number() (in module earthsciencekit.geomorphology)</a>
 </li>
       <li><a href="api/seismology.html#earthsciencekit.seismology.crossover_distance">crossover_distance() (in module earthsciencekit.seismology)</a>
 </li>
@@ -528,15 +579,23 @@
 </li>
       <li><a href="api/oceanography.html#earthsciencekit.oceanography.deep_wave_speed">deep_wave_speed() (in module earthsciencekit.oceanography)</a>
 </li>
+      <li><a href="api/hydrology.html#earthsciencekit.hydrology.degree_day_melt">degree_day_melt() (in module earthsciencekit.hydrology)</a>
+</li>
       <li><a href="api/geophysics.html#earthsciencekit.geophysics.degree_geoid_height">degree_geoid_height() (in module earthsciencekit.geophysics)</a>
 </li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="api/volcanology.html#earthsciencekit.volcanology.delta_value">delta_value() (in module earthsciencekit.volcanology)</a>
 </li>
       <li><a href="api/plate_tectonics.html#earthsciencekit.plate_tectonics.diffuse_temperature">diffuse_temperature() (in module earthsciencekit.plate_tectonics)</a>
 </li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.diffusive_hillslope_flux">diffusive_hillslope_flux() (in module earthsciencekit.geomorphology)</a>
+</li>
+      <li><a href="api/volcanology.html#earthsciencekit.volcanology.diffusive_supersaturation">diffusive_supersaturation() (in module earthsciencekit.volcanology)</a>
+</li>
       <li><a href="api/volcanology.html#earthsciencekit.volcanology.dike_ascent_velocity">dike_ascent_velocity() (in module earthsciencekit.volcanology)</a>
+</li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.dimensionless_grain_size">dimensionless_grain_size() (in module earthsciencekit.geomorphology)</a>
 </li>
       <li><a href="api/geophysics.html#earthsciencekit.geophysics.dipole_field">dipole_field() (in module earthsciencekit.geophysics)</a>
 </li>
@@ -544,11 +603,15 @@
 </li>
       <li><a href="api/geophysics.html#earthsciencekit.geophysics.direction_angle">direction_angle() (in module earthsciencekit.geophysics)</a>
 </li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.downstream_hydraulic_geometry">downstream_hydraulic_geometry() (in module earthsciencekit.geomorphology)</a>
+</li>
       <li><a href="api/glaciology.html#earthsciencekit.glaciology.driving_stress">driving_stress() (in module earthsciencekit.glaciology)</a>
 </li>
       <li><a href="api/atmosphere.html#earthsciencekit.atmosphere.dry_adiabatic_lapse_rate">dry_adiabatic_lapse_rate() (in module earthsciencekit.atmosphere)</a>
 </li>
       <li><a href="api/atmosphere.html#earthsciencekit.atmosphere.dry_air_density">dry_air_density() (in module earthsciencekit.atmosphere)</a>
+</li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.dune_migration_rate">dune_migration_rate() (in module earthsciencekit.geomorphology)</a>
 </li>
       <li><a href="api/hydrology.html#earthsciencekit.hydrology.dupuit_discharge">dupuit_discharge() (in module earthsciencekit.hydrology)</a>
 </li>
@@ -581,6 +644,13 @@
 
       <ul>
         <li><a href="api/constants.html#module-earthsciencekit.constants">module</a>
+</li>
+      </ul></li>
+      <li>
+    earthsciencekit.geomorphology
+
+      <ul>
+        <li><a href="api/geomorphology.html#module-earthsciencekit.geomorphology">module</a>
 </li>
       </ul></li>
       <li>
@@ -662,6 +732,8 @@
         <li><a href="api/volcanology.html#module-earthsciencekit.volcanology">module</a>
 </li>
       </ul></li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.effective_discharge">effective_discharge() (in module earthsciencekit.geomorphology)</a>
+</li>
       <li><a href="api/climate.html#earthsciencekit.climate.effective_temperature">effective_temperature() (in module earthsciencekit.climate)</a>
 </li>
       <li><a href="api/glaciology.html#earthsciencekit.glaciology.effective_viscosity">effective_viscosity() (in module earthsciencekit.glaciology)</a>
@@ -686,6 +758,10 @@
 </li>
       <li><a href="api/plate_tectonics.html#earthsciencekit.plate_tectonics.euler_velocity_z">euler_velocity_z() (in module earthsciencekit.plate_tectonics)</a>
 </li>
+      <li><a href="api/glaciology.html#earthsciencekit.glaciology.expected_positive_degree_days">expected_positive_degree_days() (in module earthsciencekit.glaciology)</a>
+</li>
+      <li><a href="api/hydrology.html#earthsciencekit.hydrology.exponential_water_content">exponential_water_content() (in module earthsciencekit.hydrology)</a>
+</li>
   </ul></td>
 </tr></table>
 
@@ -694,17 +770,23 @@
   <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="api/plate_tectonics.html#earthsciencekit.plate_tectonics.fault_slip_rate">fault_slip_rate() (in module earthsciencekit.plate_tectonics)</a>
 </li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.ferguson_church_settling_velocity">ferguson_church_settling_velocity() (in module earthsciencekit.geomorphology)</a>
+</li>
       <li><a href="api/geophysics.html#earthsciencekit.geophysics.field_elements">field_elements() (in module earthsciencekit.geophysics)</a>
+</li>
+      <li><a href="api/plate_tectonics.html#earthsciencekit.plate_tectonics.finite_rotation_matrix">finite_rotation_matrix() (in module earthsciencekit.plate_tectonics)</a>
 </li>
       <li><a href="api/geophysics.html#earthsciencekit.geophysics.flattening_from_j2">flattening_from_j2() (in module earthsciencekit.geophysics)</a>
 </li>
       <li><a href="api/plate_tectonics.html#earthsciencekit.plate_tectonics.flexural_deflection">flexural_deflection() (in module earthsciencekit.plate_tectonics)</a>
 </li>
-      <li><a href="api/plate_tectonics.html#earthsciencekit.plate_tectonics.flexural_parameter">flexural_parameter() (in module earthsciencekit.plate_tectonics)</a>
-</li>
   </ul></td>
   <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="api/plate_tectonics.html#earthsciencekit.plate_tectonics.flexural_parameter">flexural_parameter() (in module earthsciencekit.plate_tectonics)</a>
+</li>
       <li><a href="api/plate_tectonics.html#earthsciencekit.plate_tectonics.flexural_rigidity">flexural_rigidity() (in module earthsciencekit.plate_tectonics)</a>
+</li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.flint_slope">flint_slope() (in module earthsciencekit.geomorphology)</a>
 </li>
       <li><a href="api/glaciology.html#earthsciencekit.glaciology.flotation_thickness">flotation_thickness() (in module earthsciencekit.glaciology)</a>
 </li>
@@ -725,6 +807,8 @@
       <li><a href="api/glaciology.html#earthsciencekit.glaciology.gas_age_difference">gas_age_difference() (in module earthsciencekit.glaciology)</a>
 </li>
       <li><a href="api/geophysics.html#earthsciencekit.geophysics.gauss_dipole_moment">gauss_dipole_moment() (in module earthsciencekit.geophysics)</a>
+</li>
+      <li><a href="api/geophysics.html#earthsciencekit.geophysics.geomagnetic_field">geomagnetic_field() (in module earthsciencekit.geophysics)</a>
 </li>
       <li><a href="api/oceanography.html#earthsciencekit.oceanography.geostrophic_current">geostrophic_current() (in module earthsciencekit.oceanography)</a>
 </li>
@@ -762,6 +846,8 @@
 <h2 id="H">H</h2>
 <table style="width: 100%" class="indextable genindextable"><tr>
   <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.hack_length">hack_length() (in module earthsciencekit.geomorphology)</a>
+</li>
       <li><a href="api/plate_tectonics.html#earthsciencekit.plate_tectonics.halfspace_heat_flux">halfspace_heat_flux() (in module earthsciencekit.plate_tectonics)</a>
 </li>
       <li><a href="api/plate_tectonics.html#earthsciencekit.plate_tectonics.halfspace_temperature">halfspace_temperature() (in module earthsciencekit.plate_tectonics)</a>
@@ -774,8 +860,16 @@
 </li>
       <li><a href="api/climate.html#earthsciencekit.climate.heat_uptake">heat_uptake() (in module earthsciencekit.climate)</a>
 </li>
+      <li><a href="api/glaciology.html#earthsciencekit.glaciology.herron_langway_density">herron_langway_density() (in module earthsciencekit.glaciology)</a>
+</li>
+      <li><a href="api/glaciology.html#earthsciencekit.glaciology.herron_langway_depth">herron_langway_depth() (in module earthsciencekit.glaciology)</a>
+</li>
   </ul></td>
   <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="api/glaciology.html#earthsciencekit.glaciology.herron_langway_mean_density">herron_langway_mean_density() (in module earthsciencekit.glaciology)</a>
+</li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.hilltop_curvature">hilltop_curvature() (in module earthsciencekit.geomorphology)</a>
+</li>
       <li><a href="api/geophysics.html#earthsciencekit.geophysics.homogeneous_flattening">homogeneous_flattening() (in module earthsciencekit.geophysics)</a>
 </li>
       <li><a href="api/hydrology.html#earthsciencekit.hydrology.horton_cumulative_infiltration">horton_cumulative_infiltration() (in module earthsciencekit.hydrology)</a>
@@ -802,11 +896,15 @@
 </li>
       <li><a href="api/oceanography.html#earthsciencekit.oceanography.inertial_period">inertial_period() (in module earthsciencekit.oceanography)</a>
 </li>
+      <li><a href="api/climate.html#earthsciencekit.climate.insolation_distribution">insolation_distribution() (in module earthsciencekit.climate)</a>
+</li>
       <li><a href="api/integrators.html#earthsciencekit.integrators.integrate_ode">integrate_ode() (in module earthsciencekit.integrators)</a>
 </li>
   </ul></td>
   <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="api/oceanography.html#earthsciencekit.oceanography.internal_wave_speed">internal_wave_speed() (in module earthsciencekit.oceanography)</a>
+</li>
+      <li><a href="api/plate_tectonics.html#earthsciencekit.plate_tectonics.interpolate_finite_rotation">interpolate_finite_rotation() (in module earthsciencekit.plate_tectonics)</a>
 </li>
       <li><a href="api/volcanology.html#earthsciencekit.volcanology.isochron_fit">isochron_fit() (in module earthsciencekit.volcanology)</a>
 </li>
@@ -817,19 +915,45 @@
   </ul></td>
 </tr></table>
 
+<h2 id="K">K</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.kawamura_sand_flux">kawamura_sand_flux() (in module earthsciencekit.geomorphology)</a>
+</li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.keulegan_mean_velocity">keulegan_mean_velocity() (in module earthsciencekit.geomorphology)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="api/hydrology.html#earthsciencekit.hydrology.kinematic_wave_celerity">kinematic_wave_celerity() (in module earthsciencekit.hydrology)</a>
+</li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.knickpoint_celerity">knickpoint_celerity() (in module earthsciencekit.geomorphology)</a>
+</li>
+  </ul></td>
+</tr></table>
+
 <h2 id="L">L</h2>
 <table style="width: 100%" class="indextable genindextable"><tr>
   <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="api/volcanology.html#earthsciencekit.volcanology.lattice_strain_partition">lattice_strain_partition() (in module earthsciencekit.volcanology)</a>
 </li>
+      <li><a href="api/seismology.html#earthsciencekit.seismology.layered_ray_distance">layered_ray_distance() (in module earthsciencekit.seismology)</a>
+</li>
+      <li><a href="api/seismology.html#earthsciencekit.seismology.layered_ray_travel_time">layered_ray_travel_time() (in module earthsciencekit.seismology)</a>
+</li>
+      <li><a href="api/atmosphere.html#earthsciencekit.atmosphere.lcl_height">lcl_height() (in module earthsciencekit.atmosphere)</a>
+</li>
+      <li><a href="api/atmosphere.html#earthsciencekit.atmosphere.lcl_pressure">lcl_pressure() (in module earthsciencekit.atmosphere)</a>
+</li>
+      <li><a href="api/atmosphere.html#earthsciencekit.atmosphere.lcl_temperature">lcl_temperature() (in module earthsciencekit.atmosphere)</a>
+</li>
       <li><a href="api/volcanology.html#earthsciencekit.volcanology.lead_lead_age">lead_lead_age() (in module earthsciencekit.volcanology)</a>
 </li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="api/oceanography.html#earthsciencekit.oceanography.linear_density">linear_density() (in module earthsciencekit.oceanography)</a>
 </li>
       <li><a href="api/glaciology.html#earthsciencekit.glaciology.linear_mass_balance">linear_mass_balance() (in module earthsciencekit.glaciology)</a>
 </li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="api/seismology.html#earthsciencekit.seismology.local_magnitude">local_magnitude() (in module earthsciencekit.seismology)</a>
 </li>
       <li><a href="api/geophysics.html#earthsciencekit.geophysics.love_number_h2">love_number_h2() (in module earthsciencekit.geophysics)</a>
@@ -837,6 +961,8 @@
       <li><a href="api/geophysics.html#earthsciencekit.geophysics.love_number_k2">love_number_k2() (in module earthsciencekit.geophysics)</a>
 </li>
       <li><a href="api/seismology.html#earthsciencekit.seismology.love_wave_angular_frequency">love_wave_angular_frequency() (in module earthsciencekit.seismology)</a>
+</li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.luminescence_age">luminescence_age() (in module earthsciencekit.geomorphology)</a>
 </li>
   </ul></td>
 </tr></table>
@@ -854,6 +980,8 @@
 </li>
       <li><a href="api/climate.html#earthsciencekit.climate.methane_forcing">methane_forcing() (in module earthsciencekit.climate)</a>
 </li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.meyer_peter_muller_transport">meyer_peter_muller_transport() (in module earthsciencekit.geomorphology)</a>
+</li>
       <li><a href="api/atmosphere.html#earthsciencekit.atmosphere.mixing_ratio">mixing_ratio() (in module earthsciencekit.atmosphere)</a>
 </li>
       <li>
@@ -865,6 +993,8 @@
         <li><a href="api/climate.html#module-earthsciencekit.climate">earthsciencekit.climate</a>
 </li>
         <li><a href="api/constants.html#module-earthsciencekit.constants">earthsciencekit.constants</a>
+</li>
+        <li><a href="api/geomorphology.html#module-earthsciencekit.geomorphology">earthsciencekit.geomorphology</a>
 </li>
         <li><a href="api/geophysics.html#module-earthsciencekit.geophysics">earthsciencekit.geophysics</a>
 </li>
@@ -893,9 +1023,13 @@
   <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="api/volcanology.html#earthsciencekit.volcanology.mogi_displacement">mogi_displacement() (in module earthsciencekit.volcanology)</a>
 </li>
+      <li><a href="api/atmosphere.html#earthsciencekit.atmosphere.moist_adiabatic_lapse_rate">moist_adiabatic_lapse_rate() (in module earthsciencekit.atmosphere)</a>
+</li>
       <li><a href="api/seismology.html#earthsciencekit.seismology.moment_from_magnitude">moment_from_magnitude() (in module earthsciencekit.seismology)</a>
 </li>
       <li><a href="api/seismology.html#earthsciencekit.seismology.moment_magnitude">moment_magnitude() (in module earthsciencekit.seismology)</a>
+</li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.morphologic_age">morphologic_age() (in module earthsciencekit.geomorphology)</a>
 </li>
       <li><a href="api/hydrology.html#earthsciencekit.hydrology.muskingum_coefficients">muskingum_coefficients() (in module earthsciencekit.hydrology)</a>
 </li>
@@ -915,9 +1049,13 @@
 </li>
       <li><a href="api/geophysics.html#earthsciencekit.geophysics.nodal_precession_rate">nodal_precession_rate() (in module earthsciencekit.geophysics)</a>
 </li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.nonlinear_hillslope_flux">nonlinear_hillslope_flux() (in module earthsciencekit.geomorphology)</a>
+</li>
   </ul></td>
   <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="api/geophysics.html#earthsciencekit.geophysics.normal_gravity">normal_gravity() (in module earthsciencekit.geophysics)</a>
+</li>
+      <li><a href="api/climate.html#earthsciencekit.climate.north_temperature_profile">north_temperature_profile() (in module earthsciencekit.climate)</a>
 </li>
       <li><a href="api/glaciology.html#earthsciencekit.glaciology.nye_age">nye_age() (in module earthsciencekit.glaciology)</a>
 </li>
@@ -949,7 +1087,11 @@
 </li>
       <li><a href="api/geophysics.html#earthsciencekit.geophysics.paleolatitude">paleolatitude() (in module earthsciencekit.geophysics)</a>
 </li>
+      <li><a href="api/atmosphere.html#earthsciencekit.atmosphere.parcel_temperature_profile">parcel_temperature_profile() (in module earthsciencekit.atmosphere)</a>
+</li>
       <li><a href="api/volcanology.html#earthsciencekit.volcanology.parent_fraction">parent_fraction() (in module earthsciencekit.volcanology)</a>
+</li>
+      <li><a href="api/glaciology.html#earthsciencekit.glaciology.pdd_surface_melt">pdd_surface_melt() (in module earthsciencekit.glaciology)</a>
 </li>
       <li><a href="api/hydrology.html#earthsciencekit.hydrology.penman_evaporation">penman_evaporation() (in module earthsciencekit.hydrology)</a>
 </li>
@@ -957,10 +1099,10 @@
 </li>
       <li><a href="api/climate.html#earthsciencekit.climate.planck_feedback">planck_feedback() (in module earthsciencekit.climate)</a>
 </li>
-      <li><a href="api/plate_tectonics.html#earthsciencekit.plate_tectonics.plate_displacement">plate_displacement() (in module earthsciencekit.plate_tectonics)</a>
-</li>
   </ul></td>
   <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="api/plate_tectonics.html#earthsciencekit.plate_tectonics.plate_displacement">plate_displacement() (in module earthsciencekit.plate_tectonics)</a>
+</li>
       <li><a href="api/plate_tectonics.html#earthsciencekit.plate_tectonics.plate_speed">plate_speed() (in module earthsciencekit.plate_tectonics)</a>
 </li>
       <li><a href="api/results.html#earthsciencekit.results.TimeSeries.plot">plot() (earthsciencekit.results.TimeSeries method)</a>
@@ -1003,12 +1145,12 @@
 </li>
       <li><a href="api/oceanography.html#earthsciencekit.oceanography.reduced_gravity">reduced_gravity() (in module earthsciencekit.oceanography)</a>
 </li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="api/seismology.html#earthsciencekit.seismology.reflection_coefficient">reflection_coefficient() (in module earthsciencekit.seismology)</a>
 </li>
       <li><a href="api/atmosphere.html#earthsciencekit.atmosphere.relative_humidity">relative_humidity() (in module earthsciencekit.atmosphere)</a>
 </li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="api/glaciology.html#earthsciencekit.glaciology.remaining_depression">remaining_depression() (in module earthsciencekit.glaciology)</a>
 </li>
       <li><a href="api/climate.html#earthsciencekit.climate.response_timescale">response_timescale() (in module earthsciencekit.climate)</a>
@@ -1027,6 +1169,12 @@
 </li>
       <li><a href="api/atmosphere.html#earthsciencekit.atmosphere.rossby_wave_speed">rossby_wave_speed() (in module earthsciencekit.atmosphere)</a>
 </li>
+      <li><a href="api/plate_tectonics.html#earthsciencekit.plate_tectonics.rotate_position">rotate_position() (in module earthsciencekit.plate_tectonics)</a>
+</li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.rouse_concentration">rouse_concentration() (in module earthsciencekit.geomorphology)</a>
+</li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.rouse_number">rouse_number() (in module earthsciencekit.geomorphology)</a>
+</li>
       <li><a href="api/hydrology.html#earthsciencekit.hydrology.runoff_coefficient">runoff_coefficient() (in module earthsciencekit.hydrology)</a>
 </li>
   </ul></td>
@@ -1043,7 +1191,17 @@
 </li>
       <li><a href="api/atmosphere.html#earthsciencekit.atmosphere.scale_height">scale_height() (in module earthsciencekit.atmosphere)</a>
 </li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.scarp_elevation">scarp_elevation() (in module earthsciencekit.geomorphology)</a>
+</li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.scarp_maximum_gradient">scarp_maximum_gradient() (in module earthsciencekit.geomorphology)</a>
+</li>
+      <li><a href="api/geophysics.html#earthsciencekit.geophysics.schmidt_legendre">schmidt_legendre() (in module earthsciencekit.geophysics)</a>
+</li>
       <li><a href="api/glaciology.html#earthsciencekit.glaciology.schoof_grounding_line_flux">schoof_grounding_line_flux() (in module earthsciencekit.glaciology)</a>
+</li>
+      <li><a href="api/volcanology.html#earthsciencekit.volcanology.scriven_bubble_radius">scriven_bubble_radius() (in module earthsciencekit.volcanology)</a>
+</li>
+      <li><a href="api/volcanology.html#earthsciencekit.volcanology.scriven_growth_constant">scriven_growth_constant() (in module earthsciencekit.volcanology)</a>
 </li>
       <li><a href="api/glaciology.html#earthsciencekit.glaciology.sea_ice_freeboard">sea_ice_freeboard() (in module earthsciencekit.glaciology)</a>
 </li>
@@ -1061,9 +1219,15 @@
 </li>
       <li><a href="api/volcanology.html#earthsciencekit.volcanology.shaw_viscosity">shaw_viscosity() (in module earthsciencekit.volcanology)</a>
 </li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.shear_velocity">shear_velocity() (in module earthsciencekit.geomorphology)</a>
+</li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.shields_number">shields_number() (in module earthsciencekit.geomorphology)</a>
+</li>
       <li><a href="api/oceanography.html#earthsciencekit.oceanography.simplified_seawater_density">simplified_seawater_density() (in module earthsciencekit.oceanography)</a>
 </li>
       <li><a href="api/atmosphere.html#earthsciencekit.atmosphere.simulate_barotropic_vorticity">simulate_barotropic_vorticity() (in module earthsciencekit.atmosphere)</a>
+</li>
+      <li><a href="api/volcanology.html#earthsciencekit.volcanology.simulate_bubble_growth">simulate_bubble_growth() (in module earthsciencekit.volcanology)</a>
 </li>
       <li><a href="api/atmosphere.html#earthsciencekit.atmosphere.simulate_dry_ascent">simulate_dry_ascent() (in module earthsciencekit.atmosphere)</a>
 </li>
@@ -1073,25 +1237,45 @@
 </li>
       <li><a href="api/oceanography.html#earthsciencekit.oceanography.simulate_inertial_current">simulate_inertial_current() (in module earthsciencekit.oceanography)</a>
 </li>
+      <li><a href="api/hydrology.html#earthsciencekit.hydrology.simulate_infiltration">simulate_infiltration() (in module earthsciencekit.hydrology)</a>
+</li>
+      <li><a href="api/hydrology.html#earthsciencekit.hydrology.simulate_kinematic_wave">simulate_kinematic_wave() (in module earthsciencekit.hydrology)</a>
+</li>
+      <li><a href="api/climate.html#earthsciencekit.climate.simulate_latitudinal_energy_balance">simulate_latitudinal_energy_balance() (in module earthsciencekit.climate)</a>
+</li>
   </ul></td>
   <td style="width: 33%; vertical-align: top;"><ul>
-      <li><a href="api/hydrology.html#earthsciencekit.hydrology.simulate_infiltration">simulate_infiltration() (in module earthsciencekit.hydrology)</a>
+      <li><a href="api/atmosphere.html#earthsciencekit.atmosphere.simulate_moist_ascent">simulate_moist_ascent() (in module earthsciencekit.atmosphere)</a>
 </li>
       <li><a href="api/climate.html#earthsciencekit.climate.simulate_one_box">simulate_one_box() (in module earthsciencekit.climate)</a>
 </li>
       <li><a href="api/seismology.html#earthsciencekit.seismology.simulate_oscillator">simulate_oscillator() (in module earthsciencekit.seismology)</a>
 </li>
+      <li><a href="api/hydrology.html#earthsciencekit.hydrology.simulate_richards_column">simulate_richards_column() (in module earthsciencekit.hydrology)</a>
+</li>
       <li><a href="api/geophysics.html#earthsciencekit.geophysics.simulate_rikitake_dynamo">simulate_rikitake_dynamo() (in module earthsciencekit.geophysics)</a>
+</li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.simulate_river_profile">simulate_river_profile() (in module earthsciencekit.geomorphology)</a>
 </li>
       <li><a href="api/oceanography.html#earthsciencekit.oceanography.simulate_thermohaline_boxes">simulate_thermohaline_boxes() (in module earthsciencekit.oceanography)</a>
 </li>
+      <li><a href="api/climate.html#earthsciencekit.climate.simulate_two_box">simulate_two_box() (in module earthsciencekit.climate)</a>
+</li>
       <li><a href="api/plate_tectonics.html#earthsciencekit.plate_tectonics.slab_pull_force">slab_pull_force() (in module earthsciencekit.plate_tectonics)</a>
+</li>
+      <li><a href="api/hydrology.html#earthsciencekit.hydrology.snowpack_water_equivalent">snowpack_water_equivalent() (in module earthsciencekit.hydrology)</a>
+</li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.soil_production_rate">soil_production_rate() (in module earthsciencekit.geomorphology)</a>
 </li>
       <li><a href="api/atmosphere.html#earthsciencekit.atmosphere.specific_humidity">specific_humidity() (in module earthsciencekit.atmosphere)</a>
 </li>
       <li><a href="api/geophysics.html#earthsciencekit.geophysics.sphere_gravity">sphere_gravity() (in module earthsciencekit.geophysics)</a>
 </li>
       <li><a href="api/plate_tectonics.html#earthsciencekit.plate_tectonics.spreading_age">spreading_age() (in module earthsciencekit.plate_tectonics)</a>
+</li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.steady_state_erosion_rate">steady_state_erosion_rate() (in module earthsciencekit.geomorphology)</a>
+</li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.steady_state_slope">steady_state_slope() (in module earthsciencekit.geomorphology)</a>
 </li>
       <li><a href="api/glaciology.html#earthsciencekit.glaciology.stefan_growth_rate">stefan_growth_rate() (in module earthsciencekit.glaciology)</a>
 </li>
@@ -1101,11 +1285,17 @@
 </li>
       <li><a href="api/geophysics.html#earthsciencekit.geophysics.stokes_function">stokes_function() (in module earthsciencekit.geophysics)</a>
 </li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.stokes_settling_velocity">stokes_settling_velocity() (in module earthsciencekit.geomorphology)</a>
+</li>
       <li><a href="api/oceanography.html#earthsciencekit.oceanography.stommel_streamfunction">stommel_streamfunction() (in module earthsciencekit.oceanography)</a>
+</li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.strahler_order">strahler_order() (in module earthsciencekit.geomorphology)</a>
 </li>
       <li><a href="api/hydrology.html#earthsciencekit.hydrology.stream_length">stream_length() (in module earthsciencekit.hydrology)</a>
 </li>
       <li><a href="api/hydrology.html#earthsciencekit.hydrology.stream_number">stream_number() (in module earthsciencekit.hydrology)</a>
+</li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.stream_power_erosion">stream_power_erosion() (in module earthsciencekit.geomorphology)</a>
 </li>
       <li><a href="api/plate_tectonics.html#earthsciencekit.plate_tectonics.subduction_travel_time">subduction_travel_time() (in module earthsciencekit.plate_tectonics)</a>
 </li>
@@ -1123,11 +1313,15 @@
   <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="api/atmosphere.html#earthsciencekit.atmosphere.temperature_from_potential">temperature_from_potential() (in module earthsciencekit.atmosphere)</a>
 </li>
+      <li><a href="api/oceanography.html#earthsciencekit.oceanography.teos10_density">teos10_density() (in module earthsciencekit.oceanography)</a>
+</li>
       <li><a href="api/hydrology.html#earthsciencekit.hydrology.theis_drawdown">theis_drawdown() (in module earthsciencekit.hydrology)</a>
 </li>
       <li><a href="api/climate.html#earthsciencekit.climate.thermal_expansion_sea_level">thermal_expansion_sea_level() (in module earthsciencekit.climate)</a>
 </li>
       <li><a href="api/oceanography.html#earthsciencekit.oceanography.thermohaline_forcing">thermohaline_forcing() (in module earthsciencekit.oceanography)</a>
+</li>
+      <li><a href="api/geomorphology.html#earthsciencekit.geomorphology.threshold_shear_velocity">threshold_shear_velocity() (in module earthsciencekit.geomorphology)</a>
 </li>
       <li><a href="api/oceanography.html#earthsciencekit.oceanography.tidal_elevation">tidal_elevation() (in module earthsciencekit.oceanography)</a>
 </li>
@@ -1150,6 +1344,10 @@
       <li><a href="api/seismology.html#earthsciencekit.seismology.transmission_coefficient">transmission_coefficient() (in module earthsciencekit.seismology)</a>
 </li>
       <li><a href="api/seismology.html#earthsciencekit.seismology.travel_time">travel_time() (in module earthsciencekit.seismology)</a>
+</li>
+      <li><a href="api/climate.html#earthsciencekit.climate.two_box_fast_warming">two_box_fast_warming() (in module earthsciencekit.climate)</a>
+</li>
+      <li><a href="api/climate.html#earthsciencekit.climate.two_box_timescales">two_box_timescales() (in module earthsciencekit.climate)</a>
 </li>
       <li><a href="api/atmosphere.html#earthsciencekit.atmosphere.two_layer_temperature">two_layer_temperature() (in module earthsciencekit.atmosphere)</a>
 </li>
@@ -1256,9 +1454,9 @@
     </div>
   </div>
   
-  <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be"></script>
-<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be"></script>
+  
+  <script defer src="_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -1268,7 +1466,7 @@
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
   </p>
 </div>
       
@@ -1281,7 +1479,7 @@
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.23.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.26.0.
 </p></div>
       
     </div>

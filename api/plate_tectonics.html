@@ -11,7 +11,7 @@
 <meta property="og:url" content="https://cpoli.github.io/earthsciencekit/api/plate_tectonics.html" />
 <meta property="og:site_name" content="earthsciencekit" />
 <meta property="og:description" content="Domain hub · History · Examples · API reference Inspectable plate tectonics models; SI units unless stated otherwise." />
-<meta property="og:image" content="https://cpoli.github.io/earthsciencekit/_static/images/readme_hero.png" />
+<meta property="og:image" content="https://cpoli.github.io/earthsciencekit/_static/images/earthsciencekit_logo.png" />
 <meta property="og:image:alt" content="earthsciencekit" />
 <meta name="description" content="Domain hub · History · Examples · API reference Inspectable plate tectonics models; SI units unless stated otherwise." />
 
@@ -33,9 +33,9 @@
     </style>
   </noscript>
   
-  <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
+  
+  <link href="../_static/styles/theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx_autodoc_typehints.css?v=057ac668" />
@@ -45,23 +45,24 @@
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/earthsciencekit.css?v=62935cec" />
   
-  <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=18bd87630a240e9c25be"></script>
-  <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=366ec14ee10bffa6bf17"></script>
+  
+  <link rel=preload as=script href="../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17">
+<link rel=preload as=script href="../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17">
 
     <script src="../_static/documentation_options.js?v=f129cdf0"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/sg-tags.js?v=d80f6fa4"></script>
     <script src="../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
-    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'api/plate_tectonics';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
     <link rel="canonical" href="https://cpoli.github.io/earthsciencekit/api/plate_tectonics.html" />
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
@@ -92,7 +93,8 @@
   
   
   
-  <dialog id="pst-search-dialog">
+  
+  <dialog id="pst-search-dialog" tabindex="-1">
     
 <form class="bd-search d-flex align-items-center"
       action="../search.html"
@@ -107,7 +109,7 @@
          autocorrect="off"
          autocapitalize="off"
          spellcheck="false"/>
-  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+  <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
 </form>
   </dialog>
 
@@ -118,7 +120,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -137,8 +139,14 @@
   
   
   
+    
+    
+      
+    
+    
+    <img src="../_static/earthsciencekit_logo_transparent.png" class="logo__image only-light" alt="earthsciencekit logo"/>
+    <img src="../_static/earthsciencekit_logo_transparent.png" class="logo__image only-dark pst-js-only" alt="earthsciencekit logo"/>
   
-    <p class="title logo__title">earthsciencekit</p>
   
 </a></div>
     
@@ -190,10 +198,10 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
         </div>
       
@@ -202,14 +210,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -237,6 +245,17 @@
           
           <a href="https://pypi.org/project/earthsciencekit/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
         </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
 </ul></div>
       
     </div>
@@ -246,16 +265,16 @@
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
     </div>
   
 
   
-    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -269,7 +288,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -326,14 +345,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -360,6 +379,17 @@
           
           
           <a href="https://pypi.org/project/earthsciencekit/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
         </li>
 </ul></div>
         
@@ -390,6 +420,7 @@
 <li class="toctree-l1"><a class="reference internal" href="geophysics.html">earthsciencekit.geophysics</a></li>
 <li class="toctree-l1"><a class="reference internal" href="hydrology.html">earthsciencekit.hydrology</a></li>
 <li class="toctree-l1"><a class="reference internal" href="glaciology.html">earthsciencekit.glaciology</a></li>
+<li class="toctree-l1"><a class="reference internal" href="geomorphology.html">earthsciencekit.geomorphology</a></li>
 </ul>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="integrators.html">earthsciencekit.integrators</a></li>
@@ -437,7 +468,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     
@@ -491,6 +522,12 @@
 Equation: <code class="docutils literal notranslate"><span class="pre">elevation</span> <span class="pre">*</span> <span class="pre">crust_density</span> <span class="pre">/</span> <span class="pre">(mantle_density</span> <span class="pre">-</span> <span class="pre">crust_density)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.plate_tectonics</span><span class="w"> </span><span class="kn">import</span> <span class="n">airy_root</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">airy_root</span><span class="p">(</span><span class="mi">1000</span><span class="p">,</span> <span class="mi">2700</span><span class="p">,</span> <span class="mi">3300</span><span class="p">))</span>
+<span class="go">4500.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -517,6 +554,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">rotation_angle</span> <span class="pre">/</span> <span class="pre">time</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.plate_tectonics</span><span class="w"> </span><span class="kn">import</span> <span class="n">angular_speed</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">angular_speed</span><span class="p">(</span><span class="mf">0.1</span><span class="p">,</span> <span class="mi">10</span><span class="p">))</span>
+<span class="go">0.01</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -544,6 +587,53 @@ Closure of the circuit A-B-C means <code class="docutils literal notranslate"><s
 Equation: <code class="docutils literal notranslate"><span class="pre">omega_ab</span> <span class="pre">+</span> <span class="pre">omega_bc</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.plate_tectonics</span><span class="w"> </span><span class="kn">import</span> <span class="n">compose_euler_vectors</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">compose_euler_vectors</span><span class="p">([</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">],</span> <span class="p">[</span><span class="mi">4</span><span class="p">,</span> <span class="o">-</span><span class="mi">5</span><span class="p">,</span> <span class="mi">6</span><span class="p">]),</span> <span class="mi">5</span><span class="p">)</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
+<span class="go">[5.0, -3.0, 9.0]</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.plate_tectonics.compose_finite_rotations">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.plate_tectonics.</span></span><span class="sig-name descname"><span class="pre">compose_finite_rotations</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">pole_latitude_1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pole_longitude_1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">angle_1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pole_latitude_2</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pole_longitude_2</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">angle_2</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/plate_tectonics/systems/rotations.html#compose_finite_rotations"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.plate_tectonics.compose_finite_rotations" title="Link to this definition">#</a></dt>
+<dd><p>Single finite rotation equal to one rotation followed by another.</p>
+<p>Rotations add around a plate circuit only as finite rotations, not as angles: B relative to A followed by C relative
+to B gives C relative to A about a new pole.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>pole_latitude_1</strong> (<em>float</em><em> or </em><em>array_like</em>) – rad, the first rotation’s pole; constraint: latitude within [-pi/2, pi/2].</p></li>
+<li><p><strong>pole_longitude_1</strong> (<em>float</em><em> or </em><em>array_like</em>) – rad, the first rotation’s pole; constraint: latitude within [-pi/2, pi/2].</p></li>
+<li><p><strong>angle_1</strong> (<em>float</em><em> or </em><em>array_like</em>) – rad; constraint: real.</p></li>
+<li><p><strong>pole_latitude_2</strong> (<em>float</em><em> or </em><em>array_like</em>) – rad, the second rotation’s pole, applied after the first; constraint: latitude within [-pi/2, pi/2].</p></li>
+<li><p><strong>pole_longitude_2</strong> (<em>float</em><em> or </em><em>array_like</em>) – rad, the second rotation’s pole, applied after the first; constraint: latitude within [-pi/2, pi/2].</p></li>
+<li><p><strong>angle_2</strong> (<em>float</em><em> or </em><em>array_like</em>) – rad; constraint: real.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [rad]: pole latitude, pole longitude and angle (in <code class="docutils literal notranslate"><span class="pre">[0,</span> <span class="pre">pi]</span></code>) on the last axis.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>ndarray, shape (…, 3)</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Finite rotations do not commute; the result is <code class="docutils literal notranslate"><span class="pre">R2</span> <span class="pre">&#64;</span> <span class="pre">R1</span></code>, computed with unit quaternions (Cox and Hart 1986).
+Compose a rotation with its own pole and minus its angle to get the identity, and <code class="docutils literal notranslate"><span class="pre">R2</span> <span class="pre">&#64;</span> <span class="pre">R1^-1</span></code> (pass <code class="docutils literal notranslate"><span class="pre">-angle_1</span></code>
+as the first rotation) to get the stage rotation between two reconstructions.
+Equation: <code class="docutils literal notranslate"><span class="pre">pole_and_angle(q2</span> <span class="pre">*</span> <span class="pre">q1)</span></code> with <code class="docutils literal notranslate"><span class="pre">q</span> <span class="pre">=</span> <span class="pre">[np.cos(angle</span> <span class="pre">/</span> <span class="pre">2),</span> <span class="pre">np.sin(angle</span> <span class="pre">/</span> <span class="pre">2)</span> <span class="pre">*</span> <span class="pre">n]</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.plate_tectonics</span><span class="w"> </span><span class="kn">import</span> <span class="n">compose_finite_rotations</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">compose_finite_rotations</span><span class="p">(</span><span class="mf">1.5707963267948966</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mf">1.5707963267948966</span><span class="p">,</span> <span class="mf">1.5707963267948966</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mf">1.5707963267948966</span><span class="p">),</span> <span class="mi">5</span><span class="p">)</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
+<span class="go">[1.5708, 0.0, 3.14159]</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -570,6 +660,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">relative_speed</span> <span class="pre">*</span> <span class="pre">np.cos(obliquity)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.plate_tectonics</span><span class="w"> </span><span class="kn">import</span> <span class="n">convergence_rate</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">convergence_rate</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mf">1.0471975511965976</span><span class="p">)),</span> <span class="mi">5</span><span class="p">)</span>
+<span class="go">1.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -626,6 +722,12 @@ this is not the fixed-surface half-space cooling boundary condition.</p>
 Equation: <code class="docutils literal notranslate"><span class="pre">omega_y</span> <span class="pre">*</span> <span class="pre">position_z</span> <span class="pre">-</span> <span class="pre">omega_z</span> <span class="pre">*</span> <span class="pre">position_y</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.plate_tectonics</span><span class="w"> </span><span class="kn">import</span> <span class="n">euler_velocity_x</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">euler_velocity_x</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">))</span>
+<span class="go">-2.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -654,6 +756,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">omega_z</span> <span class="pre">*</span> <span class="pre">position_x</span> <span class="pre">-</span> <span class="pre">omega_x</span> <span class="pre">*</span> <span class="pre">position_z</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.plate_tectonics</span><span class="w"> </span><span class="kn">import</span> <span class="n">euler_velocity_y</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">euler_velocity_y</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
+<span class="go">2.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -682,6 +790,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">omega_x</span> <span class="pre">*</span> <span class="pre">position_y</span> <span class="pre">-</span> <span class="pre">omega_y</span> <span class="pre">*</span> <span class="pre">position_x</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.plate_tectonics</span><span class="w"> </span><span class="kn">import</span> <span class="n">euler_velocity_z</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">euler_velocity_z</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">))</span>
+<span class="go">-2.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -708,6 +822,49 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">relative_speed</span> <span class="pre">*</span> <span class="pre">np.sin(obliquity)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.plate_tectonics</span><span class="w"> </span><span class="kn">import</span> <span class="n">fault_slip_rate</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">fault_slip_rate</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mf">0.5235987755982988</span><span class="p">)),</span> <span class="mi">6</span><span class="p">)</span>
+<span class="go">1.0</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.plate_tectonics.finite_rotation_matrix">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.plate_tectonics.</span></span><span class="sig-name descname"><span class="pre">finite_rotation_matrix</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">pole_latitude</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pole_longitude</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">angle</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/plate_tectonics/systems/rotations.html#finite_rotation_matrix"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.plate_tectonics.finite_rotation_matrix" title="Link to this definition">#</a></dt>
+<dd><p>Rotation matrix of a finite rotation about an Euler pole.</p>
+<p>Any displacement of a rigid plate on a sphere is a rotation about one pole, so a matrix carries every point of a
+plate to its reconstructed position.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>pole_latitude</strong> (<em>float</em><em> or </em><em>array_like</em>) – rad; constraint: -pi/2 &lt;= pole_latitude &lt;= pi/2.</p></li>
+<li><p><strong>pole_longitude</strong> (<em>float</em><em> or </em><em>array_like</em>) – rad; constraint: real.</p></li>
+<li><p><strong>angle</strong> (<em>float</em><em> or </em><em>array_like</em>) – rad, counterclockwise seen from above the pole; constraint: real.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [1]: the orthogonal matrix acting on geocentric unit vectors (x to 0 degE on the equator, z north).</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>ndarray, shape (…, 3, 3)</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Rodrigues’s formula, the finite-rotation form of Euler’s theorem as used by Bullard et al. (1965) and Cox and Hart
+(1986).
+Equation: <code class="docutils literal notranslate"><span class="pre">np.cos(angle)</span> <span class="pre">*</span> <span class="pre">I</span> <span class="pre">+</span> <span class="pre">np.sin(angle)</span> <span class="pre">*</span> <span class="pre">[n]x</span> <span class="pre">+</span> <span class="pre">(1</span> <span class="pre">-</span> <span class="pre">np.cos(angle))</span> <span class="pre">*</span> <span class="pre">n</span> <span class="pre">n^T</span></code> with <code class="docutils literal notranslate"><span class="pre">n</span></code> the pole’s unit
+vector and <code class="docutils literal notranslate"><span class="pre">[n]x</span></code> its cross-product matrix.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.plate_tectonics</span><span class="w"> </span><span class="kn">import</span> <span class="n">finite_rotation_matrix</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">finite_rotation_matrix</span><span class="p">(</span><span class="mf">1.5707963267948966</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mf">1.5707963267948966</span><span class="p">),</span> <span class="mi">5</span><span class="p">)</span> <span class="o">+</span> <span class="mf">0.0</span><span class="p">)</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
+<span class="go">[[0.0, -1.0, 0.0], [1.0, 0.0, 0.0], [0.0, 0.0, 1.0]]</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -738,6 +895,12 @@ Equation: <code class="docutils literal notranslate"><span class="pre">line_load
 with <code class="docutils literal notranslate"><span class="pre">x</span> <span class="pre">=</span> <span class="pre">abs(distance)</span> <span class="pre">/</span> <span class="pre">alpha</span></code> and <code class="docutils literal notranslate"><span class="pre">alpha</span> <span class="pre">=</span> <span class="pre">(4</span> <span class="pre">*</span> <span class="pre">rigidity</span> <span class="pre">/</span> <span class="pre">(density_contrast</span> <span class="pre">*</span> <span class="pre">gravity))**0.25</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.plate_tectonics</span><span class="w"> </span><span class="kn">import</span> <span class="n">flexural_deflection</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">flexural_deflection</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
+<span class="go">1.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -765,6 +928,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">(4</span> <span class="pre">*</span> <span class="pre">rigidity</span> <span class="pre">/</span> <span class="pre">(density_contrast</span> <span class="pre">*</span> <span class="pre">gravity))**0.25</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.plate_tectonics</span><span class="w"> </span><span class="kn">import</span> <span class="n">flexural_parameter</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">flexural_parameter</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
+<span class="go">2.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -792,6 +961,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">young_modulus</span> <span class="pre">*</span> <span class="pre">elastic_thickness**3</span> <span class="pre">/</span> <span class="pre">(12</span> <span class="pre">*</span> <span class="pre">(1</span> <span class="pre">-</span> <span class="pre">poisson_ratio**2))</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.plate_tectonics</span><span class="w"> </span><span class="kn">import</span> <span class="n">flexural_rigidity</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">flexural_rigidity</span><span class="p">(</span><span class="mi">12</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
+<span class="go">1.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -815,6 +990,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">2</span> <span class="pre">*</span> <span class="pre">half_spreading_rate</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.plate_tectonics</span><span class="w"> </span><span class="kn">import</span> <span class="n">full_spreading_rate</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">full_spreading_rate</span><span class="p">(</span><span class="mf">0.001</span><span class="p">))</span>
+<span class="go">0.002</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -844,6 +1025,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">conductivity</span> <span class="pre">*</span> <span class="pre">(mantle_temperature</span> <span class="pre">-</span> <span class="pre">surface_temperature)</span> <span class="pre">/</span> <span class="pre">np.sqrt(np.pi</span> <span class="pre">*</span> <span class="pre">diffusivity</span> <span class="pre">*</span> <span class="pre">age)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.plate_tectonics</span><span class="w"> </span><span class="kn">import</span> <span class="n">halfspace_heat_flux</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">halfspace_heat_flux</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">300</span><span class="p">,</span> <span class="mi">1300</span><span class="p">)),</span> <span class="mi">3</span><span class="p">)</span>
+<span class="go">564.19</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -873,6 +1060,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">surface_temperature</span> <span class="pre">+</span> <span class="pre">(mantle_temperature</span> <span class="pre">-</span> <span class="pre">surface_temperature)</span> <span class="pre">*</span> <span class="pre">erf(depth</span> <span class="pre">/</span> <span class="pre">(2</span> <span class="pre">*</span> <span class="pre">np.sqrt(diffusivity</span> <span class="pre">*</span> <span class="pre">age)))</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.plate_tectonics</span><span class="w"> </span><span class="kn">import</span> <span class="n">halfspace_temperature</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">halfspace_temperature</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">300</span><span class="p">,</span> <span class="mi">1300</span><span class="p">))</span>
+<span class="go">300.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -901,6 +1094,53 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">track_length</span> <span class="pre">/</span> <span class="pre">(angular_speed</span> <span class="pre">*</span> <span class="pre">radius</span> <span class="pre">*</span> <span class="pre">np.sin(pole_distance))</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.plate_tectonics</span><span class="w"> </span><span class="kn">import</span> <span class="n">hotspot_age</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">hotspot_age</span><span class="p">(</span><span class="mi">6</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mf">1.5707963267948966</span><span class="p">))</span>
+<span class="go">3.0</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.plate_tectonics.interpolate_finite_rotation">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.plate_tectonics.</span></span><span class="sig-name descname"><span class="pre">interpolate_finite_rotation</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">pole_latitude_1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pole_longitude_1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">angle_1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pole_latitude_2</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pole_longitude_2</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">angle_2</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fraction</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/plate_tectonics/systems/rotations.html#interpolate_finite_rotation"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.plate_tectonics.interpolate_finite_rotation" title="Link to this definition">#</a></dt>
+<dd><p>Finite rotation part of the way between two reconstructions.</p>
+<p>Between two dated reconstructions a plate is assumed to turn steadily about the stage pole, which gives its
+position at any intermediate age.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>pole_latitude_1</strong> (<em>float</em><em> or </em><em>array_like</em>) – rad, the rotation at the start (for example the younger age); constraint: latitude within [-pi/2, pi/2].</p></li>
+<li><p><strong>pole_longitude_1</strong> (<em>float</em><em> or </em><em>array_like</em>) – rad, the rotation at the start (for example the younger age); constraint: latitude within [-pi/2, pi/2].</p></li>
+<li><p><strong>angle_1</strong> (<em>float</em><em> or </em><em>array_like</em>) – rad; constraint: real.</p></li>
+<li><p><strong>pole_latitude_2</strong> (<em>float</em><em> or </em><em>array_like</em>) – rad, the rotation at the end (the older age); constraint: latitude within [-pi/2, pi/2].</p></li>
+<li><p><strong>pole_longitude_2</strong> (<em>float</em><em> or </em><em>array_like</em>) – rad, the rotation at the end (the older age); constraint: latitude within [-pi/2, pi/2].</p></li>
+<li><p><strong>angle_2</strong> (<em>float</em><em> or </em><em>array_like</em>) – rad; constraint: real.</p></li>
+<li><p><strong>fraction</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, 0 at the first rotation and 1 at the second; constraint: between 0 and 1.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [rad]: pole latitude, pole longitude and angle (in <code class="docutils literal notranslate"><span class="pre">[0,</span> <span class="pre">pi]</span></code>) on the last axis.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>ndarray, shape (…, 3)</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>A constant-rate stage rotation about the fixed-frame stage pole of <code class="docutils literal notranslate"><span class="pre">R2</span> <span class="pre">&#64;</span> <span class="pre">R1^-1</span></code>, taking the shorter way round
+(quaternion slerp); for rotations about one pole it interpolates the angle linearly. Ages map to the fraction
+linearly, for example <code class="docutils literal notranslate"><span class="pre">(age</span> <span class="pre">-</span> <span class="pre">age_1)</span> <span class="pre">/</span> <span class="pre">(age_2</span> <span class="pre">-</span> <span class="pre">age_1)</span></code>.
+Equation: <code class="docutils literal notranslate"><span class="pre">pole_and_angle((q2</span> <span class="pre">*</span> <span class="pre">conj(q1))**fraction</span> <span class="pre">*</span> <span class="pre">q1)</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.plate_tectonics</span><span class="w"> </span><span class="kn">import</span> <span class="n">interpolate_finite_rotation</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">interpolate_finite_rotation</span><span class="p">(</span><span class="mf">1.5707963267948966</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mf">1.5707963267948966</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">),</span> <span class="mi">5</span><span class="p">)</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
+<span class="go">[1.5708, 0.0, 0.5]</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -932,6 +1172,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">thermal_expansivity</span> <span class="pre">*</span> <span class="pre">density</span> <span class="pre">*</span> <span class="pre">gravity</span> <span class="pre">*</span> <span class="pre">temperature_difference</span> <span class="pre">*</span> <span class="pre">thickness**3</span> <span class="pre">/</span> <span class="pre">(diffusivity</span> <span class="pre">*</span> <span class="pre">viscosity)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.plate_tectonics</span><span class="w"> </span><span class="kn">import</span> <span class="n">mantle_rayleigh_number</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">mantle_rayleigh_number</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">7</span><span class="p">)),</span> <span class="mi">4</span><span class="p">)</span>
+<span class="go">71.4286</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -965,6 +1211,12 @@ Equation: <code class="docutils literal notranslate"><span class="pre">ridge_dep
 <span class="pre">/</span> <span class="pre">(mantle_density</span> <span class="pre">-</span> <span class="pre">water_density)</span> <span class="pre">*</span> <span class="pre">np.sqrt(diffusivity</span> <span class="pre">*</span> <span class="pre">age</span> <span class="pre">/</span> <span class="pre">np.pi)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.plate_tectonics</span><span class="w"> </span><span class="kn">import</span> <span class="n">ocean_depth</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">ocean_depth</span><span class="p">(</span><span class="mf">0.7853981633974483</span><span class="p">,</span> <span class="mi">2500</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">300</span><span class="p">,</span> <span class="mi">1300</span><span class="p">))</span>
+<span class="go">3500.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -991,6 +1243,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">speed</span> <span class="pre">*</span> <span class="pre">time</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.plate_tectonics</span><span class="w"> </span><span class="kn">import</span> <span class="n">plate_displacement</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">plate_displacement</span><span class="p">(</span><span class="mf">0.01</span><span class="p">,</span> <span class="mi">100</span><span class="p">))</span>
+<span class="go">1.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1018,6 +1276,49 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">angular_speed</span> <span class="pre">*</span> <span class="pre">radius</span> <span class="pre">*</span> <span class="pre">np.sin(angular_distance)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.plate_tectonics</span><span class="w"> </span><span class="kn">import</span> <span class="n">plate_speed</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">plate_speed</span><span class="p">(</span><span class="mf">1e-09</span><span class="p">,</span> <span class="mf">6000000.0</span><span class="p">,</span> <span class="mf">1.5707963267948966</span><span class="p">))</span>
+<span class="go">0.006</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.plate_tectonics.rotate_position">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.plate_tectonics.</span></span><span class="sig-name descname"><span class="pre">rotate_position</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">latitude</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">longitude</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pole_latitude</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pole_longitude</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">angle</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/plate_tectonics/systems/rotations.html#rotate_position"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.plate_tectonics.rotate_position" title="Link to this definition">#</a></dt>
+<dd><p>Position of a point after a finite rotation.</p>
+<p>Rotating a plate’s present coastline or magnetic anomalies back by its total reconstruction rotation shows where
+they lay in the past.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>latitude</strong> (<em>float</em><em> or </em><em>array_like</em>) – rad; constraint: -pi/2 &lt;= latitude &lt;= pi/2.</p></li>
+<li><p><strong>longitude</strong> (<em>float</em><em> or </em><em>array_like</em>) – rad; constraint: real.</p></li>
+<li><p><strong>pole_latitude</strong> (<em>float</em><em> or </em><em>array_like</em>) – rad; constraint: -pi/2 &lt;= pole_latitude &lt;= pi/2.</p></li>
+<li><p><strong>pole_longitude</strong> (<em>float</em><em> or </em><em>array_like</em>) – rad; constraint: real.</p></li>
+<li><p><strong>angle</strong> (<em>float</em><em> or </em><em>array_like</em>) – rad, counterclockwise seen from above the pole; constraint: real.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [rad]: the rotated latitude and longitude (in <code class="docutils literal notranslate"><span class="pre">(-pi,</span> <span class="pre">pi]</span></code>) on the last axis.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>ndarray, shape (…, 2)</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Rigid rotation of a geocentric unit vector; positions on a sphere, not an ellipsoid.
+Equation: <code class="docutils literal notranslate"><span class="pre">R(pole,</span> <span class="pre">angle)</span> <span class="pre">&#64;</span> <span class="pre">[np.cos(lat)</span> <span class="pre">*</span> <span class="pre">np.cos(lon),</span> <span class="pre">np.cos(lat)</span> <span class="pre">*</span> <span class="pre">np.sin(lon),</span> <span class="pre">np.sin(lat)]</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.plate_tectonics</span><span class="w"> </span><span class="kn">import</span> <span class="n">rotate_position</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">rotate_position</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mf">1.5707963267948966</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mf">1.5707963267948966</span><span class="p">),</span> <span class="mi">5</span><span class="p">)</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
+<span class="go">[0.0, 1.5708]</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1045,6 +1346,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">density_excess</span> <span class="pre">*</span> <span class="pre">slab_volume</span> <span class="pre">*</span> <span class="pre">gravity</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.plate_tectonics</span><span class="w"> </span><span class="kn">import</span> <span class="n">slab_pull_force</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">slab_pull_force</span><span class="p">(</span><span class="mi">100</span><span class="p">,</span> <span class="mf">1000000000.0</span><span class="p">,</span> <span class="mi">10</span><span class="p">))</span>
+<span class="go">1000000000000.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1071,6 +1378,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">distance</span> <span class="pre">/</span> <span class="pre">half_spreading_rate</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.plate_tectonics</span><span class="w"> </span><span class="kn">import</span> <span class="n">spreading_age</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">spreading_age</span><span class="p">(</span><span class="mi">100</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
+<span class="go">50.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1098,6 +1411,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">vertical_depth</span> <span class="pre">/</span> <span class="pre">(slab_speed</span> <span class="pre">*</span> <span class="pre">np.sin(dip))</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.plate_tectonics</span><span class="w"> </span><span class="kn">import</span> <span class="n">subduction_travel_time</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">subduction_travel_time</span><span class="p">(</span><span class="mi">100</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mf">0.5235987755982988</span><span class="p">)),</span> <span class="mi">3</span><span class="p">)</span>
+<span class="go">100.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 </section>
@@ -1137,7 +1456,7 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
             
             
               
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
@@ -1152,12 +1471,14 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.plate_tectonics.airy_root"><code class="docutils literal notranslate"><span class="pre">airy_root()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.plate_tectonics.angular_speed"><code class="docutils literal notranslate"><span class="pre">angular_speed()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.plate_tectonics.compose_euler_vectors"><code class="docutils literal notranslate"><span class="pre">compose_euler_vectors()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.plate_tectonics.compose_finite_rotations"><code class="docutils literal notranslate"><span class="pre">compose_finite_rotations()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.plate_tectonics.convergence_rate"><code class="docutils literal notranslate"><span class="pre">convergence_rate()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.plate_tectonics.diffuse_temperature"><code class="docutils literal notranslate"><span class="pre">diffuse_temperature()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.plate_tectonics.euler_velocity_x"><code class="docutils literal notranslate"><span class="pre">euler_velocity_x()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.plate_tectonics.euler_velocity_y"><code class="docutils literal notranslate"><span class="pre">euler_velocity_y()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.plate_tectonics.euler_velocity_z"><code class="docutils literal notranslate"><span class="pre">euler_velocity_z()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.plate_tectonics.fault_slip_rate"><code class="docutils literal notranslate"><span class="pre">fault_slip_rate()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.plate_tectonics.finite_rotation_matrix"><code class="docutils literal notranslate"><span class="pre">finite_rotation_matrix()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.plate_tectonics.flexural_deflection"><code class="docutils literal notranslate"><span class="pre">flexural_deflection()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.plate_tectonics.flexural_parameter"><code class="docutils literal notranslate"><span class="pre">flexural_parameter()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.plate_tectonics.flexural_rigidity"><code class="docutils literal notranslate"><span class="pre">flexural_rigidity()</span></code></a></li>
@@ -1165,10 +1486,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.plate_tectonics.halfspace_heat_flux"><code class="docutils literal notranslate"><span class="pre">halfspace_heat_flux()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.plate_tectonics.halfspace_temperature"><code class="docutils literal notranslate"><span class="pre">halfspace_temperature()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.plate_tectonics.hotspot_age"><code class="docutils literal notranslate"><span class="pre">hotspot_age()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.plate_tectonics.interpolate_finite_rotation"><code class="docutils literal notranslate"><span class="pre">interpolate_finite_rotation()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.plate_tectonics.mantle_rayleigh_number"><code class="docutils literal notranslate"><span class="pre">mantle_rayleigh_number()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.plate_tectonics.ocean_depth"><code class="docutils literal notranslate"><span class="pre">ocean_depth()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.plate_tectonics.plate_displacement"><code class="docutils literal notranslate"><span class="pre">plate_displacement()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.plate_tectonics.plate_speed"><code class="docutils literal notranslate"><span class="pre">plate_speed()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.plate_tectonics.rotate_position"><code class="docutils literal notranslate"><span class="pre">rotate_position()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.plate_tectonics.slab_pull_force"><code class="docutils literal notranslate"><span class="pre">slab_pull_force()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.plate_tectonics.spreading_age"><code class="docutils literal notranslate"><span class="pre">spreading_age()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.plate_tectonics.subduction_travel_time"><code class="docutils literal notranslate"><span class="pre">subduction_travel_time()</span></code></a></li>
@@ -1196,9 +1519,9 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
     </div>
   </div>
   
-  <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be"></script>
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -1208,7 +1531,7 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
   </p>
 </div>
       
@@ -1221,7 +1544,7 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.23.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.26.0.
 </p></div>
       
     </div>

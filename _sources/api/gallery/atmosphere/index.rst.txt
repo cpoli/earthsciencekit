@@ -126,14 +126,31 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. raw:: html
 
+    <div class="sphx-glr-thumbcontainer" tooltip="James Pollard Espy argued that storms are driven from below: rising air cools by expansion until its vapour condenses, and the latent heat set free keeps the cloud rising. Cloud base sits where the cooling parcel reaches its dew point, so it can be read from the surface dew-point depression, about 125 m per kelvin. Bolton&#x27;s (1980) condensation temperature makes the rule exact for this package&#x27;s thermodynamics: the lifted parcel cools at the dry rate of 9.8 K/km, its dew point falls at under 2 K/km, and the lines cross at the lifting condensation level.">
+
+.. only:: html
+
+  .. image:: /api/gallery/atmosphere/images/thumb/sphx_glr_plot_07_espy_cloud_base_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/atmosphere/plot_07_espy_cloud_base`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Espy's cloud base (1841)</div>
+    </div>
+
+
+.. raw:: html
+
     <div class="sphx-glr-thumbcontainer" tooltip="Gustav Magnus measured the pressure of water vapour in equilibrium with liquid water and fitted it with an exponential in temperature. Clausius later derived the same shape from thermodynamics. The package uses the Clausius-Clapeyron form with a constant latent heat. Over 0-40 °C it agrees with a modern Magnus fit (Alduchov and Eskridge, 1996) to within 5%, and both give the 6-7% increase per kelvin that makes warm air hold so much more water.">
 
 .. only:: html
 
-  .. image:: /api/gallery/atmosphere/images/thumb/sphx_glr_plot_07_magnus_vapour_pressure_thumb.png
+  .. image:: /api/gallery/atmosphere/images/thumb/sphx_glr_plot_08_magnus_vapour_pressure_thumb.png
     :alt:
 
-  :doc:`/api/gallery/atmosphere/plot_07_magnus_vapour_pressure`
+  :doc:`/api/gallery/atmosphere/plot_08_magnus_vapour_pressure`
 
 .. raw:: html
 
@@ -147,10 +164,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/atmosphere/images/thumb/sphx_glr_plot_08_buys_ballot_law_thumb.png
+  .. image:: /api/gallery/atmosphere/images/thumb/sphx_glr_plot_09_buys_ballot_law_thumb.png
     :alt:
 
-  :doc:`/api/gallery/atmosphere/plot_08_buys_ballot_law`
+  :doc:`/api/gallery/atmosphere/plot_09_buys_ballot_law`
 
 .. raw:: html
 
@@ -160,14 +177,31 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. raw:: html
 
+    <div class="sphx-glr-thumbcontainer" tooltip="Heinrich Hertz drew the first thermodynamic diagram for moist air: graphs from which the state of a rising parcel could be read as it passes through saturation, condensation and freezing. Once saturated, the parcel cools more slowly than the dry adiabat, because condensation releases latent heat, and the gap closes in cold air that holds little vapour. Here the condensate falls out at once (the pseudo-adiabat), and a parcel lifted at 5 m/s shows the kink at cloud base and the water it rains out.">
+
+.. only:: html
+
+  .. image:: /api/gallery/atmosphere/images/thumb/sphx_glr_plot_10_hertz_moist_adiabats_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/atmosphere/plot_10_hertz_moist_adiabats`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Hertz's moist adiabats (1884)</div>
+    </div>
+
+
+.. raw:: html
+
     <div class="sphx-glr-thumbcontainer" tooltip="Wilhelm von Bezold named the temperature a sample of air would have if brought adiabatically to a standard pressure. Unlike temperature it does not change when dry air rises or sinks, so it labels air masses. In a sounding whose temperature falls more slowly than 9.8 K/km, potential temperature increases with height and the column is stable. The conversion back to temperature recovers the sounding exactly.">
 
 .. only:: html
 
-  .. image:: /api/gallery/atmosphere/images/thumb/sphx_glr_plot_09_von_bezold_potential_temperature_thumb.png
+  .. image:: /api/gallery/atmosphere/images/thumb/sphx_glr_plot_11_von_bezold_potential_temperature_thumb.png
     :alt:
 
-  :doc:`/api/gallery/atmosphere/plot_09_von_bezold_potential_temperature`
+  :doc:`/api/gallery/atmosphere/plot_11_von_bezold_potential_temperature`
 
 .. raw:: html
 
@@ -181,10 +215,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/atmosphere/images/thumb/sphx_glr_plot_10_teisserenc_de_bort_stratosphere_thumb.png
+  .. image:: /api/gallery/atmosphere/images/thumb/sphx_glr_plot_12_teisserenc_de_bort_stratosphere_thumb.png
     :alt:
 
-  :doc:`/api/gallery/atmosphere/plot_10_teisserenc_de_bort_stratosphere`
+  :doc:`/api/gallery/atmosphere/plot_12_teisserenc_de_bort_stratosphere`
 
 .. raw:: html
 
@@ -198,10 +232,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/atmosphere/images/thumb/sphx_glr_plot_11_bjerknes_forecasting_programme_thumb.png
+  .. image:: /api/gallery/atmosphere/images/thumb/sphx_glr_plot_13_bjerknes_forecasting_programme_thumb.png
     :alt:
 
-  :doc:`/api/gallery/atmosphere/plot_11_bjerknes_forecasting_programme`
+  :doc:`/api/gallery/atmosphere/plot_13_bjerknes_forecasting_programme`
 
 .. raw:: html
 
@@ -215,10 +249,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/atmosphere/images/thumb/sphx_glr_plot_12_richardson_turbulence_criterion_thumb.png
+  .. image:: /api/gallery/atmosphere/images/thumb/sphx_glr_plot_14_richardson_turbulence_criterion_thumb.png
     :alt:
 
-  :doc:`/api/gallery/atmosphere/plot_12_richardson_turbulence_criterion`
+  :doc:`/api/gallery/atmosphere/plot_14_richardson_turbulence_criterion`
 
 .. raw:: html
 
@@ -232,10 +266,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/atmosphere/images/thumb/sphx_glr_plot_13_richardson_numerical_forecast_thumb.png
+  .. image:: /api/gallery/atmosphere/images/thumb/sphx_glr_plot_15_richardson_numerical_forecast_thumb.png
     :alt:
 
-  :doc:`/api/gallery/atmosphere/plot_13_richardson_numerical_forecast`
+  :doc:`/api/gallery/atmosphere/plot_15_richardson_numerical_forecast`
 
 .. raw:: html
 
@@ -249,10 +283,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/atmosphere/images/thumb/sphx_glr_plot_14_vaisala_brunt_buoyancy_frequency_thumb.png
+  .. image:: /api/gallery/atmosphere/images/thumb/sphx_glr_plot_16_vaisala_brunt_buoyancy_frequency_thumb.png
     :alt:
 
-  :doc:`/api/gallery/atmosphere/plot_14_vaisala_brunt_buoyancy_frequency`
+  :doc:`/api/gallery/atmosphere/plot_16_vaisala_brunt_buoyancy_frequency`
 
 .. raw:: html
 
@@ -266,10 +300,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/atmosphere/images/thumb/sphx_glr_plot_15_rossby_planetary_waves_thumb.png
+  .. image:: /api/gallery/atmosphere/images/thumb/sphx_glr_plot_17_rossby_planetary_waves_thumb.png
     :alt:
 
-  :doc:`/api/gallery/atmosphere/plot_15_rossby_planetary_waves`
+  :doc:`/api/gallery/atmosphere/plot_17_rossby_planetary_waves`
 
 .. raw:: html
 
@@ -283,14 +317,31 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/atmosphere/images/thumb/sphx_glr_plot_16_charney_eniac_forecast_thumb.png
+  .. image:: /api/gallery/atmosphere/images/thumb/sphx_glr_plot_18_charney_eniac_forecast_thumb.png
     :alt:
 
-  :doc:`/api/gallery/atmosphere/plot_16_charney_eniac_forecast`
+  :doc:`/api/gallery/atmosphere/plot_18_charney_eniac_forecast`
 
 .. raw:: html
 
       <div class="sphx-glr-thumbnail-title">Charney, Fjørtoft and von Neumann's ENIAC forecast (1950)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Mitchell Moncrieff and Martin Miller modelled tropical cumulonimbus and squall lines and named the energy that drives them the convective available potential energy: the work done by buoyancy on a parcel lifted from the surface, the area between the parcel curve and the sounding. A stable layer below the level of free convection costs energy instead, the convective inhibition. If all of CAPE became kinetic energy, the updraught would reach sqrt(2 CAPE). The sounding is the analytic one of Weisman and Klemp (1982), with surface moisture capped at 14 g/kg.">
+
+.. only:: html
+
+  .. image:: /api/gallery/atmosphere/images/thumb/sphx_glr_plot_19_moncrieff_miller_cape_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/atmosphere/plot_19_moncrieff_miller_cape`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Moncrieff and Miller's CAPE (1976)</div>
     </div>
 
 
@@ -310,16 +361,19 @@ limits; all examples use deterministic synthetic inputs and require no downloads
    /api/gallery/atmosphere/plot_04_hadley_circulation
    /api/gallery/atmosphere/plot_05_dalton_partial_pressures
    /api/gallery/atmosphere/plot_06_poisson_adiabat
-   /api/gallery/atmosphere/plot_07_magnus_vapour_pressure
-   /api/gallery/atmosphere/plot_08_buys_ballot_law
-   /api/gallery/atmosphere/plot_09_von_bezold_potential_temperature
-   /api/gallery/atmosphere/plot_10_teisserenc_de_bort_stratosphere
-   /api/gallery/atmosphere/plot_11_bjerknes_forecasting_programme
-   /api/gallery/atmosphere/plot_12_richardson_turbulence_criterion
-   /api/gallery/atmosphere/plot_13_richardson_numerical_forecast
-   /api/gallery/atmosphere/plot_14_vaisala_brunt_buoyancy_frequency
-   /api/gallery/atmosphere/plot_15_rossby_planetary_waves
-   /api/gallery/atmosphere/plot_16_charney_eniac_forecast
+   /api/gallery/atmosphere/plot_07_espy_cloud_base
+   /api/gallery/atmosphere/plot_08_magnus_vapour_pressure
+   /api/gallery/atmosphere/plot_09_buys_ballot_law
+   /api/gallery/atmosphere/plot_10_hertz_moist_adiabats
+   /api/gallery/atmosphere/plot_11_von_bezold_potential_temperature
+   /api/gallery/atmosphere/plot_12_teisserenc_de_bort_stratosphere
+   /api/gallery/atmosphere/plot_13_bjerknes_forecasting_programme
+   /api/gallery/atmosphere/plot_14_richardson_turbulence_criterion
+   /api/gallery/atmosphere/plot_15_richardson_numerical_forecast
+   /api/gallery/atmosphere/plot_16_vaisala_brunt_buoyancy_frequency
+   /api/gallery/atmosphere/plot_17_rossby_planetary_waves
+   /api/gallery/atmosphere/plot_18_charney_eniac_forecast
+   /api/gallery/atmosphere/plot_19_moncrieff_miller_cape
 
 
 .. only:: html

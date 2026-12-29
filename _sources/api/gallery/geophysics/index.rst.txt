@@ -279,14 +279,31 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. raw:: html
 
+    <div class="sphx-glr-thumbcontainer" tooltip="In 1968 the International Association of Geomagnetism and Aeronomy adopted one set of Gauss coefficients, for epoch 1965.0, as the reference model of the main field. Revised every five years since, the IGRF gives the field everywhere from a short table of g and h coefficients. Truncated at degree 3, the IGRF-13 field for 2020 already shows what a dipole cannot: the field is weakest over South America and the South Atlantic, and the compass points up to 20 degrees or more away from geographic north at mid-latitudes.">
+
+.. only:: html
+
+  .. image:: /api/gallery/geophysics/images/thumb/sphx_glr_plot_16_igrf_reference_field_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/geophysics/plot_16_igrf_reference_field`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">The International Geomagnetic Reference Field (1968)</div>
+    </div>
+
+
+.. raw:: html
+
     <div class="sphx-glr-thumbcontainer" tooltip="The twin GRACE satellites, launched in 2002, measured the distance between them to microns. Its changes gave a new gravity field every month, and the differences between months show where water, ice and groundwater moved. Each change of a Stokes coefficient becomes a layer of equivalent water, after allowing for the elastic Earth sinking under the load. A truncated expansion blurs a river basin&#x27;s water into a smooth bump: the resolution is limited by the highest degree, here 60.">
 
 .. only:: html
 
-  .. image:: /api/gallery/geophysics/images/thumb/sphx_glr_plot_16_grace_gravity_changes_thumb.png
+  .. image:: /api/gallery/geophysics/images/thumb/sphx_glr_plot_17_grace_gravity_changes_thumb.png
     :alt:
 
-  :doc:`/api/gallery/geophysics/plot_16_grace_gravity_changes`
+  :doc:`/api/gallery/geophysics/plot_17_grace_gravity_changes`
 
 .. raw:: html
 
@@ -319,7 +336,8 @@ limits; all examples use deterministic synthetic inputs and require no downloads
    /api/gallery/geophysics/plot_13_rikitake_two_disc_dynamo
    /api/gallery/geophysics/plot_14_king_hele_satellite_flattening
    /api/gallery/geophysics/plot_15_cox_doell_dalrymple_polarity_timescale
-   /api/gallery/geophysics/plot_16_grace_gravity_changes
+   /api/gallery/geophysics/plot_16_igrf_reference_field
+   /api/gallery/geophysics/plot_17_grace_gravity_changes
 
 
 .. only:: html

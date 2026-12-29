@@ -11,7 +11,7 @@
 <meta property="og:url" content="https://cpoli.github.io/earthsciencekit/api/hydrology.html" />
 <meta property="og:site_name" content="earthsciencekit" />
 <meta property="og:description" content="Domain hub · History · Examples · API reference Inspectable hydrology models of water on and under land; SI units unless stated otherwise." />
-<meta property="og:image" content="https://cpoli.github.io/earthsciencekit/_static/images/readme_hero.png" />
+<meta property="og:image" content="https://cpoli.github.io/earthsciencekit/_static/images/earthsciencekit_logo.png" />
 <meta property="og:image:alt" content="earthsciencekit" />
 <meta name="description" content="Domain hub · History · Examples · API reference Inspectable hydrology models of water on and under land; SI units unless stated otherwise." />
 
@@ -33,9 +33,9 @@
     </style>
   </noscript>
   
-  <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
+  
+  <link href="../_static/styles/theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx_autodoc_typehints.css?v=057ac668" />
@@ -45,23 +45,24 @@
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/earthsciencekit.css?v=62935cec" />
   
-  <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=18bd87630a240e9c25be"></script>
-  <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=366ec14ee10bffa6bf17"></script>
+  
+  <link rel=preload as=script href="../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17">
+<link rel=preload as=script href="../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17">
 
     <script src="../_static/documentation_options.js?v=f129cdf0"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/sg-tags.js?v=d80f6fa4"></script>
     <script src="../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
-    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'api/hydrology';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
     <link rel="canonical" href="https://cpoli.github.io/earthsciencekit/api/hydrology.html" />
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
@@ -92,7 +93,8 @@
   
   
   
-  <dialog id="pst-search-dialog">
+  
+  <dialog id="pst-search-dialog" tabindex="-1">
     
 <form class="bd-search d-flex align-items-center"
       action="../search.html"
@@ -107,7 +109,7 @@
          autocorrect="off"
          autocapitalize="off"
          spellcheck="false"/>
-  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+  <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
 </form>
   </dialog>
 
@@ -118,7 +120,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -137,8 +139,14 @@
   
   
   
+    
+    
+      
+    
+    
+    <img src="../_static/earthsciencekit_logo_transparent.png" class="logo__image only-light" alt="earthsciencekit logo"/>
+    <img src="../_static/earthsciencekit_logo_transparent.png" class="logo__image only-dark pst-js-only" alt="earthsciencekit logo"/>
   
-    <p class="title logo__title">earthsciencekit</p>
   
 </a></div>
     
@@ -190,10 +198,10 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
         </div>
       
@@ -202,14 +210,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -237,6 +245,17 @@
           
           <a href="https://pypi.org/project/earthsciencekit/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
         </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
 </ul></div>
       
     </div>
@@ -246,16 +265,16 @@
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
     </div>
   
 
   
-    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -269,7 +288,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -326,14 +345,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -360,6 +379,17 @@
           
           
           <a href="https://pypi.org/project/earthsciencekit/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
         </li>
 </ul></div>
         
@@ -390,6 +420,7 @@
 <li class="toctree-l1"><a class="reference internal" href="geophysics.html">earthsciencekit.geophysics</a></li>
 <li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">earthsciencekit.hydrology</a></li>
 <li class="toctree-l1"><a class="reference internal" href="glaciology.html">earthsciencekit.glaciology</a></li>
+<li class="toctree-l1"><a class="reference internal" href="geomorphology.html">earthsciencekit.geomorphology</a></li>
 </ul>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="integrators.html">earthsciencekit.integrators</a></li>
@@ -437,7 +468,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     
@@ -496,6 +527,12 @@ Equation: <code class="docutils literal notranslate"><span class="pre">np.log((m
 <span class="pre">displacement_height)</span> <span class="pre">/</span> <span class="pre">vapor_roughness)</span> <span class="pre">/</span> <span class="pre">(VON_KARMAN**2</span> <span class="pre">*</span> <span class="pre">wind_speed)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">aerodynamic_resistance</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">aerodynamic_resistance</span><span class="p">(</span><span class="mf">5.948839976204641</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mf">0.7357588823428847</span><span class="p">,</span> <span class="mf">0.2706705664732254</span><span class="p">))</span>
+<span class="go">2.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -522,6 +559,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">stomatal_resistance</span> <span class="pre">/</span> <span class="pre">active_leaf_area_index</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">bulk_surface_resistance</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">bulk_surface_resistance</span><span class="p">(</span><span class="mi">100</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
+<span class="go">50.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -548,6 +591,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">hydraulic_radius**(1</span> <span class="pre">/</span> <span class="pre">6)</span> <span class="pre">/</span> <span class="pre">roughness</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">chezy_from_manning</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">chezy_from_manning</span><span class="p">(</span><span class="mf">0.05</span><span class="p">,</span> <span class="mi">64</span><span class="p">))</span>
+<span class="go">40.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -576,6 +625,12 @@ velocity.</p>
 Equation: <code class="docutils literal notranslate"><span class="pre">chezy_coefficient</span> <span class="pre">*</span> <span class="pre">np.sqrt(hydraulic_radius</span> <span class="pre">*</span> <span class="pre">slope)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">chezy_velocity</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">chezy_velocity</span><span class="p">(</span><span class="mi">50</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mf">0.02</span><span class="p">))</span>
+<span class="go">10.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -608,6 +663,12 @@ Equation: <code class="docutils literal notranslate"><span class="pre">pumping_r
 <span class="pre">transmissivity</span> <span class="pre">*</span> <span class="pre">time)))</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">cooper_jacob_drawdown</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">cooper_jacob_drawdown</span><span class="p">(</span><span class="mf">12.566370614359172</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">)),</span> <span class="mi">6</span><span class="p">)</span>
+<span class="go">-0.577216</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -635,6 +696,12 @@ intercept <code class="docutils literal notranslate"><span class="pre">t0</span>
 Equation: <code class="docutils literal notranslate"><span class="pre">np.log(10)</span> <span class="pre">*</span> <span class="pre">pumping_rate</span> <span class="pre">/</span> <span class="pre">(4</span> <span class="pre">*</span> <span class="pre">np.pi</span> <span class="pre">*</span> <span class="pre">drawdown_per_log_cycle)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">cooper_jacob_transmissivity</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">cooper_jacob_transmissivity</span><span class="p">(</span><span class="mf">12.566370614359172</span><span class="p">,</span> <span class="mf">2.302585092994046</span><span class="p">))</span>
+<span class="go">1.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -663,6 +730,12 @@ the air is saturated.</p>
 Equation: <code class="docutils literal notranslate"><span class="pre">transfer_coefficient</span> <span class="pre">*</span> <span class="pre">(saturation_vapor_pressure</span> <span class="pre">-</span> <span class="pre">vapor_pressure)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">dalton_evaporation</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">dalton_evaporation</span><span class="p">(</span><span class="mi">3000</span><span class="p">,</span> <span class="mi">1000</span><span class="p">,</span> <span class="mf">1e-09</span><span class="p">)),</span> <span class="mi">11</span><span class="p">)</span>
+<span class="go">2e-06</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -690,6 +763,47 @@ returns a NumPy scalar; arrays broadcast.</p>
 Equation: <code class="docutils literal notranslate"><span class="pre">-hydraulic_conductivity</span> <span class="pre">*</span> <span class="pre">head_gradient</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">darcy_flux</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">darcy_flux</span><span class="p">(</span><span class="mf">0.0001</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.01</span><span class="p">)),</span> <span class="mi">11</span><span class="p">)</span>
+<span class="go">1e-06</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.hydrology.degree_day_melt">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.hydrology.</span></span><span class="sig-name descname"><span class="pre">degree_day_melt</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">temperature</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">degree_day_factor</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">threshold_temperature</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/hydrology/systems/snow.html#degree_day_melt"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.hydrology.degree_day_melt" title="Link to this definition">#</a></dt>
+<dd><p>Snowmelt rate from the air temperature by the degree-day method.</p>
+<p>Air temperature alone, the one weather variable measured almost everywhere, predicts melt well over days because it
+tracks most of the energy that reaches the snow.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>temperature</strong> (<em>float</em><em> or </em><em>array_like</em>) – K, mean air temperature over the period; constraint: positive.</p></li>
+<li><p><strong>degree_day_factor</strong> (<em>float</em><em> or </em><em>array_like</em>) – m/(K s) of water equivalent, about 3e-3 / 86400 (3 mm per degC per day) for snow; constraint: nonnegative.</p></li>
+<li><p><strong>threshold_temperature</strong> (<em>float</em><em> or </em><em>array_like</em>) – K, usually 273.15; constraint: positive.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [m/s] of water equivalent. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Finsterwalder and Schunk (1887): melt in proportion to the positive degree-days, for periods of a day or longer
+with snow present; the factor varies with season, site and snow age.
+Equation: <code class="docutils literal notranslate"><span class="pre">degree_day_factor</span> <span class="pre">*</span> <span class="pre">np.maximum(temperature</span> <span class="pre">-</span> <span class="pre">threshold_temperature,</span> <span class="pre">0)</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">degree_day_melt</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">degree_day_melt</span><span class="p">(</span><span class="mf">278.15</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mf">273.15</span><span class="p">))</span>
+<span class="go">10.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -718,6 +832,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">hydraulic_conductivity</span> <span class="pre">*</span> <span class="pre">(upstream_head**2</span> <span class="pre">-</span> <span class="pre">downstream_head**2)</span> <span class="pre">/</span> <span class="pre">(2</span> <span class="pre">*</span> <span class="pre">length)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">dupuit_discharge</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">dupuit_discharge</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">))</span>
+<span class="go">4.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -747,6 +867,48 @@ table.</p>
 Equation: <code class="docutils literal notranslate"><span class="pre">np.sqrt(upstream_head**2</span> <span class="pre">-</span> <span class="pre">(upstream_head**2</span> <span class="pre">-</span> <span class="pre">downstream_head**2)</span> <span class="pre">*</span> <span class="pre">distance</span> <span class="pre">/</span> <span class="pre">length)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">dupuit_head</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">dupuit_head</span><span class="p">(</span><span class="mi">50</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">100</span><span class="p">)),</span> <span class="mi">5</span><span class="p">)</span>
+<span class="go">4.12311</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.hydrology.exponential_water_content">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.hydrology.</span></span><span class="sig-name descname"><span class="pre">exponential_water_content</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">pressure_head</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">saturated_water_content</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">residual_water_content</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sorptive_number</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/hydrology/systems/soil_water.html#exponential_water_content"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.hydrology.exponential_water_content" title="Link to this definition">#</a></dt>
+<dd><p>Volumetric water content of an exponential (Gardner-Russo) soil.</p>
+<p>Water drains from the largest pores first, so the water content falls with suction; with the same exponent as
+Gardner’s conductivity, Richards’s equation becomes linear.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>pressure_head</strong> (<em>float</em><em> or </em><em>array_like</em>) – m, negative under suction; constraint: nonpositive.</p></li>
+<li><p><strong>saturated_water_content</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1; constraint: at most 1 and above residual_water_content.</p></li>
+<li><p><strong>residual_water_content</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1; constraint: nonnegative.</p></li>
+<li><p><strong>sorptive_number</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1/m, Gardner’s alpha; constraint: positive.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [1]. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>The retention curve paired with Gardner’s (1958) conductivity by Russo (1988); no air-entry value or hysteresis.
+Equation: <code class="docutils literal notranslate"><span class="pre">residual_water_content</span> <span class="pre">+</span> <span class="pre">(saturated_water_content</span> <span class="pre">-</span> <span class="pre">residual_water_content)</span> <span class="pre">*</span> <span class="pre">np.exp(sorptive_number</span> <span class="pre">*</span>
+<span class="pre">pressure_head)</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">exponential_water_content</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">exponential_water_content</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mf">0.4</span><span class="p">,</span> <span class="mf">0.05</span><span class="p">,</span> <span class="mi">2</span><span class="p">)),</span> <span class="mi">7</span><span class="p">)</span>
+<span class="go">0.0973673</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -775,6 +937,12 @@ magnitude as suction rises.</p>
 Equation: <code class="docutils literal notranslate"><span class="pre">saturated_conductivity</span> <span class="pre">*</span> <span class="pre">np.exp(sorptive_number</span> <span class="pre">*</span> <span class="pre">pressure_head)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">gardner_conductivity</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">gardner_conductivity</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mf">0.6931471805599453</span><span class="p">))</span>
+<span class="go">1.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -805,6 +973,12 @@ saturated conductivity.
 Equation: <code class="docutils literal notranslate"><span class="pre">saturated_conductivity</span> <span class="pre">*</span> <span class="pre">(1</span> <span class="pre">+</span> <span class="pre">suction_head</span> <span class="pre">*</span> <span class="pre">moisture_deficit</span> <span class="pre">/</span> <span class="pre">cumulative_infiltration)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">green_ampt_rate</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">green_ampt_rate</span><span class="p">(</span><span class="mf">0.5</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">))</span>
+<span class="go">4.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -834,6 +1008,12 @@ Equation: <code class="docutils literal notranslate"><span class="pre">(cumulati
 <span class="pre">(suction_head</span> <span class="pre">*</span> <span class="pre">moisture_deficit)))</span> <span class="pre">/</span> <span class="pre">saturated_conductivity</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">green_ampt_time</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">green_ampt_time</span><span class="p">(</span><span class="mf">1.718281828459045</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">)),</span> <span class="mi">6</span><span class="p">)</span>
+<span class="go">0.718282</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -862,6 +1042,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">final_rate</span> <span class="pre">*</span> <span class="pre">time</span> <span class="pre">+</span> <span class="pre">(initial_rate</span> <span class="pre">-</span> <span class="pre">final_rate)</span> <span class="pre">*</span> <span class="pre">(1</span> <span class="pre">-</span> <span class="pre">np.exp(-decay_constant</span> <span class="pre">*</span> <span class="pre">time))</span> <span class="pre">/</span> <span class="pre">decay_constant</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">horton_cumulative_infiltration</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">horton_cumulative_infiltration</span><span class="p">(</span><span class="mf">0.6931471805599453</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">)),</span> <span class="mi">5</span><span class="p">)</span>
+<span class="go">2.69315</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -891,6 +1077,12 @@ over the surface.</p>
 Equation: <code class="docutils literal notranslate"><span class="pre">final_rate</span> <span class="pre">+</span> <span class="pre">(initial_rate</span> <span class="pre">-</span> <span class="pre">final_rate)</span> <span class="pre">*</span> <span class="pre">np.exp(-decay_constant</span> <span class="pre">*</span> <span class="pre">time)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">horton_infiltration_rate</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">horton_infiltration_rate</span><span class="p">(</span><span class="mf">0.6931471805599453</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
+<span class="go">3.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -919,6 +1111,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">elevation</span> <span class="pre">+</span> <span class="pre">pressure</span> <span class="pre">/</span> <span class="pre">(density</span> <span class="pre">*</span> <span class="pre">gravity)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">hydraulic_head</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">hydraulic_head</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">9810</span><span class="p">,</span> <span class="mi">1000</span><span class="p">,</span> <span class="mf">9.81</span><span class="p">))</span>
+<span class="go">11.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -946,6 +1144,47 @@ a channel.</p>
 Equation: <code class="docutils literal notranslate"><span class="pre">width</span> <span class="pre">*</span> <span class="pre">depth</span> <span class="pre">/</span> <span class="pre">(width</span> <span class="pre">+</span> <span class="pre">2</span> <span class="pre">*</span> <span class="pre">depth)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">hydraulic_radius</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">hydraulic_radius</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="mi">1</span><span class="p">)),</span> <span class="mi">6</span><span class="p">)</span>
+<span class="go">0.666667</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.hydrology.kinematic_wave_celerity">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.hydrology.</span></span><span class="sig-name descname"><span class="pre">kinematic_wave_celerity</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">velocity</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">exponent</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/hydrology/systems/channels.html#kinematic_wave_celerity"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.hydrology.kinematic_wave_celerity" title="Link to this definition">#</a></dt>
+<dd><p>Speed at which a flood wave travels down a channel.</p>
+<p>A flood crest moves faster than the water in it, because deeper water flows faster: by 5/3 for Manning’s law in a
+wide channel.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>velocity</strong> (<em>float</em><em> or </em><em>array_like</em>) – m/s, the mean flow velocity; constraint: nonnegative.</p></li>
+<li><p><strong>exponent</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, <code class="docutils literal notranslate"><span class="pre">m</span></code> in the rating <code class="docutils literal notranslate"><span class="pre">Q</span> <span class="pre">=</span> <span class="pre">a</span> <span class="pre">A**m</span></code> (5/3 for Manning and 3/2 for Chezy in a wide channel); constraint:
+positive.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [m/s]. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Lighthill and Whitham (1955): <code class="docutils literal notranslate"><span class="pre">dQ/dA</span></code> of a single-valued rating, valid where inertia and the pressure gradient
+are negligible against friction and the bed slope; kinematic waves translate without attenuating.
+Equation: <code class="docutils literal notranslate"><span class="pre">exponent</span> <span class="pre">*</span> <span class="pre">velocity</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">kinematic_wave_celerity</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">kinematic_wave_celerity</span><span class="p">(</span><span class="mf">1.5</span><span class="p">,</span> <span class="mf">1.6666666666666667</span><span class="p">))</span>
+<span class="go">2.5</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -974,6 +1213,12 @@ standard of channel design.</p>
 Equation: <code class="docutils literal notranslate"><span class="pre">hydraulic_radius**(2</span> <span class="pre">/</span> <span class="pre">3)</span> <span class="pre">*</span> <span class="pre">np.sqrt(slope)</span> <span class="pre">/</span> <span class="pre">roughness</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">manning_velocity</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">manning_velocity</span><span class="p">(</span><span class="mf">0.04</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mf">0.0004</span><span class="p">)),</span> <span class="mi">5</span><span class="p">)</span>
+<span class="go">2.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1003,6 +1248,13 @@ the latest flows.</p>
 Equation: <code class="docutils literal notranslate"><span class="pre">[time_step</span> <span class="pre">-</span> <span class="pre">2</span> <span class="pre">K</span> <span class="pre">X,</span> <span class="pre">time_step</span> <span class="pre">+</span> <span class="pre">2</span> <span class="pre">K</span> <span class="pre">X,</span> <span class="pre">2</span> <span class="pre">K</span> <span class="pre">(1</span> <span class="pre">-</span> <span class="pre">X)</span> <span class="pre">-</span> <span class="pre">time_step]</span> <span class="pre">/</span> <span class="pre">(2</span> <span class="pre">K</span> <span class="pre">(1</span> <span class="pre">-</span> <span class="pre">X)</span> <span class="pre">+</span> <span class="pre">time_step)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">muskingum_coefficients</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">muskingum_coefficients</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mf">0.25</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="mi">6</span><span class="p">)</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
+<span class="go">[0.2, 0.6, 0.2]</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1030,6 +1282,13 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 <p>McCarthy (1938): <code class="docutils literal notranslate"><span class="pre">O[j+1]</span> <span class="pre">=</span> <span class="pre">C0</span> <span class="pre">I[j+1]</span> <span class="pre">+</span> <span class="pre">C1</span> <span class="pre">I[j]</span> <span class="pre">+</span> <span class="pre">C2</span> <span class="pre">O[j]</span></code>; choose the time step so that no coefficient is negative.
 Equation: <code class="docutils literal notranslate"><span class="pre">O[j</span> <span class="pre">+</span> <span class="pre">1]</span> <span class="pre">=</span> <span class="pre">C0</span> <span class="pre">*</span> <span class="pre">I[j</span> <span class="pre">+</span> <span class="pre">1]</span> <span class="pre">+</span> <span class="pre">C1</span> <span class="pre">*</span> <span class="pre">I[j]</span> <span class="pre">+</span> <span class="pre">C2</span> <span class="pre">*</span> <span class="pre">O[j]</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">muskingum_routing</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">muskingum_routing</span><span class="p">([</span><span class="mi">1</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">2</span><span class="p">],</span> <span class="mi">1</span><span class="p">,</span> <span class="mf">0.25</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="mi">5</span><span class="p">)</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
+<span class="go">[1.0, 1.4, 2.48]</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1061,6 +1320,12 @@ Equation: <code class="docutils literal notranslate"><span class="pre">time**(re
 <span class="pre">scipy.special.gamma(reservoirs))</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">nash_unit_hydrograph</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">nash_unit_hydrograph</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">)),</span> <span class="mi">6</span><span class="p">)</span>
+<span class="go">0.270671</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1093,6 +1358,12 @@ Equation: <code class="docutils literal notranslate"><span class="pre">(saturati
 <span class="pre">*</span> <span class="pre">aerodynamic_evaporation)</span> <span class="pre">/</span> <span class="pre">(saturation_slope(temperature)</span> <span class="pre">+</span> <span class="pre">psychrometric_constant(pressure))</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">penman_evaporation</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">penman_evaporation</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mf">273.15</span><span class="p">,</span> <span class="mf">1e-05</span><span class="p">,</span> <span class="mi">101325</span><span class="p">)),</span> <span class="mi">11</span><span class="p">)</span>
+<span class="go">5.95839e-06</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1128,6 +1399,12 @@ Equation: <code class="docutils literal notranslate"><span class="pre">(Delta</s
 <span class="pre">(LATENT_HEAT_VAPORIZATION</span> <span class="pre">*</span> <span class="pre">(Delta</span> <span class="pre">+</span> <span class="pre">gamma</span> <span class="pre">*</span> <span class="pre">(1</span> <span class="pre">+</span> <span class="pre">surface_resistance</span> <span class="pre">/</span> <span class="pre">aerodynamic_resistance)))</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">penman_monteith_evaporation</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">penman_monteith_evaporation</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mf">273.15</span><span class="p">,</span> <span class="mi">1000</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1004</span><span class="p">,</span> <span class="mi">1004</span><span class="p">,</span> <span class="mi">101325</span><span class="p">)),</span> <span class="mi">11</span><span class="p">)</span>
+<span class="go">2.28284e-06</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1152,6 +1429,12 @@ rather than latent heat.</p>
 Equation: <code class="docutils literal notranslate"><span class="pre">CP_DRY_AIR</span> <span class="pre">*</span> <span class="pre">pressure</span> <span class="pre">/</span> <span class="pre">(EPSILON_WATER</span> <span class="pre">*</span> <span class="pre">LATENT_HEAT_VAPORIZATION)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">psychrometric_constant</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">psychrometric_constant</span><span class="p">(</span><span class="mi">101325</span><span class="p">)),</span> <span class="mi">4</span><span class="p">)</span>
+<span class="go">65.4221</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1185,6 +1468,12 @@ Equation: <code class="docutils literal notranslate"><span class="pre">np.log(((
 <span class="pre">saturated_conductivity)</span> <span class="pre">/</span> <span class="pre">sorptive_number</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">richards_steady_head</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">richards_steady_head</span><span class="p">(</span><span class="mf">0.6931471805599453</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.5</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">)),</span> <span class="mi">6</span><span class="p">)</span>
+<span class="go">-0.287682</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1212,6 +1501,12 @@ enough to feed rivers.</p>
 Equation: <code class="docutils literal notranslate"><span class="pre">runoff</span> <span class="pre">/</span> <span class="pre">precipitation</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">runoff_coefficient</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">runoff_coefficient</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">6</span><span class="p">)),</span> <span class="mi">6</span><span class="p">)</span>
+<span class="go">0.166667</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1236,6 +1531,12 @@ difference.</p>
 Equation: <code class="docutils literal notranslate"><span class="pre">saturation_vapor_pressure(temperature)</span> <span class="pre">*</span> <span class="pre">LATENT_HEAT_VAPORIZATION</span> <span class="pre">/</span> <span class="pre">(R_VAPOR</span> <span class="pre">*</span> <span class="pre">temperature**2)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">saturation_slope</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">saturation_slope</span><span class="p">(</span><span class="mf">273.15</span><span class="p">)),</span> <span class="mi">4</span><span class="p">)</span>
+<span class="go">44.3761</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1262,6 +1563,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">darcy_flux</span> <span class="pre">/</span> <span class="pre">porosity</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">seepage_velocity</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">seepage_velocity</span><span class="p">(</span><span class="mf">1e-06</span><span class="p">,</span> <span class="mf">0.25</span><span class="p">))</span>
+<span class="go">4e-06</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1293,6 +1600,116 @@ storage, redistribution and a water table are neglected.</p>
 </dd></dl>
 
 <dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.hydrology.simulate_kinematic_wave">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.hydrology.</span></span><span class="sig-name descname"><span class="pre">simulate_kinematic_wave</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">inflow</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">length</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">width</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">roughness</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">slope</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">time</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">nodes</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">100</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/hydrology/systems/channels.html#simulate_kinematic_wave"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.hydrology.simulate_kinematic_wave" title="Link to this definition">#</a></dt>
+<dd><p>Route an inflow hydrograph down a wide channel as a kinematic wave.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>inflow</strong> (<em>array_like</em><em>, </em><em>shape</em><em> (</em><em>n</em><em>,</em><em>)</em>) – Positive upstream discharge at each sample of time, interpolated linearly between them [m^3/s].</p></li>
+<li><p><strong>length</strong> (<em>float</em>) – Positive scalar reach length [m].</p></li>
+<li><p><strong>width</strong> (<em>float</em>) – Positive scalar channel width [m].</p></li>
+<li><p><strong>roughness</strong> (<em>float</em>) – Positive scalar Manning n [s/m^(1/3)].</p></li>
+<li><p><strong>slope</strong> (<em>float</em>) – Positive scalar bed slope [1].</p></li>
+<li><p><strong>time</strong> (<em>array_like</em><em>, </em><em>shape</em><em> (</em><em>n</em><em>,</em><em>)</em>) – Nonnegative strictly increasing sampled times [s].</p></li>
+<li><p><strong>nodes</strong> (<em>int</em><em>, </em><em>optional</em>) – Number of equal cells along the reach, at least 2.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Outflow at the downstream end [m^3/s], water stored in the reach [m^3] and the discharge of every cell
+[m^3/s], labeled discharge_&lt;cell&gt; from upstream.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference internal" href="results.html#earthsciencekit.results.TimeSeries" title="earthsciencekit.results.TimeSeries">TimeSeries</a></p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Lighthill and Whitham (1955): <code class="docutils literal notranslate"><span class="pre">dA/dt</span> <span class="pre">+</span> <span class="pre">dQ/dx</span> <span class="pre">=</span> <span class="pre">0</span></code> with Manning’s uniform-flow rating for a wide rectangular
+channel, <code class="docutils literal notranslate"><span class="pre">Q</span> <span class="pre">=</span> <span class="pre">np.sqrt(slope)</span> <span class="pre">/</span> <span class="pre">(roughness</span> <span class="pre">*</span> <span class="pre">width**(2</span> <span class="pre">/</span> <span class="pre">3))</span> <span class="pre">*</span> <span class="pre">A**(5</span> <span class="pre">/</span> <span class="pre">3)</span></code> (hydraulic radius equal to the depth),
+by the method of lines with first-order upwind differences and <code class="docutils literal notranslate"><span class="pre">integrators.integrate_ode</span></code>. The reach starts in
+uniform flow at the first inflow. The upwind scheme adds numerical diffusion that attenuates the peak slightly;
+refine the cells to reduce it. There are no backwater effects, lateral inflow or floodplain storage.</p>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.hydrology.simulate_richards_column">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.hydrology.</span></span><span class="sig-name descname"><span class="pre">simulate_richards_column</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">column_height</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">surface_flux</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">saturated_conductivity</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sorptive_number</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">saturated_water_content</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">residual_water_content</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">time</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">nodes</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">50</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">initial_head</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/hydrology/systems/soil_water.html#simulate_richards_column"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.hydrology.simulate_richards_column" title="Link to this definition">#</a></dt>
+<dd><p>Transient Richards flow between a water table and a soil surface with a prescribed flux.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>column_height</strong> (<em>float</em>) – Positive scalar height of the soil surface above the water table [m].</p></li>
+<li><p><strong>surface_flux</strong> (<em>float</em>) – Scalar flux through the surface from the first sample on, positive upward (evaporation) and negative downward
+(infiltration), above <code class="docutils literal notranslate"><span class="pre">-saturated_conductivity</span></code> [m/s].</p></li>
+<li><p><strong>saturated_conductivity</strong> (<em>float</em>) – Positive scalar [m/s].</p></li>
+<li><p><strong>sorptive_number</strong> (<em>float</em>) – Positive scalar Gardner alpha [1/m].</p></li>
+<li><p><strong>saturated_water_content</strong> (<em>float</em>) – Scalar water contents, saturated above residual, in [0, 1] [1].</p></li>
+<li><p><strong>residual_water_content</strong> (<em>float</em>) – Scalar water contents, saturated above residual, in [0, 1] [1].</p></li>
+<li><p><strong>time</strong> (<em>array_like</em>) – Nonnegative strictly increasing sampled times [s].</p></li>
+<li><p><strong>nodes</strong> (<em>int</em><em>, </em><em>optional</em>) – Number of equal cells between the water table and the surface, at least 3.</p></li>
+<li><p><strong>initial_head</strong> (<em>array_like</em><em>, </em><em>shape</em><em> (</em><em>nodes</em><em>,</em><em>)</em><em>, </em><em>optional</em>) – Nonpositive pressure head at the cell centres from the bottom up at the first sample [m]; hydrostatic
+equilibrium with the water table, <code class="docutils literal notranslate"><span class="pre">-height</span></code>, by default.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Water stored above the residual content [m], the flux across the water table [m/s] (positive upward, so
+recharge is negative) and the pressure head of every cell [m], labeled pressure_head_&lt;cell&gt; from the bottom.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference internal" href="results.html#earthsciencekit.results.TimeSeries" title="earthsciencekit.results.TimeSeries">TimeSeries</a></p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Richards’s (1931) equation in mixed form, <code class="docutils literal notranslate"><span class="pre">d(theta)/dt</span> <span class="pre">=</span> <span class="pre">-dq/dz</span></code> with <code class="docutils literal notranslate"><span class="pre">q</span> <span class="pre">=</span> <span class="pre">-K(h)</span> <span class="pre">(dh/dz</span> <span class="pre">+</span> <span class="pre">1)</span></code>, by the method
+of lines with <code class="docutils literal notranslate"><span class="pre">integrators.integrate_ode</span></code> (BDF): the water content of each cell is the state, as in Celia et al.
+(1990), so the scheme conserves water to the solver tolerance. The soil has Gardner’s conductivity and the
+exponential retention of <a class="reference internal" href="#earthsciencekit.hydrology.exponential_water_content" title="earthsciencekit.hydrology.exponential_water_content"><code class="xref py py-func docutils literal notranslate"><span class="pre">exponential_water_content()</span></code></a>, so the flux is linear in <code class="docutils literal notranslate"><span class="pre">u</span> <span class="pre">=</span> <span class="pre">exp(alpha</span> <span class="pre">h)</span></code>; the
+face fluxes are exponentially fitted, exact for steady flow, and the column relaxes to
+<a class="reference internal" href="#earthsciencekit.hydrology.richards_steady_head" title="earthsciencekit.hydrology.richards_steady_head"><code class="xref py py-func docutils literal notranslate"><span class="pre">richards_steady_head()</span></code></a> at the cell centres. The water table is held at zero head, there is no ponding or
+hysteresis, and the soil is homogeneous.</p>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.hydrology.snowpack_water_equivalent">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.hydrology.</span></span><span class="sig-name descname"><span class="pre">snowpack_water_equivalent</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">temperature</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">precipitation</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">degree_day_factor</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">threshold_temperature</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">time_step</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/hydrology/systems/snow.html#snowpack_water_equivalent"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.hydrology.snowpack_water_equivalent" title="Link to this definition">#</a></dt>
+<dd><p>Snow water equivalent and water released by a degree-day snowpack.</p>
+<p>Snow stores winter precipitation and releases it as melt in spring, the delay that shapes the hydrograph of every
+mountain river.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>temperature</strong> (<em>array_like</em><em>, </em><em>shape</em><em> (</em><em>n</em><em>,</em><em>)</em>) – K, mean air temperature of each time step; constraint: positive vector.</p></li>
+<li><p><strong>precipitation</strong> (<em>array_like</em><em>, </em><em>shape</em><em> (</em><em>n</em><em>,</em><em>)</em>) – m of water equivalent in each time step; constraint: nonnegative vector.</p></li>
+<li><p><strong>degree_day_factor</strong> (<em>float</em>) – m/(K s); constraint: nonnegative scalar.</p></li>
+<li><p><strong>threshold_temperature</strong> (<em>float</em>) – K, below or at which precipitation is snow and above which snow melts; constraint: positive scalar.</p></li>
+<li><p><strong>time_step</strong> (<em>float</em>) – s; constraint: positive scalar.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [m]: the snow water equivalent at the end of each step and the water released in it (rain plus
+melt) on the last axis.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>ndarray, shape (n, 2)</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>A single-layer degree-day snowpack starting bare: snowfall accumulates, melt is <a class="reference internal" href="#earthsciencekit.hydrology.degree_day_melt" title="earthsciencekit.hydrology.degree_day_melt"><code class="xref py py-func docutils literal notranslate"><span class="pre">degree_day_melt()</span></code></a> times the
+step and cannot exceed the snow present, and rain passes straight through. There is no refreezing, liquid storage
+or sublimation.
+Equation: <code class="docutils literal notranslate"><span class="pre">melt</span> <span class="pre">=</span> <span class="pre">min(swe</span> <span class="pre">+</span> <span class="pre">snowfall,</span> <span class="pre">degree_day_factor</span> <span class="pre">*</span> <span class="pre">max(T</span> <span class="pre">-</span> <span class="pre">T0,</span> <span class="pre">0)</span> <span class="pre">*</span> <span class="pre">time_step)</span></code>,
+<code class="docutils literal notranslate"><span class="pre">swe</span> <span class="pre">=</span> <span class="pre">swe</span> <span class="pre">+</span> <span class="pre">snowfall</span> <span class="pre">-</span> <span class="pre">melt</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">snowpack_water_equivalent</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">snowpack_water_equivalent</span><span class="p">([</span><span class="mi">270</span><span class="p">,</span> <span class="mi">275</span><span class="p">],</span> <span class="p">[</span><span class="mf">0.01</span><span class="p">,</span> <span class="mf">0.002</span><span class="p">],</span> <span class="mf">0.001</span><span class="p">,</span> <span class="mf">273.15</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="mi">7</span><span class="p">)</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
+<span class="go">[[0.01, 0.0], [0.0063, 0.0057]]</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
 <dt class="sig sig-object py" id="earthsciencekit.hydrology.stream_length">
 <span class="sig-prename descclassname"><span class="pre">earthsciencekit.hydrology.</span></span><span class="sig-name descname"><span class="pre">stream_length</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">order</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">first_order_length</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">length_ratio</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/hydrology/systems/catchments.html#stream_length"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.hydrology.stream_length" title="Link to this definition">#</a></dt>
 <dd><p>Mean length of the streams of a given order.</p>
@@ -1317,6 +1734,12 @@ storage, redistribution and a water table are neglected.</p>
 Equation: <code class="docutils literal notranslate"><span class="pre">first_order_length</span> <span class="pre">*</span> <span class="pre">length_ratio**(order</span> <span class="pre">-</span> <span class="pre">1)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">stream_length</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">stream_length</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">100</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
+<span class="go">400.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1345,6 +1768,12 @@ bifurcation ratio.</p>
 Equation: <code class="docutils literal notranslate"><span class="pre">bifurcation_ratio**(highest_order</span> <span class="pre">-</span> <span class="pre">order)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">stream_number</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">stream_number</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">))</span>
+<span class="go">16.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1377,6 +1806,12 @@ Equation: <code class="docutils literal notranslate"><span class="pre">pumping_r
 <span class="pre">transmissivity</span> <span class="pre">*</span> <span class="pre">time))</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">theis_drawdown</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">theis_drawdown</span><span class="p">(</span><span class="mf">12.566370614359172</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">)),</span> <span class="mi">6</span><span class="p">)</span>
+<span class="go">0.219384</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1405,6 +1840,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">saturated_transmissivity</span> <span class="pre">*</span> <span class="pre">np.exp(-mean_index)</span> <span class="pre">*</span> <span class="pre">np.exp(-mean_deficit</span> <span class="pre">/</span> <span class="pre">scaling_depth)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">topmodel_baseflow</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">topmodel_baseflow</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">)),</span> <span class="mi">6</span><span class="p">)</span>
+<span class="go">0.735759</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1435,6 +1876,12 @@ returns a NumPy scalar; arrays broadcast.</p>
 Equation: <code class="docutils literal notranslate"><span class="pre">mean_deficit</span> <span class="pre">+</span> <span class="pre">scaling_depth</span> <span class="pre">*</span> <span class="pre">(mean_index</span> <span class="pre">-</span> <span class="pre">topographic_index)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">topmodel_deficit</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">topmodel_deficit</span><span class="p">(</span><span class="mf">0.1</span><span class="p">,</span> <span class="mi">7</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mf">0.05</span><span class="p">))</span>
+<span class="go">0.05</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1463,6 +1910,12 @@ exponentially with deficit.
 Equation: <code class="docutils literal notranslate"><span class="pre">np.log(specific_area</span> <span class="pre">/</span> <span class="pre">np.tan(slope))</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">topographic_index</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">topographic_index</span><span class="p">(</span><span class="mf">2.718281828459045</span><span class="p">,</span> <span class="mf">0.7853981633974483</span><span class="p">))</span>
+<span class="go">1.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1489,6 +1942,13 @@ bursts of excess rainfall, each shifted and scaled.</p>
 <p>Sherman (1932): linear superposition and time invariance; baseflow and losses are removed beforehand.
 Equation: <code class="docutils literal notranslate"><span class="pre">np.convolve(excess_rainfall,</span> <span class="pre">unit_hydrograph)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">unit_hydrograph_convolution</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">unit_hydrograph_convolution</span><span class="p">([</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">],</span> <span class="p">[</span><span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">]),</span> <span class="mi">4</span><span class="p">)</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
+<span class="go">[3.0, 10.0, 13.0, 10.0]</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1515,6 +1975,12 @@ Invalid, empty, nonreal or nonfinite inputs raise ValueError.</p>
 Equation: <code class="docutils literal notranslate"><span class="pre">-conductivity</span> <span class="pre">*</span> <span class="pre">(pressure_head_gradient</span> <span class="pre">+</span> <span class="pre">1)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">unsaturated_darcy_flux</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">unsaturated_darcy_flux</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="o">-</span><span class="mi">3</span><span class="p">))</span>
+<span class="go">4.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1544,6 +2010,12 @@ mm/day) may be used throughout.
 Equation: <code class="docutils literal notranslate"><span class="pre">precipitation</span> <span class="pre">-</span> <span class="pre">evapotranspiration</span> <span class="pre">-</span> <span class="pre">runoff</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">water_balance</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">water_balance</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">))</span>
+<span class="go">1.5</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1567,6 +2039,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">scipy.special.exp1(u)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.hydrology</span><span class="w"> </span><span class="kn">import</span> <span class="n">well_function</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">well_function</span><span class="p">(</span><span class="mi">1</span><span class="p">)),</span> <span class="mi">6</span><span class="p">)</span>
+<span class="go">0.219384</span>
+</pre></div>
+</div>
 </dd></dl>
 
 </section>
@@ -1606,7 +2084,7 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
             
             
               
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
@@ -1626,8 +2104,10 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.hydrology.cooper_jacob_transmissivity"><code class="docutils literal notranslate"><span class="pre">cooper_jacob_transmissivity()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.hydrology.dalton_evaporation"><code class="docutils literal notranslate"><span class="pre">dalton_evaporation()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.hydrology.darcy_flux"><code class="docutils literal notranslate"><span class="pre">darcy_flux()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.hydrology.degree_day_melt"><code class="docutils literal notranslate"><span class="pre">degree_day_melt()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.hydrology.dupuit_discharge"><code class="docutils literal notranslate"><span class="pre">dupuit_discharge()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.hydrology.dupuit_head"><code class="docutils literal notranslate"><span class="pre">dupuit_head()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.hydrology.exponential_water_content"><code class="docutils literal notranslate"><span class="pre">exponential_water_content()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.hydrology.gardner_conductivity"><code class="docutils literal notranslate"><span class="pre">gardner_conductivity()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.hydrology.green_ampt_rate"><code class="docutils literal notranslate"><span class="pre">green_ampt_rate()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.hydrology.green_ampt_time"><code class="docutils literal notranslate"><span class="pre">green_ampt_time()</span></code></a></li>
@@ -1635,6 +2115,7 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.hydrology.horton_infiltration_rate"><code class="docutils literal notranslate"><span class="pre">horton_infiltration_rate()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.hydrology.hydraulic_head"><code class="docutils literal notranslate"><span class="pre">hydraulic_head()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.hydrology.hydraulic_radius"><code class="docutils literal notranslate"><span class="pre">hydraulic_radius()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.hydrology.kinematic_wave_celerity"><code class="docutils literal notranslate"><span class="pre">kinematic_wave_celerity()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.hydrology.manning_velocity"><code class="docutils literal notranslate"><span class="pre">manning_velocity()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.hydrology.muskingum_coefficients"><code class="docutils literal notranslate"><span class="pre">muskingum_coefficients()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.hydrology.muskingum_routing"><code class="docutils literal notranslate"><span class="pre">muskingum_routing()</span></code></a></li>
@@ -1647,6 +2128,9 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.hydrology.saturation_slope"><code class="docutils literal notranslate"><span class="pre">saturation_slope()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.hydrology.seepage_velocity"><code class="docutils literal notranslate"><span class="pre">seepage_velocity()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.hydrology.simulate_infiltration"><code class="docutils literal notranslate"><span class="pre">simulate_infiltration()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.hydrology.simulate_kinematic_wave"><code class="docutils literal notranslate"><span class="pre">simulate_kinematic_wave()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.hydrology.simulate_richards_column"><code class="docutils literal notranslate"><span class="pre">simulate_richards_column()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.hydrology.snowpack_water_equivalent"><code class="docutils literal notranslate"><span class="pre">snowpack_water_equivalent()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.hydrology.stream_length"><code class="docutils literal notranslate"><span class="pre">stream_length()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.hydrology.stream_number"><code class="docutils literal notranslate"><span class="pre">stream_number()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.hydrology.theis_drawdown"><code class="docutils literal notranslate"><span class="pre">theis_drawdown()</span></code></a></li>
@@ -1681,9 +2165,9 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
     </div>
   </div>
   
-  <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be"></script>
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -1693,7 +2177,7 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
   </p>
 </div>
       
@@ -1706,7 +2190,7 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.23.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.26.0.
 </p></div>
       
     </div>

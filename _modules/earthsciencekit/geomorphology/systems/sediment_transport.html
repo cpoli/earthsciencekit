@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>earthsciencekit.geomorphology.systems.sediment_transport &#8212; earthsciencekit</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  
+  <link href="../../../../_static/styles/theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
+<link href="../../../../_static/styles/pydata-sphinx-theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
+
+    <link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sphinx_autodoc_typehints.css?v=057ac668" />
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/jupyterlite_sphinx.css?v=f676e775" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-binder.css?v=f4aeca0c" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/earthsciencekit.css?v=62935cec" />
+  
+  
+  <script defer src="../../../../_static/scripts/fontawesome.js?digest=366ec14ee10bffa6bf17"></script>
+  
+  <link rel=preload as=script href="../../../../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17">
+<link rel=preload as=script href="../../../../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17">
+
+    <script src="../../../../_static/documentation_options.js?v=f129cdf0"></script>
+    <script src="../../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../../../_static/sg-tags.js?v=d80f6fa4"></script>
+    <script src="../../../../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../../../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/earthsciencekit/geomorphology/systems/sediment_transport';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
+    <link rel="canonical" href="https://cpoli.github.io/earthsciencekit/_modules/earthsciencekit/geomorphology/systems/sediment_transport.html" />
+    <link rel="index" title="Index" href="../../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../../../_static/searchtools.js"></script>
+    <script src="../../../../_static/language_data.js"></script>
+    <script src="../../../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  
+  <dialog id="pst-search-dialog" tabindex="-1">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../../../_static/earthsciencekit_logo_transparent.png" class="logo__image only-light" alt="earthsciencekit logo"/>
+    <img src="../../../../_static/earthsciencekit_logo_transparent.png" class="logo__image only-dark pst-js-only" alt="earthsciencekit logo"/>
+  
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../subpackages/index.html">
+    Subpackages
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../history/index.html">
+    History
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../examples/index.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../api/index.html">
+    API
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/cpoli/earthsciencekit" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://pypi.org/project/earthsciencekit/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../subpackages/index.html">
+    Subpackages
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../history/index.html">
+    History
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../examples/index.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../api/index.html">
+    API
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/cpoli/earthsciencekit" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://pypi.org/project/earthsciencekit/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../../../index.html" class="nav-link">Module code</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">earthsciencekit.geomorphology.systems.sediment_transport</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for earthsciencekit.geomorphology.systems.sediment_transport</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""Sediment transport: settling, bed shear, the threshold of motion, suspension and bedload.</span>
+
+<span class="sd">SI units unless stated otherwise.</span>
+<span class="sd">"""</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit._validation</span><span class="w"> </span><span class="kn">import</span> <span class="n">model</span><span class="p">,</span> <span class="n">quantity</span><span class="p">,</span> <span class="n">require</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.constants</span><span class="w"> </span><span class="kn">import</span> <span class="n">VON_KARMAN</span>
+
+<span class="n">__all__</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s2">"stokes_settling_velocity"</span><span class="p">,</span>
+    <span class="s2">"ferguson_church_settling_velocity"</span><span class="p">,</span>
+    <span class="s2">"bed_shear_stress"</span><span class="p">,</span>
+    <span class="s2">"shear_velocity"</span><span class="p">,</span>
+    <span class="s2">"shields_number"</span><span class="p">,</span>
+    <span class="s2">"dimensionless_grain_size"</span><span class="p">,</span>
+    <span class="s2">"critical_shields_number"</span><span class="p">,</span>
+    <span class="s2">"keulegan_mean_velocity"</span><span class="p">,</span>
+    <span class="s2">"rouse_number"</span><span class="p">,</span>
+    <span class="s2">"rouse_concentration"</span><span class="p">,</span>
+    <span class="s2">"meyer_peter_muller_transport"</span><span class="p">,</span>
+    <span class="s2">"bedload_flux"</span><span class="p">,</span>
+<span class="p">]</span>
+
+
+<div class="viewcode-block" id="stokes_settling_velocity">
+<a class="viewcode-back" href="../../../../api/geomorphology.html#earthsciencekit.geomorphology.stokes_settling_velocity">[docs]</a>
+<span class="nd">@model</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">stokes_settling_velocity</span><span class="p">(</span><span class="n">diameter</span><span class="p">,</span> <span class="n">sediment_density</span><span class="p">,</span> <span class="n">fluid_density</span><span class="p">,</span> <span class="n">viscosity</span><span class="p">,</span> <span class="n">gravity</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Stokes settling velocity of a small sphere.</span>
+
+<span class="sd">    Fine grains fall so slowly that viscosity alone resists them, which is why silt and clay stay in suspension.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    diameter : float or array_like</span>
+<span class="sd">        m; constraint: positive.</span>
+<span class="sd">    sediment_density : float or array_like</span>
+<span class="sd">        kg/m^3; constraint: greater than fluid_density.</span>
+<span class="sd">    fluid_density : float or array_like</span>
+<span class="sd">        kg/m^3; constraint: positive.</span>
+<span class="sd">    viscosity : float or array_like</span>
+<span class="sd">        Pa s, dynamic viscosity of the fluid; constraint: positive.</span>
+<span class="sd">    gravity : float or array_like</span>
+<span class="sd">        m/s^2; constraint: positive.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    numpy scalar or ndarray</span>
+<span class="sd">        Model value [m/s], positive downward. Scalar input returns a NumPy scalar; arrays broadcast.</span>
+
+<span class="sd">    Notes</span>
+<span class="sd">    -----</span>
+<span class="sd">    Stokes (1851): a smooth sphere at particle Reynolds number below about 1, roughly quartz finer than 0.1 mm in water.</span>
+<span class="sd">    Equation: ``(sediment_density - fluid_density) * gravity * diameter**2 / (18 * viscosity)``.</span>
+<span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
+<span class="sd">    NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.geomorphology import stokes_settling_velocity</span>
+<span class="sd">    &gt;&gt;&gt; round(float(stokes_settling_velocity(0.0001, 2650, 1000, 0.001, 9.81)), 14)</span>
+<span class="sd">    0.0089925</span>
+<span class="sd">    """</span>
+    <span class="n">diameter</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"diameter"</span><span class="p">,</span> <span class="n">diameter</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">sediment_density</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"sediment_density"</span><span class="p">,</span> <span class="n">sediment_density</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">fluid_density</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"fluid_density"</span><span class="p">,</span> <span class="n">fluid_density</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">viscosity</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"viscosity"</span><span class="p">,</span> <span class="n">viscosity</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">gravity</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"gravity"</span><span class="p">,</span> <span class="n">gravity</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">require</span><span class="p">(</span><span class="n">sediment_density</span> <span class="o">&gt;</span> <span class="n">fluid_density</span><span class="p">,</span> <span class="s2">"sediment must be denser than the fluid"</span><span class="p">)</span>
+    <span class="k">return</span> <span class="p">(</span><span class="n">sediment_density</span> <span class="o">-</span> <span class="n">fluid_density</span><span class="p">)</span> <span class="o">*</span> <span class="n">gravity</span> <span class="o">*</span> <span class="n">diameter</span><span class="o">**</span><span class="mi">2</span> <span class="o">/</span> <span class="p">(</span><span class="mi">18</span> <span class="o">*</span> <span class="n">viscosity</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="ferguson_church_settling_velocity">
+<a class="viewcode-back" href="../../../../api/geomorphology.html#earthsciencekit.geomorphology.ferguson_church_settling_velocity">[docs]</a>
+<span class="nd">@model</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">ferguson_church_settling_velocity</span><span class="p">(</span><span class="n">diameter</span><span class="p">,</span> <span class="n">sediment_density</span><span class="p">,</span> <span class="n">fluid_density</span><span class="p">,</span> <span class="n">kinematic_viscosity</span><span class="p">,</span> <span class="n">gravity</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Settling velocity of natural sand grains at any size.</span>
+
+<span class="sd">    One formula spans viscous settling of silt and drag-dominated settling of gravel, joining Stokes's law to the</span>
+<span class="sd">    turbulent limit.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    diameter : float or array_like</span>
+<span class="sd">        m, sieve diameter; constraint: positive.</span>
+<span class="sd">    sediment_density : float or array_like</span>
+<span class="sd">        kg/m^3; constraint: greater than fluid_density.</span>
+<span class="sd">    fluid_density : float or array_like</span>
+<span class="sd">        kg/m^3; constraint: positive.</span>
+<span class="sd">    kinematic_viscosity : float or array_like</span>
+<span class="sd">        m^2/s; constraint: positive.</span>
+<span class="sd">    gravity : float or array_like</span>
+<span class="sd">        m/s^2; constraint: positive.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    numpy scalar or ndarray</span>
+<span class="sd">        Model value [m/s], positive downward. Scalar input returns a NumPy scalar; arrays broadcast.</span>
+
+<span class="sd">    Notes</span>
+<span class="sd">    -----</span>
+<span class="sd">    Ferguson and Church (2004) with C1 = 18 and C2 = 1 for natural grains; Stokes's law for fine grains and a constant</span>
+<span class="sd">    drag coefficient for coarse ones; spheres need C2 = 0.4.</span>
+<span class="sd">    Equation: ``R * gravity * diameter**2 / (18 * kinematic_viscosity + np.sqrt(0.75 * R * gravity * diameter**3))`` with</span>
+<span class="sd">    ``R = sediment_density / fluid_density - 1``.</span>
+<span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
+<span class="sd">    NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.geomorphology import ferguson_church_settling_velocity</span>
+<span class="sd">    &gt;&gt;&gt; round(float(ferguson_church_settling_velocity(0.0001, 2650, 1000, 1e-06, 9.81)), 14)</span>
+<span class="sd">    0.00753413002789</span>
+<span class="sd">    """</span>
+    <span class="n">diameter</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"diameter"</span><span class="p">,</span> <span class="n">diameter</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">sediment_density</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"sediment_density"</span><span class="p">,</span> <span class="n">sediment_density</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">fluid_density</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"fluid_density"</span><span class="p">,</span> <span class="n">fluid_density</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">kinematic_viscosity</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"kinematic_viscosity"</span><span class="p">,</span> <span class="n">kinematic_viscosity</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">gravity</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"gravity"</span><span class="p">,</span> <span class="n">gravity</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">require</span><span class="p">(</span><span class="n">sediment_density</span> <span class="o">&gt;</span> <span class="n">fluid_density</span><span class="p">,</span> <span class="s2">"sediment must be denser than the fluid"</span><span class="p">)</span>
+    <span class="n">submerged</span> <span class="o">=</span> <span class="n">sediment_density</span> <span class="o">/</span> <span class="n">fluid_density</span> <span class="o">-</span> <span class="mi">1</span>
+    <span class="k">return</span> <span class="n">submerged</span> <span class="o">*</span> <span class="n">gravity</span> <span class="o">*</span> <span class="n">diameter</span><span class="o">**</span><span class="mi">2</span> <span class="o">/</span> <span class="p">(</span><span class="mi">18</span> <span class="o">*</span> <span class="n">kinematic_viscosity</span> <span class="o">+</span> <span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="mf">0.75</span> <span class="o">*</span> <span class="n">submerged</span> <span class="o">*</span> <span class="n">gravity</span> <span class="o">*</span> <span class="n">diameter</span><span class="o">**</span><span class="mi">3</span><span class="p">))</span></div>
+
+
+
+<div class="viewcode-block" id="bed_shear_stress">
+<a class="viewcode-back" href="../../../../api/geomorphology.html#earthsciencekit.geomorphology.bed_shear_stress">[docs]</a>
+<span class="nd">@model</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">bed_shear_stress</span><span class="p">(</span><span class="n">hydraulic_radius</span><span class="p">,</span> <span class="n">slope</span><span class="p">,</span> <span class="n">density</span><span class="p">,</span> <span class="n">gravity</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Mean bed shear stress of steady uniform flow.</span>
+
+<span class="sd">    The weight of the water resolved down the slope is balanced by friction on the bed, and that friction moves the</span>
+<span class="sd">    sediment.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    hydraulic_radius : float or array_like</span>
+<span class="sd">        m, the depth in a wide channel; constraint: nonnegative.</span>
+<span class="sd">    slope : float or array_like</span>
+<span class="sd">        1, tangent of the water-surface slope; constraint: nonnegative.</span>
+<span class="sd">    density : float or array_like</span>
+<span class="sd">        kg/m^3 of the fluid; constraint: positive.</span>
+<span class="sd">    gravity : float or array_like</span>
+<span class="sd">        m/s^2; constraint: positive.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    numpy scalar or ndarray</span>
+<span class="sd">        Model value [Pa]. Scalar input returns a NumPy scalar; arrays broadcast.</span>
+
+<span class="sd">    Notes</span>
+<span class="sd">    -----</span>
+<span class="sd">    The depth-slope product of steady uniform flow; bank friction and bedforms take part of it in real channels.</span>
+<span class="sd">    Equation: ``density * gravity * hydraulic_radius * slope``.</span>
+<span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
+<span class="sd">    NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.geomorphology import bed_shear_stress</span>
+<span class="sd">    &gt;&gt;&gt; float(bed_shear_stress(2, 0.001, 1000, 9.81))</span>
+<span class="sd">    19.62</span>
+<span class="sd">    """</span>
+    <span class="n">hydraulic_radius</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"hydraulic_radius"</span><span class="p">,</span> <span class="n">hydraulic_radius</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+    <span class="n">slope</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"slope"</span><span class="p">,</span> <span class="n">slope</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+    <span class="n">density</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"density"</span><span class="p">,</span> <span class="n">density</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">gravity</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"gravity"</span><span class="p">,</span> <span class="n">gravity</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">density</span> <span class="o">*</span> <span class="n">gravity</span> <span class="o">*</span> <span class="n">hydraulic_radius</span> <span class="o">*</span> <span class="n">slope</span></div>
+
+
+
+<div class="viewcode-block" id="shear_velocity">
+<a class="viewcode-back" href="../../../../api/geomorphology.html#earthsciencekit.geomorphology.shear_velocity">[docs]</a>
+<span class="nd">@model</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">shear_velocity</span><span class="p">(</span><span class="n">shear_stress</span><span class="p">,</span> <span class="n">density</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Shear velocity of a flow over its bed.</span>
+
+<span class="sd">    The bed shear stress expressed as a velocity sets the scale of near-bed turbulence.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    shear_stress : float or array_like</span>
+<span class="sd">        Pa; constraint: nonnegative.</span>
+<span class="sd">    density : float or array_like</span>
+<span class="sd">        kg/m^3 of the fluid; constraint: positive.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    numpy scalar or ndarray</span>
+<span class="sd">        Model value [m/s]. Scalar input returns a NumPy scalar; arrays broadcast.</span>
+
+<span class="sd">    Notes</span>
+<span class="sd">    -----</span>
+<span class="sd">    A definition; it applies to any turbulent boundary layer, in water or air.</span>
+<span class="sd">    Equation: ``np.sqrt(shear_stress / density)``.</span>
+<span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
+<span class="sd">    NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.geomorphology import shear_velocity</span>
+<span class="sd">    &gt;&gt;&gt; round(float(shear_velocity(19.62, 1000)), 12)</span>
+<span class="sd">    0.140071410359</span>
+<span class="sd">    """</span>
+    <span class="n">shear_stress</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"shear_stress"</span><span class="p">,</span> <span class="n">shear_stress</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+    <span class="n">density</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"density"</span><span class="p">,</span> <span class="n">density</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">shear_stress</span> <span class="o">/</span> <span class="n">density</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="shields_number">
+<a class="viewcode-back" href="../../../../api/geomorphology.html#earthsciencekit.geomorphology.shields_number">[docs]</a>
+<span class="nd">@model</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">shields_number</span><span class="p">(</span><span class="n">shear_stress</span><span class="p">,</span> <span class="n">diameter</span><span class="p">,</span> <span class="n">sediment_density</span><span class="p">,</span> <span class="n">fluid_density</span><span class="p">,</span> <span class="n">gravity</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Shields number, the dimensionless bed shear stress.</span>
+
+<span class="sd">    The ratio of the force that drives a grain to the submerged weight that holds it decides whether the bed moves.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    shear_stress : float or array_like</span>
+<span class="sd">        Pa; constraint: nonnegative.</span>
+<span class="sd">    diameter : float or array_like</span>
+<span class="sd">        m; constraint: positive.</span>
+<span class="sd">    sediment_density : float or array_like</span>
+<span class="sd">        kg/m^3; constraint: greater than fluid_density.</span>
+<span class="sd">    fluid_density : float or array_like</span>
+<span class="sd">        kg/m^3; constraint: positive.</span>
+<span class="sd">    gravity : float or array_like</span>
+<span class="sd">        m/s^2; constraint: positive.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    numpy scalar or ndarray</span>
+<span class="sd">        Model value [1]. Scalar input returns a NumPy scalar; arrays broadcast.</span>
+
+<span class="sd">    Notes</span>
+<span class="sd">    -----</span>
+<span class="sd">    Shields (1936): uniform cohesionless grains on a nearly flat bed.</span>
+<span class="sd">    Equation: ``shear_stress / ((sediment_density - fluid_density) * gravity * diameter)``.</span>
+<span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
+<span class="sd">    NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.geomorphology import shields_number</span>
+<span class="sd">    &gt;&gt;&gt; round(float(shields_number(19.62, 0.01, 2650, 1000, 9.81)), 12)</span>
+<span class="sd">    0.121212121212</span>
+<span class="sd">    """</span>
+    <span class="n">shear_stress</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"shear_stress"</span><span class="p">,</span> <span class="n">shear_stress</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+    <span class="n">diameter</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"diameter"</span><span class="p">,</span> <span class="n">diameter</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">sediment_density</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"sediment_density"</span><span class="p">,</span> <span class="n">sediment_density</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">fluid_density</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"fluid_density"</span><span class="p">,</span> <span class="n">fluid_density</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">gravity</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"gravity"</span><span class="p">,</span> <span class="n">gravity</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">require</span><span class="p">(</span><span class="n">sediment_density</span> <span class="o">&gt;</span> <span class="n">fluid_density</span><span class="p">,</span> <span class="s2">"sediment must be denser than the fluid"</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">shear_stress</span> <span class="o">/</span> <span class="p">((</span><span class="n">sediment_density</span> <span class="o">-</span> <span class="n">fluid_density</span><span class="p">)</span> <span class="o">*</span> <span class="n">gravity</span> <span class="o">*</span> <span class="n">diameter</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="dimensionless_grain_size">
+<a class="viewcode-back" href="../../../../api/geomorphology.html#earthsciencekit.geomorphology.dimensionless_grain_size">[docs]</a>
+<span class="nd">@model</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">dimensionless_grain_size</span><span class="p">(</span><span class="n">diameter</span><span class="p">,</span> <span class="n">sediment_density</span><span class="p">,</span> <span class="n">fluid_density</span><span class="p">,</span> <span class="n">kinematic_viscosity</span><span class="p">,</span> <span class="n">gravity</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Dimensionless grain size of a sediment in a fluid.</span>
+
+<span class="sd">    One number combines grain size, density and viscosity, so that a single curve gives the threshold of motion for</span>
+<span class="sd">    sand in water and in air.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    diameter : float or array_like</span>
+<span class="sd">        m; constraint: positive.</span>
+<span class="sd">    sediment_density : float or array_like</span>
+<span class="sd">        kg/m^3; constraint: greater than fluid_density.</span>
+<span class="sd">    fluid_density : float or array_like</span>
+<span class="sd">        kg/m^3; constraint: positive.</span>
+<span class="sd">    kinematic_viscosity : float or array_like</span>
+<span class="sd">        m^2/s; constraint: positive.</span>
+<span class="sd">    gravity : float or array_like</span>
+<span class="sd">        m/s^2; constraint: positive.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    numpy scalar or ndarray</span>
+<span class="sd">        Model value [1]. Scalar input returns a NumPy scalar; arrays broadcast.</span>
+
+<span class="sd">    Notes</span>
+<span class="sd">    -----</span>
+<span class="sd">    Soulsby and Whitehouse (1997); about 25 per millimetre of quartz in water at 20 degC.</span>
+<span class="sd">    Equation: ``diameter * ((sediment_density / fluid_density - 1) * gravity / kinematic_viscosity**2)**(1 / 3)``.</span>
+<span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
+<span class="sd">    NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.geomorphology import dimensionless_grain_size</span>
+<span class="sd">    &gt;&gt;&gt; round(float(dimensionless_grain_size(0.001, 2650, 1000, 1e-06, 9.81)), 10)</span>
+<span class="sd">    25.2959494002</span>
+<span class="sd">    """</span>
+    <span class="n">diameter</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"diameter"</span><span class="p">,</span> <span class="n">diameter</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">sediment_density</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"sediment_density"</span><span class="p">,</span> <span class="n">sediment_density</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">fluid_density</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"fluid_density"</span><span class="p">,</span> <span class="n">fluid_density</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">kinematic_viscosity</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"kinematic_viscosity"</span><span class="p">,</span> <span class="n">kinematic_viscosity</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">gravity</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"gravity"</span><span class="p">,</span> <span class="n">gravity</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">require</span><span class="p">(</span><span class="n">sediment_density</span> <span class="o">&gt;</span> <span class="n">fluid_density</span><span class="p">,</span> <span class="s2">"sediment must be denser than the fluid"</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">diameter</span> <span class="o">*</span> <span class="p">((</span><span class="n">sediment_density</span> <span class="o">/</span> <span class="n">fluid_density</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span> <span class="o">*</span> <span class="n">gravity</span> <span class="o">/</span> <span class="n">kinematic_viscosity</span><span class="o">**</span><span class="mi">2</span><span class="p">)</span> <span class="o">**</span> <span class="p">(</span><span class="mi">1</span> <span class="o">/</span> <span class="mi">3</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="critical_shields_number">
+<a class="viewcode-back" href="../../../../api/geomorphology.html#earthsciencekit.geomorphology.critical_shields_number">[docs]</a>
+<span class="nd">@model</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">critical_shields_number</span><span class="p">(</span><span class="n">dimensionless_grain_size</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Critical Shields number for the threshold of motion.</span>
+
+<span class="sd">    The Shields curve falls from fine to medium sand and levels off for gravel, where a grain moves once the bed</span>
+<span class="sd">    stress reaches about 5% of its submerged weight per unit area.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    dimensionless_grain_size : float or array_like</span>
+<span class="sd">        1, from :func:`dimensionless_grain_size`; constraint: positive.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    numpy scalar or ndarray</span>
+<span class="sd">        Model value [1]. Scalar input returns a NumPy scalar; arrays broadcast.</span>
+
+<span class="sd">    Notes</span>
+<span class="sd">    -----</span>
+<span class="sd">    Soulsby and Whitehouse (1997) fit to Shields's (1936) data, with the rise for fine grains; uniform cohesionless</span>
+<span class="sd">    grains on a flat bed, with a scatter of about a factor of two.</span>
+<span class="sd">    Equation: ``0.30 / (1 + 1.2 * D) + 0.055 * (1 - np.exp(-0.020 * D))`` with ``D = dimensionless_grain_size``.</span>
+<span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
+<span class="sd">    NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.geomorphology import critical_shields_number</span>
+<span class="sd">    &gt;&gt;&gt; round(float(critical_shields_number(10)), 13)</span>
+<span class="sd">    0.0330467316576</span>
+<span class="sd">    """</span>
+    <span class="n">size</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"dimensionless_grain_size"</span><span class="p">,</span> <span class="n">dimensionless_grain_size</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="k">return</span> <span class="mf">0.30</span> <span class="o">/</span> <span class="p">(</span><span class="mi">1</span> <span class="o">+</span> <span class="mf">1.2</span> <span class="o">*</span> <span class="n">size</span><span class="p">)</span> <span class="o">+</span> <span class="mf">0.055</span> <span class="o">*</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="o">-</span><span class="mf">0.020</span> <span class="o">*</span> <span class="n">size</span><span class="p">))</span></div>
+
+
+
+<div class="viewcode-block" id="keulegan_mean_velocity">
+<a class="viewcode-back" href="../../../../api/geomorphology.html#earthsciencekit.geomorphology.keulegan_mean_velocity">[docs]</a>
+<span class="nd">@model</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">keulegan_mean_velocity</span><span class="p">(</span><span class="n">shear_velocity</span><span class="p">,</span> <span class="n">depth</span><span class="p">,</span> <span class="n">roughness_height</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Depth-averaged velocity of a rough turbulent channel flow.</span>
+
+<span class="sd">    Integrating the logarithmic velocity profile over the depth turns a bed shear stress into the mean velocity a</span>
+<span class="sd">    current meter would record.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    shear_velocity : float or array_like</span>
+<span class="sd">        m/s; constraint: nonnegative.</span>
+<span class="sd">    depth : float or array_like</span>
+<span class="sd">        m; constraint: greater than roughness_height / 11.</span>
+<span class="sd">    roughness_height : float or array_like</span>
+<span class="sd">        m, Nikuradse's equivalent sand roughness, about 2.5 grain diameters on a flat bed; constraint: positive.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    numpy scalar or ndarray</span>
+<span class="sd">        Model value [m/s]. Scalar input returns a NumPy scalar; arrays broadcast.</span>
+
+<span class="sd">    Notes</span>
+<span class="sd">    -----</span>
+<span class="sd">    Keulegan (1938): fully rough flow in a wide channel with the von Karman constant 0.41; the depth should exceed</span>
+<span class="sd">    the roughness several times.</span>
+<span class="sd">    Equation: ``shear_velocity / VON_KARMAN * np.log(11 * depth / roughness_height)``.</span>
+<span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
+<span class="sd">    NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.geomorphology import keulegan_mean_velocity</span>
+<span class="sd">    &gt;&gt;&gt; round(float(keulegan_mean_velocity(0.1, 2, 0.022)), 11)</span>
+<span class="sd">    1.68481836073</span>
+<span class="sd">    """</span>
+    <span class="n">shear_velocity</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"shear_velocity"</span><span class="p">,</span> <span class="n">shear_velocity</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+    <span class="n">depth</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"depth"</span><span class="p">,</span> <span class="n">depth</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">roughness_height</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"roughness_height"</span><span class="p">,</span> <span class="n">roughness_height</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">require</span><span class="p">(</span><span class="mi">11</span> <span class="o">*</span> <span class="n">depth</span> <span class="o">&gt;</span> <span class="n">roughness_height</span><span class="p">,</span> <span class="s2">"depth must exceed roughness_height / 11"</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">shear_velocity</span> <span class="o">/</span> <span class="n">VON_KARMAN</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="mi">11</span> <span class="o">*</span> <span class="n">depth</span> <span class="o">/</span> <span class="n">roughness_height</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="rouse_number">
+<a class="viewcode-back" href="../../../../api/geomorphology.html#earthsciencekit.geomorphology.rouse_number">[docs]</a>
+<span class="nd">@model</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">rouse_number</span><span class="p">(</span><span class="n">settling_velocity</span><span class="p">,</span> <span class="n">shear_velocity</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Rouse number of suspended sediment.</span>
+
+<span class="sd">    Settling pulls grains down while turbulence mixes them up; the ratio of the two sets how evenly they fill the</span>
+<span class="sd">    flow.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    settling_velocity : float or array_like</span>
+<span class="sd">        m/s; constraint: nonnegative.</span>
+<span class="sd">    shear_velocity : float or array_like</span>
+<span class="sd">        m/s; constraint: positive.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    numpy scalar or ndarray</span>
+<span class="sd">        Model value [1]: below about 0.8 the load is nearly uniform, above about 2.5 it is bedload. Scalar input</span>
+<span class="sd">        returns a NumPy scalar; arrays broadcast.</span>
+
+<span class="sd">    Notes</span>
+<span class="sd">    -----</span>
+<span class="sd">    Rouse (1937), with the eddy diffusivity of sediment equal to that of momentum and the von Karman constant 0.41.</span>
+<span class="sd">    Equation: ``settling_velocity / (VON_KARMAN * shear_velocity)``.</span>
+<span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
+<span class="sd">    NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.geomorphology import rouse_number</span>
+<span class="sd">    &gt;&gt;&gt; float(rouse_number(0.041, 0.1))</span>
+<span class="sd">    1.0</span>
+<span class="sd">    """</span>
+    <span class="n">settling_velocity</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"settling_velocity"</span><span class="p">,</span> <span class="n">settling_velocity</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+    <span class="n">shear_velocity</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"shear_velocity"</span><span class="p">,</span> <span class="n">shear_velocity</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">settling_velocity</span> <span class="o">/</span> <span class="p">(</span><span class="n">VON_KARMAN</span> <span class="o">*</span> <span class="n">shear_velocity</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="rouse_concentration">
+<a class="viewcode-back" href="../../../../api/geomorphology.html#earthsciencekit.geomorphology.rouse_concentration">[docs]</a>
+<span class="nd">@model</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">rouse_concentration</span><span class="p">(</span><span class="n">height</span><span class="p">,</span> <span class="n">depth</span><span class="p">,</span> <span class="n">reference_height</span><span class="p">,</span> <span class="n">reference_concentration</span><span class="p">,</span> <span class="n">rouse_number</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Rouse profile of suspended-sediment concentration.</span>
+
+<span class="sd">    The balance of settling and turbulent mixing concentrates sediment near the bed, the more so the coarser the</span>
+<span class="sd">    grains.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    height : float or array_like</span>
+<span class="sd">        m above the bed; constraint: between reference_height and depth.</span>
+<span class="sd">    depth : float or array_like</span>
+<span class="sd">        m; constraint: greater than reference_height.</span>
+<span class="sd">    reference_height : float or array_like</span>
+<span class="sd">        m, where the concentration is known; constraint: positive.</span>
+<span class="sd">    reference_concentration : float or array_like</span>
+<span class="sd">        Any concentration unit, at the reference height; constraint: nonnegative.</span>
+<span class="sd">    rouse_number : float or array_like</span>
+<span class="sd">        1, from :func:`rouse_number`; constraint: nonnegative.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    numpy scalar or ndarray</span>
+<span class="sd">        Model value in the unit of reference_concentration. Scalar input returns a NumPy scalar; arrays broadcast.</span>
+
+<span class="sd">    Notes</span>
+<span class="sd">    -----</span>
+<span class="sd">    Rouse (1937): steady uniform flow with a parabolic eddy diffusivity and dilute suspension; zero at the surface.</span>
+<span class="sd">    Equation: ``reference_concentration * ((depth - height) / height * reference_height / (depth - reference_height))**rouse_number``.</span>
+<span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
+<span class="sd">    NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.geomorphology import rouse_concentration</span>
+<span class="sd">    &gt;&gt;&gt; round(float(rouse_concentration(0.5, 1, 0.05, 2, 1)), 12)</span>
+<span class="sd">    0.105263157895</span>
+<span class="sd">    """</span>
+    <span class="n">height</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"height"</span><span class="p">,</span> <span class="n">height</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">depth</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"depth"</span><span class="p">,</span> <span class="n">depth</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">reference_height</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"reference_height"</span><span class="p">,</span> <span class="n">reference_height</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">reference_concentration</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"reference_concentration"</span><span class="p">,</span> <span class="n">reference_concentration</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+    <span class="n">rouse_number</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"rouse_number"</span><span class="p">,</span> <span class="n">rouse_number</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+    <span class="n">require</span><span class="p">(</span><span class="n">reference_height</span> <span class="o">&lt;</span> <span class="n">depth</span><span class="p">,</span> <span class="s2">"reference_height must lie below the surface"</span><span class="p">)</span>
+    <span class="n">require</span><span class="p">((</span><span class="n">height</span> <span class="o">&gt;=</span> <span class="n">reference_height</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">height</span> <span class="o">&lt;=</span> <span class="n">depth</span><span class="p">),</span> <span class="s2">"height must lie between reference_height and depth"</span><span class="p">)</span>
+    <span class="n">ratio</span> <span class="o">=</span> <span class="p">(</span><span class="n">depth</span> <span class="o">-</span> <span class="n">height</span><span class="p">)</span> <span class="o">/</span> <span class="n">height</span> <span class="o">*</span> <span class="n">reference_height</span> <span class="o">/</span> <span class="p">(</span><span class="n">depth</span> <span class="o">-</span> <span class="n">reference_height</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">reference_concentration</span> <span class="o">*</span> <span class="n">ratio</span><span class="o">**</span><span class="n">rouse_number</span></div>
+
+
+
+<div class="viewcode-block" id="meyer_peter_muller_transport">
+<a class="viewcode-back" href="../../../../api/geomorphology.html#earthsciencekit.geomorphology.meyer_peter_muller_transport">[docs]</a>
+<span class="nd">@model</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">meyer_peter_muller_transport</span><span class="p">(</span><span class="n">shields_number</span><span class="p">,</span> <span class="n">critical_shields_number</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Meyer-Peter and Müller dimensionless bedload transport rate.</span>
+
+<span class="sd">    Bedload grows as the 3/2 power of the excess of the bed stress over its threshold, so a modest flood moves far</span>
+<span class="sd">    more gravel than a long ordinary flow.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    shields_number : float or array_like</span>
+<span class="sd">        1, from :func:`shields_number`; constraint: nonnegative.</span>
+<span class="sd">    critical_shields_number : float or array_like</span>
+<span class="sd">        1, 0.047 in the original fit; constraint: nonnegative.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    numpy scalar or ndarray</span>
+<span class="sd">        Model value [1], the Einstein number, zero below the threshold. Scalar input returns a NumPy scalar; arrays</span>
+<span class="sd">        broadcast.</span>
+
+<span class="sd">    Notes</span>
+<span class="sd">    -----</span>
+<span class="sd">    Meyer-Peter and Müller (1948): flume data for well-sorted sand and gravel on a plane bed, with the skin friction</span>
+<span class="sd">    part of the stress; Wong and Parker (2006) correct it to ``3.97 (theta - 0.0495)**1.5``.</span>
+<span class="sd">    Equation: ``8 * np.maximum(shields_number - critical_shields_number, 0)**1.5``.</span>
+<span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
+<span class="sd">    NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.geomorphology import meyer_peter_muller_transport</span>
+<span class="sd">    &gt;&gt;&gt; round(float(meyer_peter_muller_transport(0.147, 0.047)), 12)</span>
+<span class="sd">    0.252982212813</span>
+<span class="sd">    """</span>
+    <span class="n">shields_number</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"shields_number"</span><span class="p">,</span> <span class="n">shields_number</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+    <span class="n">critical_shields_number</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"critical_shields_number"</span><span class="p">,</span> <span class="n">critical_shields_number</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+    <span class="k">return</span> <span class="mi">8</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">maximum</span><span class="p">(</span><span class="n">shields_number</span> <span class="o">-</span> <span class="n">critical_shields_number</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span> <span class="o">**</span> <span class="mf">1.5</span></div>
+
+
+
+<div class="viewcode-block" id="bedload_flux">
+<a class="viewcode-back" href="../../../../api/geomorphology.html#earthsciencekit.geomorphology.bedload_flux">[docs]</a>
+<span class="nd">@model</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">bedload_flux</span><span class="p">(</span><span class="n">transport_rate</span><span class="p">,</span> <span class="n">diameter</span><span class="p">,</span> <span class="n">sediment_density</span><span class="p">,</span> <span class="n">fluid_density</span><span class="p">,</span> <span class="n">gravity</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Volumetric bedload flux per unit width from the Einstein number.</span>
+
+<span class="sd">    The dimensionless transport rate scales back to a volume of grains crossing each metre of channel width per</span>
+<span class="sd">    second.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    transport_rate : float or array_like</span>
+<span class="sd">        1, the Einstein number of :func:`meyer_peter_muller_transport`; constraint: nonnegative.</span>
+<span class="sd">    diameter : float or array_like</span>
+<span class="sd">        m; constraint: positive.</span>
+<span class="sd">    sediment_density : float or array_like</span>
+<span class="sd">        kg/m^3; constraint: greater than fluid_density.</span>
+<span class="sd">    fluid_density : float or array_like</span>
+<span class="sd">        kg/m^3; constraint: positive.</span>
+<span class="sd">    gravity : float or array_like</span>
+<span class="sd">        m/s^2; constraint: positive.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    numpy scalar or ndarray</span>
+<span class="sd">        Model value [m^2/s] of solid grains, without pore space. Scalar input returns a NumPy scalar; arrays broadcast.</span>
+
+<span class="sd">    Notes</span>
+<span class="sd">    -----</span>
+<span class="sd">    Einstein (1950) scaling; uniform grains.</span>
+<span class="sd">    Equation: ``transport_rate * np.sqrt((sediment_density / fluid_density - 1) * gravity * diameter) * diameter``.</span>
+<span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
+<span class="sd">    NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.geomorphology import bedload_flux</span>
+<span class="sd">    &gt;&gt;&gt; round(float(bedload_flux(1, 0.01, 2650, 1000, 9.81)), 14)</span>
+<span class="sd">    0.00402324495899</span>
+<span class="sd">    """</span>
+    <span class="n">transport_rate</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"transport_rate"</span><span class="p">,</span> <span class="n">transport_rate</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+    <span class="n">diameter</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"diameter"</span><span class="p">,</span> <span class="n">diameter</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">sediment_density</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"sediment_density"</span><span class="p">,</span> <span class="n">sediment_density</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">fluid_density</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"fluid_density"</span><span class="p">,</span> <span class="n">fluid_density</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">gravity</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"gravity"</span><span class="p">,</span> <span class="n">gravity</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">require</span><span class="p">(</span><span class="n">sediment_density</span> <span class="o">&gt;</span> <span class="n">fluid_density</span><span class="p">,</span> <span class="s2">"sediment must be denser than the fluid"</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">transport_rate</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">((</span><span class="n">sediment_density</span> <span class="o">/</span> <span class="n">fluid_density</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span> <span class="o">*</span> <span class="n">gravity</span> <span class="o">*</span> <span class="n">diameter</span><span class="p">)</span> <span class="o">*</span> <span class="n">diameter</span></div>
+
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  
+  <script defer src="../../../../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17"></script>
+<script defer src="../../../../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.26.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

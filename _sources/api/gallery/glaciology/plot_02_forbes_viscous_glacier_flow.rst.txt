@@ -28,7 +28,7 @@ fluid" flowing under its own weight. For a slab of uniform viscosity the
 velocity is a parabola in height, and its depth average is two-thirds of the
 surface speed.
 
-.. GENERATED FROM PYTHON SOURCE LINES 12-32
+.. GENERATED FROM PYTHON SOURCE LINES 12-33
 
 
 
@@ -46,6 +46,7 @@ surface speed.
 
     import matplotlib.pyplot as plt
     import numpy as np
+    from scipy.integrate import trapezoid
 
     from earthsciencekit.constants import GRAVITY, ICE_DENSITY, SECONDS_PER_YEAR
     from earthsciencekit.glaciology import driving_stress, viscous_slab_velocity
@@ -55,7 +56,7 @@ surface speed.
     fig, ax = plt.subplots()
     for viscosity in (2e13, 5e13, 1e14):
         velocity = viscous_slab_velocity(height, thickness, slope, viscosity, ICE_DENSITY, GRAVITY)
-        mean = np.trapezoid(velocity, height) / thickness
+        mean = trapezoid(velocity, height) / thickness
         assert np.isclose(mean, 2 / 3 * velocity[-1], rtol=1e-4)
         ax.plot(velocity * SECONDS_PER_YEAR, height, label=f"viscosity {viscosity:.0e} Pa s")
     stress = driving_stress(thickness, slope, ICE_DENSITY, GRAVITY)
@@ -67,7 +68,7 @@ surface speed.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.091 seconds)
+   **Total running time of the script:** (0 minutes 0.036 seconds)
 
 
 .. _sphx_glr_download_api_gallery_glaciology_plot_02_forbes_viscous_glacier_flow.py:

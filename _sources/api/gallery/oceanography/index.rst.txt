@@ -279,7 +279,7 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. raw:: html
 
-    <div class="sphx-glr-thumbcontainer" tooltip="The Thermodynamic Equation of Seawater 2010 replaced the 1980 equation of state with one derived from a Gibbs function, in Absolute Salinity and Conservative Temperature. Its density is curved in temperature: mixing two waters of equal density gives a denser mixture (cabbeling), which no linear equation of state can show. Here the simplified fit of Roquet et al. (2015) stands in for the full TEOS-10 polynomial.">
+    <div class="sphx-glr-thumbcontainer" tooltip="The Thermodynamic Equation of Seawater 2010 replaced the 1980 equation of state with one derived from a Gibbs function, in Absolute Salinity and Conservative Temperature. Its density is curved in temperature: mixing two waters of equal density gives a denser mixture (cabbeling), which no linear equation of state can show. The 75-term polynomial of the GSW toolbox reproduces TEOS-10; the simplified fit of Roquet et al. (2015) keeps its gradients but not its absolute density, and a linear law keeps neither.">
 
 .. only:: html
 

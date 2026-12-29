@@ -28,7 +28,7 @@ troughs. Because the crests are narrow, the mean surface lies ``k a**2 / 2``
 below the level of the orbit centres. The wave travels at the deep-water speed
 ``sqrt(g / k)``.
 
-.. GENERATED FROM PYTHON SOURCE LINES 12-45
+.. GENERATED FROM PYTHON SOURCE LINES 12-46
 
 
 
@@ -46,6 +46,7 @@ below the level of the orbit centres. The wave travels at the deep-water speed
 
     import matplotlib.pyplot as plt
     import numpy as np
+    from scipy.integrate import trapezoid
 
     from earthsciencekit.constants import GRAVITY
     from earthsciencekit.oceanography import deep_wave_speed, gerstner_orbit_radius
@@ -62,7 +63,7 @@ below the level of the orbit centres. The wave travels at the deep-water speed
 
     rest = np.linspace(0, wavelength, 4001)
     x, z = surface(rest, 0.0)
-    assert np.isclose(np.trapezoid(z, x) / wavelength, -k * amplitude**2 / 2, rtol=1e-6)
+    assert np.isclose(trapezoid(z, x) / wavelength, -k * amplitude**2 / 2, rtol=1e-6)
 
     fig, ax = plt.subplots(figsize=(8, 4.5))
     rest = np.linspace(-wavelength, 2 * wavelength, 6001)
@@ -80,7 +81,7 @@ below the level of the orbit centres. The wave travels at the deep-water speed
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.086 seconds)
+   **Total running time of the script:** (0 minutes 0.028 seconds)
 
 
 .. _sphx_glr_download_api_gallery_oceanography_plot_03_gerstner_trochoidal_wave.py:

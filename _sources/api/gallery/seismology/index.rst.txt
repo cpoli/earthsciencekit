@@ -194,14 +194,31 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. raw:: html
 
+    <div class="sphx-glr-thumbcontainer" tooltip="Harold Jeffreys and Keith Bullen fitted the arrival times of thousands of earthquakes to a spherically symmetric Earth and published travel times of P, S and the core phases out to 180 degrees. Their tables located earthquakes for half a century. Each ray keeps its ray parameter r sin(i) / v, so tracing rays through a layered sphere gives the travel-time curve, whose slope is the ray parameter. The rounded PREM-like P speeds below give direct P out to about 98 degrees, where rays graze the core, and core phases beyond about 113 degrees: the shadow zone between.">
+
+.. only:: html
+
+  .. image:: /api/gallery/seismology/images/thumb/sphx_glr_plot_11_jeffreys_bullen_travel_times_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/seismology/plot_11_jeffreys_bullen_travel_times`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Jeffreys and Bullen's travel-time tables (1940)</div>
+    </div>
+
+
+.. raw:: html
+
     <div class="sphx-glr-thumbcontainer" tooltip="Beno Gutenberg and Charles Richter found that the number of earthquakes of at least magnitude M falls as 10^(a - bM), with b close to 1: each magnitude unit brings ten times fewer events. A synthetic catalogue drawn from that law recovers b with Aki&#x27;s maximum-likelihood estimator.">
 
 .. only:: html
 
-  .. image:: /api/gallery/seismology/images/thumb/sphx_glr_plot_11_gutenberg_richter_law_thumb.png
+  .. image:: /api/gallery/seismology/images/thumb/sphx_glr_plot_12_gutenberg_richter_law_thumb.png
     :alt:
 
-  :doc:`/api/gallery/seismology/plot_11_gutenberg_richter_law`
+  :doc:`/api/gallery/seismology/plot_12_gutenberg_richter_law`
 
 .. raw:: html
 
@@ -215,10 +232,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/seismology/images/thumb/sphx_glr_plot_12_ricker_wavelet_thumb.png
+  .. image:: /api/gallery/seismology/images/thumb/sphx_glr_plot_13_ricker_wavelet_thumb.png
     :alt:
 
-  :doc:`/api/gallery/seismology/plot_12_ricker_wavelet`
+  :doc:`/api/gallery/seismology/plot_13_ricker_wavelet`
 
 .. raw:: html
 
@@ -232,10 +249,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/seismology/images/thumb/sphx_glr_plot_13_knopoff_q_thumb.png
+  .. image:: /api/gallery/seismology/images/thumb/sphx_glr_plot_14_knopoff_q_thumb.png
     :alt:
 
-  :doc:`/api/gallery/seismology/plot_13_knopoff_q`
+  :doc:`/api/gallery/seismology/plot_14_knopoff_q`
 
 .. raw:: html
 
@@ -249,10 +266,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/seismology/images/thumb/sphx_glr_plot_14_aki_seismic_moment_thumb.png
+  .. image:: /api/gallery/seismology/images/thumb/sphx_glr_plot_15_aki_seismic_moment_thumb.png
     :alt:
 
-  :doc:`/api/gallery/seismology/plot_14_aki_seismic_moment`
+  :doc:`/api/gallery/seismology/plot_15_aki_seismic_moment`
 
 .. raw:: html
 
@@ -266,10 +283,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/seismology/images/thumb/sphx_glr_plot_15_hanks_kanamori_moment_magnitude_thumb.png
+  .. image:: /api/gallery/seismology/images/thumb/sphx_glr_plot_16_hanks_kanamori_moment_magnitude_thumb.png
     :alt:
 
-  :doc:`/api/gallery/seismology/plot_15_hanks_kanamori_moment_magnitude`
+  :doc:`/api/gallery/seismology/plot_16_hanks_kanamori_moment_magnitude`
 
 .. raw:: html
 
@@ -283,10 +300,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/seismology/images/thumb/sphx_glr_plot_16_prem_travel_time_thumb.png
+  .. image:: /api/gallery/seismology/images/thumb/sphx_glr_plot_17_prem_travel_time_thumb.png
     :alt:
 
-  :doc:`/api/gallery/seismology/plot_16_prem_travel_time`
+  :doc:`/api/gallery/seismology/plot_17_prem_travel_time`
 
 .. raw:: html
 
@@ -314,12 +331,13 @@ limits; all examples use deterministic synthetic inputs and require no downloads
    /api/gallery/seismology/plot_08_zoeppritz_reflection
    /api/gallery/seismology/plot_09_richter_magnitude
    /api/gallery/seismology/plot_10_lehmann_inner_core
-   /api/gallery/seismology/plot_11_gutenberg_richter_law
-   /api/gallery/seismology/plot_12_ricker_wavelet
-   /api/gallery/seismology/plot_13_knopoff_q
-   /api/gallery/seismology/plot_14_aki_seismic_moment
-   /api/gallery/seismology/plot_15_hanks_kanamori_moment_magnitude
-   /api/gallery/seismology/plot_16_prem_travel_time
+   /api/gallery/seismology/plot_11_jeffreys_bullen_travel_times
+   /api/gallery/seismology/plot_12_gutenberg_richter_law
+   /api/gallery/seismology/plot_13_ricker_wavelet
+   /api/gallery/seismology/plot_14_knopoff_q
+   /api/gallery/seismology/plot_15_aki_seismic_moment
+   /api/gallery/seismology/plot_16_hanks_kanamori_moment_magnitude
+   /api/gallery/seismology/plot_17_prem_travel_time
 
 
 .. only:: html

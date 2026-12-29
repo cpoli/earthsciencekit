@@ -194,14 +194,31 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. raw:: html
 
+    <div class="sphx-glr-thumbcontainer" tooltip="Gerald North solved the Budyko-Sellers model with heat carried poleward by diffusion, D d/dx[(1 - x^2) dT/dx] in the sine of latitude x. Without ice the temperature has just two Legendre modes. With an ice edge where the temperature falls to -10 degC, the model has several equilibria for the same Sun. Lowering the solar constant grows the ice cap slowly, until it passes about 35 degrees and the planet freezes over. Once frozen, it stays frozen until the Sun is a third brighter, and a small polar cap cannot exist at all: the hysteresis of the ice-albedo feedback.">
+
+.. only:: html
+
+  .. image:: /api/gallery/climate/images/thumb/sphx_glr_plot_11_north_diffusive_energy_balance_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/climate/plot_11_north_diffusive_energy_balance`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">North's diffusive energy-balance model (1975)</div>
+    </div>
+
+
+.. raw:: html
+
     <div class="sphx-glr-thumbcontainer" tooltip="Klaus Hasselmann showed that slow climate variability needs no slow cause. The ocean integrates fast, random weather forcing, just as a heavy particle integrates molecular kicks in Brownian motion. The result is red noise: a spectrum flat below the frequency lambda / (2 pi C) and falling as frequency squared above it. Here a seeded white-noise forcing drives a 50 m mixed layer, sampled every month for 4000 years.">
 
 .. only:: html
 
-  .. image:: /api/gallery/climate/images/thumb/sphx_glr_plot_11_hasselmann_stochastic_climate_thumb.png
+  .. image:: /api/gallery/climate/images/thumb/sphx_glr_plot_12_hasselmann_stochastic_climate_thumb.png
     :alt:
 
-  :doc:`/api/gallery/climate/plot_11_hasselmann_stochastic_climate`
+  :doc:`/api/gallery/climate/plot_12_hasselmann_stochastic_climate`
 
 .. raw:: html
 
@@ -215,10 +232,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/climate/images/thumb/sphx_glr_plot_12_charney_report_sensitivity_thumb.png
+  .. image:: /api/gallery/climate/images/thumb/sphx_glr_plot_13_charney_report_sensitivity_thumb.png
     :alt:
 
-  :doc:`/api/gallery/climate/plot_12_charney_report_sensitivity`
+  :doc:`/api/gallery/climate/plot_13_charney_report_sensitivity`
 
 .. raw:: html
 
@@ -232,10 +249,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/climate/images/thumb/sphx_glr_plot_13_hansen_ocean_heat_uptake_thumb.png
+  .. image:: /api/gallery/climate/images/thumb/sphx_glr_plot_14_hansen_ocean_heat_uptake_thumb.png
     :alt:
 
-  :doc:`/api/gallery/climate/plot_13_hansen_ocean_heat_uptake`
+  :doc:`/api/gallery/climate/plot_14_hansen_ocean_heat_uptake`
 
 .. raw:: html
 
@@ -249,10 +266,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/climate/images/thumb/sphx_glr_plot_14_myhre_forcing_formulas_thumb.png
+  .. image:: /api/gallery/climate/images/thumb/sphx_glr_plot_15_myhre_forcing_formulas_thumb.png
     :alt:
 
-  :doc:`/api/gallery/climate/plot_14_myhre_forcing_formulas`
+  :doc:`/api/gallery/climate/plot_15_myhre_forcing_formulas`
 
 .. raw:: html
 
@@ -266,10 +283,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/climate/images/thumb/sphx_glr_plot_15_gregory_forcing_feedback_regression_thumb.png
+  .. image:: /api/gallery/climate/images/thumb/sphx_glr_plot_16_gregory_forcing_feedback_regression_thumb.png
     :alt:
 
-  :doc:`/api/gallery/climate/plot_15_gregory_forcing_feedback_regression`
+  :doc:`/api/gallery/climate/plot_16_gregory_forcing_feedback_regression`
 
 .. raw:: html
 
@@ -283,14 +300,31 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/climate/images/thumb/sphx_glr_plot_16_sea_level_budget_thumb.png
+  .. image:: /api/gallery/climate/images/thumb/sphx_glr_plot_17_sea_level_budget_thumb.png
     :alt:
 
-  :doc:`/api/gallery/climate/plot_16_sea_level_budget`
+  :doc:`/api/gallery/climate/plot_17_sea_level_budget`
 
 .. raw:: html
 
       <div class="sphx-glr-thumbnail-title">Thermal expansion and ice melt in the sea-level budget (2005)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Isaac Held and colleagues ran a climate model under quadrupled CO2 and then returned it abruptly to preindustrial forcing. Most of the warming vanished within a few years, but a remnant decayed only over centuries: the fast response of the surface and the slow recalcitrant response of the deep ocean. A two-box model, a mixed layer coupled to a deep ocean, reproduces both. Under a step forcing the surface first climbs to a plateau near F / (lambda + gamma) and then creeps towards F / lambda as the deep ocean fills with heat.">
+
+.. only:: html
+
+  .. image:: /api/gallery/climate/images/thumb/sphx_glr_plot_18_held_fast_slow_response_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/climate/plot_18_held_fast_slow_response`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Held's fast and slow responses (2010)</div>
     </div>
 
 
@@ -314,12 +348,14 @@ limits; all examples use deterministic synthetic inputs and require no downloads
    /api/gallery/climate/plot_08_keeling_curve
    /api/gallery/climate/plot_09_manabe_wetherald_radiative_convective
    /api/gallery/climate/plot_10_budyko_sellers_ice_albedo
-   /api/gallery/climate/plot_11_hasselmann_stochastic_climate
-   /api/gallery/climate/plot_12_charney_report_sensitivity
-   /api/gallery/climate/plot_13_hansen_ocean_heat_uptake
-   /api/gallery/climate/plot_14_myhre_forcing_formulas
-   /api/gallery/climate/plot_15_gregory_forcing_feedback_regression
-   /api/gallery/climate/plot_16_sea_level_budget
+   /api/gallery/climate/plot_11_north_diffusive_energy_balance
+   /api/gallery/climate/plot_12_hasselmann_stochastic_climate
+   /api/gallery/climate/plot_13_charney_report_sensitivity
+   /api/gallery/climate/plot_14_hansen_ocean_heat_uptake
+   /api/gallery/climate/plot_15_myhre_forcing_formulas
+   /api/gallery/climate/plot_16_gregory_forcing_feedback_regression
+   /api/gallery/climate/plot_17_sea_level_budget
+   /api/gallery/climate/plot_18_held_fast_slow_response
 
 
 .. only:: html

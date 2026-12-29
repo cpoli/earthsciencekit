@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:02.828** total execution time for 16 files **from api/gallery/climate**:
+**00:07.344** total execution time for 18 files **from api/gallery/climate**:
 
 .. container::
 
@@ -32,51 +32,57 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
-   * - :ref:`sphx_glr_api_gallery_climate_plot_11_hasselmann_stochastic_climate.py` (``plot_11_hasselmann_stochastic_climate.py``)
-     - 00:00.663
+   * - :ref:`sphx_glr_api_gallery_climate_plot_12_hasselmann_stochastic_climate.py` (``plot_12_hasselmann_stochastic_climate.py``)
+     - 00:04.678
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_climate_plot_05_milankovic_orbital_insolation.py` (``plot_05_milankovic_orbital_insolation.py``)
-     - 00:00.281
+   * - :ref:`sphx_glr_api_gallery_climate_plot_11_north_diffusive_energy_balance.py` (``plot_11_north_diffusive_energy_balance.py``)
+     - 00:01.682
      - 0.0
    * - :ref:`sphx_glr_api_gallery_climate_plot_08_keeling_curve.py` (``plot_08_keeling_curve.py``)
-     - 00:00.281
+     - 00:00.160
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_climate_plot_13_hansen_ocean_heat_uptake.py` (``plot_13_hansen_ocean_heat_uptake.py``)
-     - 00:00.208
+   * - :ref:`sphx_glr_api_gallery_climate_plot_05_milankovic_orbital_insolation.py` (``plot_05_milankovic_orbital_insolation.py``)
+     - 00:00.103
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_climate_plot_14_myhre_forcing_formulas.py` (``plot_14_myhre_forcing_formulas.py``)
-     - 00:00.190
+   * - :ref:`sphx_glr_api_gallery_climate_plot_18_held_fast_slow_response.py` (``plot_18_held_fast_slow_response.py``)
+     - 00:00.089
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_climate_plot_06_callendar_measured_warming.py` (``plot_06_callendar_measured_warming.py``)
-     - 00:00.187
+   * - :ref:`sphx_glr_api_gallery_climate_plot_15_myhre_forcing_formulas.py` (``plot_15_myhre_forcing_formulas.py``)
+     - 00:00.082
      - 0.0
    * - :ref:`sphx_glr_api_gallery_climate_plot_03_stefan_t4_law.py` (``plot_03_stefan_t4_law.py``)
-     - 00:00.186
+     - 00:00.081
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_climate_plot_14_hansen_ocean_heat_uptake.py` (``plot_14_hansen_ocean_heat_uptake.py``)
+     - 00:00.074
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_climate_plot_06_callendar_measured_warming.py` (``plot_06_callendar_measured_warming.py``)
+     - 00:00.065
      - 0.0
    * - :ref:`sphx_glr_api_gallery_climate_plot_09_manabe_wetherald_radiative_convective.py` (``plot_09_manabe_wetherald_radiative_convective.py``)
-     - 00:00.178
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_climate_plot_01_fourier_greenhouse.py` (``plot_01_fourier_greenhouse.py``)
-     - 00:00.091
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_climate_plot_15_gregory_forcing_feedback_regression.py` (``plot_15_gregory_forcing_feedback_regression.py``)
-     - 00:00.090
+     - 00:00.063
      - 0.0
    * - :ref:`sphx_glr_api_gallery_climate_plot_07_revelle_suess_buffer_factor.py` (``plot_07_revelle_suess_buffer_factor.py``)
-     - 00:00.088
+     - 00:00.039
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_climate_plot_12_charney_report_sensitivity.py` (``plot_12_charney_report_sensitivity.py``)
-     - 00:00.084
+   * - :ref:`sphx_glr_api_gallery_climate_plot_16_gregory_forcing_feedback_regression.py` (``plot_16_gregory_forcing_feedback_regression.py``)
+     - 00:00.037
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_climate_plot_02_foote_heated_co2.py` (``plot_02_foote_heated_co2.py``)
-     - 00:00.081
+   * - :ref:`sphx_glr_api_gallery_climate_plot_01_fourier_greenhouse.py` (``plot_01_fourier_greenhouse.py``)
+     - 00:00.036
      - 0.0
    * - :ref:`sphx_glr_api_gallery_climate_plot_10_budyko_sellers_ice_albedo.py` (``plot_10_budyko_sellers_ice_albedo.py``)
-     - 00:00.081
+     - 00:00.034
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_climate_plot_16_sea_level_budget.py` (``plot_16_sea_level_budget.py``)
-     - 00:00.075
+   * - :ref:`sphx_glr_api_gallery_climate_plot_17_sea_level_budget.py` (``plot_17_sea_level_budget.py``)
+     - 00:00.032
      - 0.0
    * - :ref:`sphx_glr_api_gallery_climate_plot_04_arrhenius_co2_sensitivity.py` (``plot_04_arrhenius_co2_sensitivity.py``)
-     - 00:00.064
+     - 00:00.032
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_climate_plot_02_foote_heated_co2.py` (``plot_02_foote_heated_co2.py``)
+     - 00:00.031
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_climate_plot_13_charney_report_sensitivity.py` (``plot_13_charney_report_sensitivity.py``)
+     - 00:00.027
      - 0.0

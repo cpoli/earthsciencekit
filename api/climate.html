@@ -11,7 +11,7 @@
 <meta property="og:url" content="https://cpoli.github.io/earthsciencekit/api/climate.html" />
 <meta property="og:site_name" content="earthsciencekit" />
 <meta property="og:description" content="Domain hub · History · Examples · API reference Inspectable climate models; SI units unless stated otherwise." />
-<meta property="og:image" content="https://cpoli.github.io/earthsciencekit/_static/images/readme_hero.png" />
+<meta property="og:image" content="https://cpoli.github.io/earthsciencekit/_static/images/earthsciencekit_logo.png" />
 <meta property="og:image:alt" content="earthsciencekit" />
 <meta name="description" content="Domain hub · History · Examples · API reference Inspectable climate models; SI units unless stated otherwise." />
 
@@ -33,9 +33,9 @@
     </style>
   </noscript>
   
-  <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
+  
+  <link href="../_static/styles/theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx_autodoc_typehints.css?v=057ac668" />
@@ -45,23 +45,24 @@
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/earthsciencekit.css?v=62935cec" />
   
-  <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=18bd87630a240e9c25be"></script>
-  <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=366ec14ee10bffa6bf17"></script>
+  
+  <link rel=preload as=script href="../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17">
+<link rel=preload as=script href="../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17">
 
     <script src="../_static/documentation_options.js?v=f129cdf0"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/sg-tags.js?v=d80f6fa4"></script>
     <script src="../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
-    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'api/climate';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
     <link rel="canonical" href="https://cpoli.github.io/earthsciencekit/api/climate.html" />
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
@@ -92,7 +93,8 @@
   
   
   
-  <dialog id="pst-search-dialog">
+  
+  <dialog id="pst-search-dialog" tabindex="-1">
     
 <form class="bd-search d-flex align-items-center"
       action="../search.html"
@@ -107,7 +109,7 @@
          autocorrect="off"
          autocapitalize="off"
          spellcheck="false"/>
-  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+  <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
 </form>
   </dialog>
 
@@ -118,7 +120,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -137,8 +139,14 @@
   
   
   
+    
+    
+      
+    
+    
+    <img src="../_static/earthsciencekit_logo_transparent.png" class="logo__image only-light" alt="earthsciencekit logo"/>
+    <img src="../_static/earthsciencekit_logo_transparent.png" class="logo__image only-dark pst-js-only" alt="earthsciencekit logo"/>
   
-    <p class="title logo__title">earthsciencekit</p>
   
 </a></div>
     
@@ -190,10 +198,10 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
         </div>
       
@@ -202,14 +210,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -237,6 +245,17 @@
           
           <a href="https://pypi.org/project/earthsciencekit/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
         </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
 </ul></div>
       
     </div>
@@ -246,16 +265,16 @@
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
     </div>
   
 
   
-    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -269,7 +288,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -326,14 +345,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -360,6 +379,17 @@
           
           
           <a href="https://pypi.org/project/earthsciencekit/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
         </li>
 </ul></div>
         
@@ -390,6 +420,7 @@
 <li class="toctree-l1"><a class="reference internal" href="geophysics.html">earthsciencekit.geophysics</a></li>
 <li class="toctree-l1"><a class="reference internal" href="hydrology.html">earthsciencekit.hydrology</a></li>
 <li class="toctree-l1"><a class="reference internal" href="glaciology.html">earthsciencekit.glaciology</a></li>
+<li class="toctree-l1"><a class="reference internal" href="geomorphology.html">earthsciencekit.geomorphology</a></li>
 </ul>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="integrators.html">earthsciencekit.integrators</a></li>
@@ -437,7 +468,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     
@@ -490,6 +521,12 @@
 Equation: <code class="docutils literal notranslate"><span class="pre">solar_constant</span> <span class="pre">*</span> <span class="pre">(1</span> <span class="pre">-</span> <span class="pre">albedo)</span> <span class="pre">/</span> <span class="pre">4</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.climate</span><span class="w"> </span><span class="kn">import</span> <span class="n">absorbed_solar</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">absorbed_solar</span><span class="p">(</span><span class="mi">1360</span><span class="p">,</span> <span class="mf">0.3</span><span class="p">)),</span> <span class="mi">3</span><span class="p">)</span>
+<span class="go">238.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -516,6 +553,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">atmospheric_increase</span> <span class="pre">/</span> <span class="pre">emissions</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.climate</span><span class="w"> </span><span class="kn">import</span> <span class="n">carbon_airborne_fraction</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">carbon_airborne_fraction</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="mi">10</span><span class="p">))</span>
+<span class="go">0.4</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -543,6 +586,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">initial_excess</span> <span class="pre">*</span> <span class="pre">np.exp(-time</span> <span class="pre">/</span> <span class="pre">timescale)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.climate</span><span class="w"> </span><span class="kn">import</span> <span class="n">carbon_decay</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">carbon_decay</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mf">0.6931471805599453</span><span class="p">))</span>
+<span class="go">1.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -570,6 +619,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">coefficient</span> <span class="pre">*</span> <span class="pre">np.log(concentration</span> <span class="pre">/</span> <span class="pre">reference_concentration)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.climate</span><span class="w"> </span><span class="kn">import</span> <span class="n">co2_forcing</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">co2_forcing</span><span class="p">(</span><span class="mi">560</span><span class="p">,</span> <span class="mi">280</span><span class="p">,</span> <span class="mf">5.35</span><span class="p">)),</span> <span class="mi">5</span><span class="p">)</span>
+<span class="go">3.70834</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -599,6 +654,12 @@ Equation: <code class="docutils literal notranslate"><span class="pre">solar_con
 with <code class="docutils literal notranslate"><span class="pre">phi</span> <span class="pre">=</span> <span class="pre">latitude</span></code>, <code class="docutils literal notranslate"><span class="pre">delta</span> <span class="pre">=</span> <span class="pre">declination</span></code> and <code class="docutils literal notranslate"><span class="pre">h0</span> <span class="pre">=</span> <span class="pre">arccos(clip(-tan(phi)</span> <span class="pre">*</span> <span class="pre">tan(delta),</span> <span class="pre">-1,</span> <span class="pre">1))</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.climate</span><span class="w"> </span><span class="kn">import</span> <span class="n">daily_insolation</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">daily_insolation</span><span class="p">(</span><span class="mi">1361</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)),</span> <span class="mi">3</span><span class="p">)</span>
+<span class="go">433.22</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -625,6 +686,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">(absorbed_flux</span> <span class="pre">/</span> <span class="pre">(emissivity</span> <span class="pre">*</span> <span class="pre">SIGMA_SB))**0.25</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.climate</span><span class="w"> </span><span class="kn">import</span> <span class="n">effective_temperature</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">effective_temperature</span><span class="p">(</span><span class="mf">459.300327939</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
+<span class="go">300.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -655,6 +722,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">4</span> <span class="pre">*</span> <span class="pre">emissivity</span> <span class="pre">*</span> <span class="pre">SIGMA_SB</span> <span class="pre">*</span> <span class="pre">temperature**4</span> <span class="pre">/</span> <span class="pre">(1</span> <span class="pre">-</span> <span class="pre">albedo)</span></code>, with <code class="docutils literal notranslate"><span class="pre">albedo</span></code> from ice_albedo.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.climate</span><span class="w"> </span><span class="kn">import</span> <span class="n">equilibrium_solar_constant</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">equilibrium_solar_constant</span><span class="p">(</span><span class="mi">288</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mf">0.6</span><span class="p">,</span> <span class="mf">0.2</span><span class="p">,</span> <span class="mi">288</span><span class="p">,</span> <span class="mi">5</span><span class="p">)),</span> <span class="mi">2</span><span class="p">)</span>
+<span class="go">2600.7</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -681,6 +754,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">forcing</span> <span class="pre">/</span> <span class="pre">restoring</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.climate</span><span class="w"> </span><span class="kn">import</span> <span class="n">equilibrium_warming</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">equilibrium_warming</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
+<span class="go">2.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -707,6 +786,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">(2</span> <span class="pre">*</span> <span class="pre">absorbed_flux</span> <span class="pre">/</span> <span class="pre">((2</span> <span class="pre">-</span> <span class="pre">layer_emissivity)</span> <span class="pre">*</span> <span class="pre">SIGMA_SB))**0.25</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.climate</span><span class="w"> </span><span class="kn">import</span> <span class="n">greenhouse_surface_temperature</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">greenhouse_surface_temperature</span><span class="p">(</span><span class="mf">459.300327939</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
+<span class="go">300.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -732,6 +817,13 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 <p>Assumes N = F - lambda T with constant F and lambda; equilibrium warming is forcing / restoring.
 Equation: <code class="docutils literal notranslate"><span class="pre">imbalance</span> <span class="pre">=</span> <span class="pre">forcing</span> <span class="pre">-</span> <span class="pre">restoring</span> <span class="pre">*</span> <span class="pre">temperature_change</span></code> (ordinary least squares).
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.climate</span><span class="w"> </span><span class="kn">import</span> <span class="n">gregory_regression</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">gregory_regression</span><span class="p">([</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">],</span> <span class="p">[</span><span class="mi">4</span><span class="p">,</span> <span class="mf">2.8</span><span class="p">,</span> <span class="mf">1.6</span><span class="p">]),</span> <span class="mi">5</span><span class="p">)</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
+<span class="go">[4.0, 1.2]</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -759,6 +851,12 @@ Invalid, empty, nonreal or nonfinite inputs raise ValueError.</p>
 Equation: <code class="docutils literal notranslate"><span class="pre">density</span> <span class="pre">*</span> <span class="pre">heat_capacity</span> <span class="pre">*</span> <span class="pre">depth</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.climate</span><span class="w"> </span><span class="kn">import</span> <span class="n">heat_capacity_column</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">heat_capacity_column</span><span class="p">(</span><span class="mi">1000</span><span class="p">,</span> <span class="mi">4000</span><span class="p">,</span> <span class="mi">50</span><span class="p">))</span>
+<span class="go">200000000.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -785,6 +883,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">areal_heat_capacity</span> <span class="pre">*</span> <span class="pre">temperature_change</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.climate</span><span class="w"> </span><span class="kn">import</span> <span class="n">heat_uptake</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">heat_uptake</span><span class="p">(</span><span class="mf">200000000.0</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
+<span class="go">400000000.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -814,6 +918,46 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">warm_albedo</span> <span class="pre">+</span> <span class="pre">(cold_albedo</span> <span class="pre">-</span> <span class="pre">warm_albedo)</span> <span class="pre">*</span> <span class="pre">(1</span> <span class="pre">-</span> <span class="pre">np.tanh((temperature</span> <span class="pre">-</span> <span class="pre">transition_temperature)</span> <span class="pre">/</span> <span class="pre">width))</span> <span class="pre">/</span> <span class="pre">2</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.climate</span><span class="w"> </span><span class="kn">import</span> <span class="n">ice_albedo</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">ice_albedo</span><span class="p">(</span><span class="mi">273</span><span class="p">,</span> <span class="mf">0.6</span><span class="p">,</span> <span class="mf">0.2</span><span class="p">,</span> <span class="mi">273</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
+<span class="go">0.4</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.climate.insolation_distribution">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.climate.</span></span><span class="sig-name descname"><span class="pre">insolation_distribution</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">sine_latitude</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">second_legendre_coefficient</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/climate/systems/energy_balance.html#insolation_distribution"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.climate.insolation_distribution" title="Link to this definition">#</a></dt>
+<dd><p>Annual-mean insolation relative to its global mean.</p>
+<p>The tropics receive more than twice the annual sunshine of the poles, the contrast that drives poleward heat
+transport.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>sine_latitude</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1; constraint: between -1 and 1.</p></li>
+<li><p><strong>second_legendre_coefficient</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, <code class="docutils literal notranslate"><span class="pre">s2</span></code>, about -0.482 for the present Earth; constraint: between -1 and 2.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [1], with global mean 1. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>North (1975): the two-term Legendre fit to the annual mean for the present obliquity; it is within a few percent of
+the exact annual mean.
+Equation: <code class="docutils literal notranslate"><span class="pre">1</span> <span class="pre">+</span> <span class="pre">second_legendre_coefficient</span> <span class="pre">*</span> <span class="pre">(3</span> <span class="pre">*</span> <span class="pre">sine_latitude**2</span> <span class="pre">-</span> <span class="pre">1)</span> <span class="pre">/</span> <span class="pre">2</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.climate</span><span class="w"> </span><span class="kn">import</span> <span class="n">insolation_distribution</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">insolation_distribution</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.482</span><span class="p">))</span>
+<span class="go">0.518</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -843,6 +987,12 @@ Equation: <code class="docutils literal notranslate"><span class="pre">0.036</sp
 <code class="docutils literal notranslate"><span class="pre">M0</span> <span class="pre">=</span> <span class="pre">reference_concentration</span></code> and <code class="docutils literal notranslate"><span class="pre">N0</span> <span class="pre">=</span> <span class="pre">nitrous_oxide</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.climate</span><span class="w"> </span><span class="kn">import</span> <span class="n">methane_forcing</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">methane_forcing</span><span class="p">(</span><span class="mi">900</span><span class="p">,</span> <span class="mi">400</span><span class="p">,</span> <span class="mf">1e-16</span><span class="p">)),</span> <span class="mi">6</span><span class="p">)</span>
+<span class="go">0.36</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -871,6 +1021,52 @@ Equation: <code class="docutils literal notranslate"><span class="pre">0.12</spa
 <code class="docutils literal notranslate"><span class="pre">N0</span> <span class="pre">=</span> <span class="pre">reference_concentration</span></code> and <code class="docutils literal notranslate"><span class="pre">M0</span> <span class="pre">=</span> <span class="pre">methane</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.climate</span><span class="w"> </span><span class="kn">import</span> <span class="n">nitrous_oxide_forcing</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">nitrous_oxide_forcing</span><span class="p">(</span><span class="mi">400</span><span class="p">,</span> <span class="mi">100</span><span class="p">,</span> <span class="mf">1e-16</span><span class="p">)),</span> <span class="mi">5</span><span class="p">)</span>
+<span class="go">1.2</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.climate.north_temperature_profile">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.climate.</span></span><span class="sig-name descname"><span class="pre">north_temperature_profile</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">sine_latitude</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">solar_constant</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">albedo</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">outgoing_intercept</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">outgoing_slope</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">diffusion</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">second_legendre_coefficient</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/climate/systems/energy_balance.html#north_temperature_profile"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.climate.north_temperature_profile" title="Link to this definition">#</a></dt>
+<dd><p>Steady temperature of North’s diffusive energy-balance model with a fixed albedo.</p>
+<p>Diffusive heat transport flattens the equator-to-pole contrast of absorbed sunshine, the more so the larger the
+diffusivity.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>sine_latitude</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1; constraint: between -1 and 1.</p></li>
+<li><p><strong>solar_constant</strong> (<em>float</em><em> or </em><em>array_like</em>) – W/m^2; constraint: positive.</p></li>
+<li><p><strong>albedo</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1; constraint: fraction.</p></li>
+<li><p><strong>outgoing_intercept</strong> (<em>float</em><em> or </em><em>array_like</em>) – W/m^2, <code class="docutils literal notranslate"><span class="pre">A</span></code> in the outgoing longwave <code class="docutils literal notranslate"><span class="pre">A</span> <span class="pre">+</span> <span class="pre">B</span> <span class="pre">(T</span> <span class="pre">-</span> <span class="pre">273.15)</span></code>; constraint: real.</p></li>
+<li><p><strong>outgoing_slope</strong> (<em>float</em><em> or </em><em>array_like</em>) – W/(m^2 K), <code class="docutils literal notranslate"><span class="pre">B</span></code>; constraint: positive.</p></li>
+<li><p><strong>diffusion</strong> (<em>float</em><em> or </em><em>array_like</em>) – W/(m^2 K), <code class="docutils literal notranslate"><span class="pre">D</span></code>; constraint: nonnegative.</p></li>
+<li><p><strong>second_legendre_coefficient</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, <code class="docutils literal notranslate"><span class="pre">s2</span></code> of <a class="reference internal" href="#earthsciencekit.climate.insolation_distribution" title="earthsciencekit.climate.insolation_distribution"><code class="xref py py-func docutils literal notranslate"><span class="pre">insolation_distribution()</span></code></a>; constraint: between -1 and 2.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [K]. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>North (1975): <code class="docutils literal notranslate"><span class="pre">Q</span> <span class="pre">s(x)</span> <span class="pre">(1</span> <span class="pre">-</span> <span class="pre">albedo)</span> <span class="pre">=</span> <span class="pre">A</span> <span class="pre">+</span> <span class="pre">B</span> <span class="pre">(T</span> <span class="pre">-</span> <span class="pre">273.15)</span> <span class="pre">-</span> <span class="pre">D</span> <span class="pre">d/dx[(1</span> <span class="pre">-</span> <span class="pre">x**2)</span> <span class="pre">dT/dx]</span></code> with <code class="docutils literal notranslate"><span class="pre">Q</span> <span class="pre">=</span> <span class="pre">S</span> <span class="pre">/</span> <span class="pre">4</span></code>. The
+second Legendre polynomial is an eigenfunction of the diffusion operator (eigenvalue <code class="docutils literal notranslate"><span class="pre">-6</span> <span class="pre">D</span></code>), so the solution has
+two modes; with a temperature-dependent albedo it no longer does.
+Equation: <code class="docutils literal notranslate"><span class="pre">273.15</span> <span class="pre">+</span> <span class="pre">(Q</span> <span class="pre">*</span> <span class="pre">(1</span> <span class="pre">-</span> <span class="pre">albedo)</span> <span class="pre">-</span> <span class="pre">A)</span> <span class="pre">/</span> <span class="pre">B</span> <span class="pre">+</span> <span class="pre">Q</span> <span class="pre">*</span> <span class="pre">(1</span> <span class="pre">-</span> <span class="pre">albedo)</span> <span class="pre">*</span> <span class="pre">s2</span> <span class="pre">/</span> <span class="pre">(B</span> <span class="pre">+</span> <span class="pre">6</span> <span class="pre">*</span> <span class="pre">D)</span> <span class="pre">*</span> <span class="pre">(3</span> <span class="pre">*</span> <span class="pre">x**2</span> <span class="pre">-</span> <span class="pre">1)</span> <span class="pre">/</span> <span class="pre">2</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.climate</span><span class="w"> </span><span class="kn">import</span> <span class="n">north_temperature_profile</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">north_temperature_profile</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1360</span><span class="p">,</span> <span class="mf">0.3</span><span class="p">,</span> <span class="mi">210</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.482</span><span class="p">))</span>
+<span class="go">264.2068</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -897,6 +1093,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">emissivity</span> <span class="pre">*</span> <span class="pre">SIGMA_SB</span> <span class="pre">*</span> <span class="pre">temperature**4</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.climate</span><span class="w"> </span><span class="kn">import</span> <span class="n">outgoing_longwave</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">outgoing_longwave</span><span class="p">(</span><span class="mi">300</span><span class="p">,</span> <span class="mi">1</span><span class="p">)),</span> <span class="mi">3</span><span class="p">)</span>
+<span class="go">459.3</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -923,6 +1125,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">4</span> <span class="pre">*</span> <span class="pre">emissivity</span> <span class="pre">*</span> <span class="pre">SIGMA_SB</span> <span class="pre">*</span> <span class="pre">temperature**3</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.climate</span><span class="w"> </span><span class="kn">import</span> <span class="n">planck_feedback</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">planck_feedback</span><span class="p">(</span><span class="mi">300</span><span class="p">,</span> <span class="mi">1</span><span class="p">)),</span> <span class="mi">5</span><span class="p">)</span>
+<span class="go">6.124</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -952,6 +1160,12 @@ passes through effective_temperature at emission_height, so the surface is effec
 Equation: <code class="docutils literal notranslate"><span class="pre">np.maximum(effective_temperature</span> <span class="pre">+</span> <span class="pre">lapse_rate</span> <span class="pre">*</span> <span class="pre">(emission_height</span> <span class="pre">-</span> <span class="pre">height),</span> <span class="pre">effective_temperature</span> <span class="pre">/</span> <span class="pre">2**0.25)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.climate</span><span class="w"> </span><span class="kn">import</span> <span class="n">radiative_convective_temperature</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">radiative_convective_temperature</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">255</span><span class="p">,</span> <span class="mf">0.0065</span><span class="p">,</span> <span class="mi">5000</span><span class="p">))</span>
+<span class="go">287.5</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -981,6 +1195,12 @@ variance forcing_spectrum / (2 * restoring * areal_heat_capacity).
 Equation: <code class="docutils literal notranslate"><span class="pre">forcing_spectrum</span> <span class="pre">/</span> <span class="pre">(restoring**2</span> <span class="pre">+</span> <span class="pre">(2</span> <span class="pre">*</span> <span class="pre">np.pi</span> <span class="pre">*</span> <span class="pre">frequency</span> <span class="pre">*</span> <span class="pre">areal_heat_capacity)**2)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.climate</span><span class="w"> </span><span class="kn">import</span> <span class="n">red_noise_spectrum</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">red_noise_spectrum</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
+<span class="go">1.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1007,6 +1227,55 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">areal_heat_capacity</span> <span class="pre">/</span> <span class="pre">restoring</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.climate</span><span class="w"> </span><span class="kn">import</span> <span class="n">response_timescale</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">response_timescale</span><span class="p">(</span><span class="mf">200000000.0</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
+<span class="go">100000000.0</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.climate.simulate_latitudinal_energy_balance">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.climate.</span></span><span class="sig-name descname"><span class="pre">simulate_latitudinal_energy_balance</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">solar_constant</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">time</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">nodes</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">60</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">initial_temperature</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">288.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">heat_capacity</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">42000000.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">outgoing_intercept</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">210.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">outgoing_slope</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">2.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">diffusion</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.555</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cold_albedo</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.62</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">warm_albedo</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.3</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">warm_albedo_gradient</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.078</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">freezing_temperature</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">263.15</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">transition_width</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">second_legendre_coefficient</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">-0.482</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/climate/systems/energy_balance.html#simulate_latitudinal_energy_balance"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.climate.simulate_latitudinal_energy_balance" title="Link to this definition">#</a></dt>
+<dd><p>North’s one-dimensional diffusive energy-balance model with ice-albedo feedback.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>solar_constant</strong> (<em>float</em>) – Positive scalar solar constant S [W/m^2]; the global-mean insolation is S / 4.</p></li>
+<li><p><strong>time</strong> (<em>array_like</em>) – Nonnegative strictly increasing sampled times [s].</p></li>
+<li><p><strong>nodes</strong> (<em>int</em><em>, </em><em>optional</em>) – Number of equal-area cells between the equator and the pole, at least 3.</p></li>
+<li><p><strong>initial_temperature</strong> (<em>float</em><em> or </em><em>array_like</em><em>, </em><em>optional</em>) – Positive temperature at the first sample, a scalar or one value per cell from the equator [K].</p></li>
+<li><p><strong>heat_capacity</strong> (<em>float</em><em>, </em><em>optional</em>) – Positive scalar areal heat capacity [J/(m^2 K)], about 10 m of water by default.</p></li>
+<li><p><strong>outgoing_intercept</strong> (<em>float</em><em>, </em><em>optional</em>) – Outgoing longwave <code class="docutils literal notranslate"><span class="pre">A</span> <span class="pre">+</span> <span class="pre">B</span> <span class="pre">(T</span> <span class="pre">-</span> <span class="pre">273.15)</span></code>: A [W/m^2] and positive B [W/(m^2 K)].</p></li>
+<li><p><strong>outgoing_slope</strong> (<em>float</em><em>, </em><em>optional</em>) – Outgoing longwave <code class="docutils literal notranslate"><span class="pre">A</span> <span class="pre">+</span> <span class="pre">B</span> <span class="pre">(T</span> <span class="pre">-</span> <span class="pre">273.15)</span></code>: A [W/m^2] and positive B [W/(m^2 K)].</p></li>
+<li><p><strong>diffusion</strong> (<em>float</em><em>, </em><em>optional</em>) – Nonnegative scalar diffusion coefficient D [W/(m^2 K)].</p></li>
+<li><p><strong>cold_albedo</strong> (<em>float</em><em>, </em><em>optional</em>) – Albedo of ice-covered cells and the global-mean albedo of ice-free ones [1].</p></li>
+<li><p><strong>warm_albedo</strong> (<em>float</em><em>, </em><em>optional</em>) – Albedo of ice-covered cells and the global-mean albedo of ice-free ones [1].</p></li>
+<li><p><strong>warm_albedo_gradient</strong> (<em>float</em><em>, </em><em>optional</em>) – Coefficient of <code class="docutils literal notranslate"><span class="pre">(3</span> <span class="pre">x**2</span> <span class="pre">-</span> <span class="pre">1)</span> <span class="pre">/</span> <span class="pre">2</span></code> in the ice-free albedo, which rises towards the poles as the Sun gets
+lower [1]. The ice-free albedo must stay within 0 and cold_albedo.</p></li>
+<li><p><strong>freezing_temperature</strong> (<em>float</em><em>, </em><em>optional</em>) – Positive scalar temperature of the ice edge [K], -10 degC by default.</p></li>
+<li><p><strong>transition_width</strong> (<em>float</em><em>, </em><em>optional</em>) – Positive scalar width of the smooth albedo step [K], as in <a class="reference internal" href="#earthsciencekit.climate.ice_albedo" title="earthsciencekit.climate.ice_albedo"><code class="xref py py-func docutils literal notranslate"><span class="pre">ice_albedo()</span></code></a>.</p></li>
+<li><p><strong>second_legendre_coefficient</strong> (<em>float</em><em>, </em><em>optional</em>) – <code class="docutils literal notranslate"><span class="pre">s2</span></code> of <a class="reference internal" href="#earthsciencekit.climate.insolation_distribution" title="earthsciencekit.climate.insolation_distribution"><code class="xref py py-func docutils literal notranslate"><span class="pre">insolation_distribution()</span></code></a>, between -1 and 2 [1].</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Global-mean temperature [K], ice-edge latitude [rad] (<code class="docutils literal notranslate"><span class="pre">pi</span> <span class="pre">/</span> <span class="pre">2</span></code> without ice, 0 for a snowball) and the
+temperature of every cell [K], labeled temperature_&lt;cell&gt; from the equator.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference internal" href="results.html#earthsciencekit.results.TimeSeries" title="earthsciencekit.results.TimeSeries">TimeSeries</a></p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p><code class="docutils literal notranslate"><span class="pre">C</span> <span class="pre">dT/dt</span> <span class="pre">=</span> <span class="pre">(S</span> <span class="pre">/</span> <span class="pre">4)</span> <span class="pre">s(x)</span> <span class="pre">(1</span> <span class="pre">-</span> <span class="pre">albedo(T))</span> <span class="pre">-</span> <span class="pre">(A</span> <span class="pre">+</span> <span class="pre">B</span> <span class="pre">(T</span> <span class="pre">-</span> <span class="pre">273.15))</span> <span class="pre">+</span> <span class="pre">D</span> <span class="pre">d/dx[(1</span> <span class="pre">-</span> <span class="pre">x**2)</span> <span class="pre">dT/dx]</span></code> for one hemisphere,
+symmetric about the equator, after Budyko (1969), Sellers (1969) and North (1975). Cells are equal steps in the sine
+of latitude, the diffusive flux vanishes at the equator and the pole, the albedo is <a class="reference internal" href="#earthsciencekit.climate.ice_albedo" title="earthsciencekit.climate.ice_albedo"><code class="xref py py-func docutils literal notranslate"><span class="pre">ice_albedo()</span></code></a> and the time
+integration is <code class="docutils literal notranslate"><span class="pre">integrators.integrate_ode</span></code> with BDF. The ice-free albedo has the latitude dependence of North
+et al. (1981), and the defaults put the ice edge near 71 degrees and the global mean near 287 K for
+<code class="docutils literal notranslate"><span class="pre">S</span> <span class="pre">=</span> <span class="pre">1361</span></code>. With
+<code class="docutils literal notranslate"><span class="pre">cold_albedo</span> <span class="pre">==</span> <span class="pre">warm_albedo</span></code> and no gradient the steady state is <a class="reference internal" href="#earthsciencekit.climate.north_temperature_profile" title="earthsciencekit.climate.north_temperature_profile"><code class="xref py py-func docutils literal notranslate"><span class="pre">north_temperature_profile()</span></code></a>. There are no
+seasons, land, ocean dynamics or cloud feedbacks.</p>
 </dd></dl>
 
 <dl class="py function">
@@ -1037,6 +1306,36 @@ omits deep-ocean exchange, nonlinear feedbacks and geographic structure.</p>
 </dd></dl>
 
 <dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.climate.simulate_two_box">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.climate.</span></span><span class="sig-name descname"><span class="pre">simulate_two_box</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">forcing</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">feedback</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">exchange</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">surface_heat_capacity</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">deep_heat_capacity</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">time</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">initial_anomaly</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">(0.0,</span> <span class="pre">0.0)</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/climate/systems/energy_balance.html#simulate_two_box"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.climate.simulate_two_box" title="Link to this definition">#</a></dt>
+<dd><p>Surface and deep-ocean temperature anomalies of the two-box climate under a constant forcing.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>forcing</strong> (<em>float</em>) – Constant signed radiative forcing from the first sample on [W/m^2].</p></li>
+<li><p><strong>feedback</strong> (<em>float</em>) – Positive scalar climate feedback parameter lambda [W/(m^2 K)].</p></li>
+<li><p><strong>exchange</strong> (<em>float</em>) – Positive scalar heat-exchange coefficient gamma [W/(m^2 K)].</p></li>
+<li><p><strong>surface_heat_capacity</strong> (<em>float</em>) – Positive scalar heat capacities C and C0 [J/(m^2 K)].</p></li>
+<li><p><strong>deep_heat_capacity</strong> (<em>float</em>) – Positive scalar heat capacities C and C0 [J/(m^2 K)].</p></li>
+<li><p><strong>time</strong> (<em>array_like</em>) – Nonnegative strictly increasing sampled times [s].</p></li>
+<li><p><strong>initial_anomaly</strong> (<em>sequence</em><em> of </em><em>two floats</em><em>, </em><em>optional</em>) – Surface and deep anomalies at the first sample [K]. Start from a warmed state with zero forcing to follow
+Held’s abrupt return to preindustrial forcing.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Surface and deep-ocean temperature anomalies [K].</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference internal" href="results.html#earthsciencekit.results.TimeSeries" title="earthsciencekit.results.TimeSeries">TimeSeries</a></p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Held et al. (2010): <code class="docutils literal notranslate"><span class="pre">C</span> <span class="pre">dT/dt</span> <span class="pre">=</span> <span class="pre">F</span> <span class="pre">-</span> <span class="pre">lambda</span> <span class="pre">T</span> <span class="pre">-</span> <span class="pre">gamma</span> <span class="pre">(T</span> <span class="pre">-</span> <span class="pre">T0)</span></code> and <code class="docutils literal notranslate"><span class="pre">C0</span> <span class="pre">dT0/dt</span> <span class="pre">=</span> <span class="pre">gamma</span> <span class="pre">(T</span> <span class="pre">-</span> <span class="pre">T0)</span></code>, integrated with
+<code class="docutils literal notranslate"><span class="pre">integrators.integrate_ode</span></code>. The decay rates are those of <a class="reference internal" href="#earthsciencekit.climate.two_box_timescales" title="earthsciencekit.climate.two_box_timescales"><code class="xref py py-func docutils literal notranslate"><span class="pre">two_box_timescales()</span></code></a>. There is no efficacy factor,
+state-dependent feedback or ocean circulation change.</p>
+</dd></dl>
+
+<dl class="py function">
 <dt class="sig sig-object py" id="earthsciencekit.climate.step_temperature">
 <span class="sig-prename descclassname"><span class="pre">earthsciencekit.climate.</span></span><span class="sig-name descname"><span class="pre">step_temperature</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">forcing</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">restoring</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">areal_heat_capacity</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">time</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/climate/systems/response.html#step_temperature"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.climate.step_temperature" title="Link to this definition">#</a></dt>
 <dd><p>Transient one-box warming.</p>
@@ -1062,6 +1361,12 @@ omits deep-ocean exchange, nonlinear feedbacks and geographic structure.</p>
 Equation: <code class="docutils literal notranslate"><span class="pre">forcing</span> <span class="pre">/</span> <span class="pre">restoring</span> <span class="pre">*</span> <span class="pre">(-np.expm1(-restoring</span> <span class="pre">*</span> <span class="pre">time</span> <span class="pre">/</span> <span class="pre">areal_heat_capacity))</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.climate</span><span class="w"> </span><span class="kn">import</span> <span class="n">step_temperature</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">step_temperature</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
+<span class="go">0.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1089,6 +1394,86 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">expansion_coefficient</span> <span class="pre">*</span> <span class="pre">depth</span> <span class="pre">*</span> <span class="pre">temperature_change</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.climate</span><span class="w"> </span><span class="kn">import</span> <span class="n">thermal_expansion_sea_level</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">thermal_expansion_sea_level</span><span class="p">(</span><span class="mf">0.0002</span><span class="p">,</span> <span class="mi">1000</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
+<span class="go">0.2</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.climate.two_box_fast_warming">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.climate.</span></span><span class="sig-name descname"><span class="pre">two_box_fast_warming</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">forcing</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">feedback</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">exchange</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/climate/systems/energy_balance.html#two_box_fast_warming"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.climate.two_box_fast_warming" title="Link to this definition">#</a></dt>
+<dd><p>Warming reached once the fast response is over, while the deep ocean is still cold.</p>
+<p>After a few years the surface sits on a plateau, held down by the heat the deep ocean still absorbs; the rest of
+the equilibrium warming arrives over centuries.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>forcing</strong> (<em>float</em><em> or </em><em>array_like</em>) – W/m^2; constraint: real.</p></li>
+<li><p><strong>feedback</strong> (<em>float</em><em> or </em><em>array_like</em>) – W/(m^2 K); constraint: positive.</p></li>
+<li><p><strong>exchange</strong> (<em>float</em><em> or </em><em>array_like</em>) – W/(m^2 K); constraint: nonnegative.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [K]. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Held et al. (2010), the two-box surface temperature with the deep ocean still at its initial temperature; it
+approximates the transient climate response. Without exchange it is the equilibrium warming.
+Equation: <code class="docutils literal notranslate"><span class="pre">forcing</span> <span class="pre">/</span> <span class="pre">(feedback</span> <span class="pre">+</span> <span class="pre">exchange)</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.climate</span><span class="w"> </span><span class="kn">import</span> <span class="n">two_box_fast_warming</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">two_box_fast_warming</span><span class="p">(</span><span class="mf">3.7</span><span class="p">,</span> <span class="mf">1.2</span><span class="p">,</span> <span class="mf">0.7</span><span class="p">)),</span> <span class="mi">5</span><span class="p">)</span>
+<span class="go">1.94737</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.climate.two_box_timescales">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.climate.</span></span><span class="sig-name descname"><span class="pre">two_box_timescales</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">feedback</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">exchange</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">surface_heat_capacity</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">deep_heat_capacity</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/climate/systems/energy_balance.html#two_box_timescales"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.climate.two_box_timescales" title="Link to this definition">#</a></dt>
+<dd><p>Fast and slow e-folding times of the two-box climate.</p>
+<p>A shallow mixed layer coupled to a deep ocean responds on two timescales: years for the surface to adjust, and
+centuries for the deep ocean to fill with heat.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>feedback</strong> (<em>float</em><em> or </em><em>array_like</em>) – W/(m^2 K), the climate feedback parameter lambda; constraint: positive.</p></li>
+<li><p><strong>exchange</strong> (<em>float</em><em> or </em><em>array_like</em>) – W/(m^2 K), the heat-exchange coefficient gamma between the boxes; constraint: positive.</p></li>
+<li><p><strong>surface_heat_capacity</strong> (<em>float</em><em> or </em><em>array_like</em>) – J/(m^2 K); constraint: positive.</p></li>
+<li><p><strong>deep_heat_capacity</strong> (<em>float</em><em> or </em><em>array_like</em>) – J/(m^2 K); constraint: positive.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [s]: the fast and the slow timescale on the last axis.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>ndarray, shape (…, 2)</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Held et al. (2010): <code class="docutils literal notranslate"><span class="pre">C</span> <span class="pre">dT/dt</span> <span class="pre">=</span> <span class="pre">F</span> <span class="pre">-</span> <span class="pre">lambda</span> <span class="pre">T</span> <span class="pre">-</span> <span class="pre">gamma</span> <span class="pre">(T</span> <span class="pre">-</span> <span class="pre">T0)</span></code> and <code class="docutils literal notranslate"><span class="pre">C0</span> <span class="pre">dT0/dt</span> <span class="pre">=</span> <span class="pre">gamma</span> <span class="pre">(T</span> <span class="pre">-</span> <span class="pre">T0)</span></code>; the timescales
+are minus the reciprocals of the eigenvalues of that linear system. For <code class="docutils literal notranslate"><span class="pre">C0</span> <span class="pre">&gt;&gt;</span> <span class="pre">C</span></code> they tend to
+<code class="docutils literal notranslate"><span class="pre">C</span> <span class="pre">/</span> <span class="pre">(lambda</span> <span class="pre">+</span> <span class="pre">gamma)</span></code> and <code class="docutils literal notranslate"><span class="pre">C0</span> <span class="pre">(lambda</span> <span class="pre">+</span> <span class="pre">gamma)</span> <span class="pre">/</span> <span class="pre">(lambda</span> <span class="pre">gamma)</span></code>.
+Equation: <code class="docutils literal notranslate"><span class="pre">2</span> <span class="pre">/</span> <span class="pre">(b</span> <span class="pre">-+</span> <span class="pre">np.sqrt(b**2</span> <span class="pre">-</span> <span class="pre">4</span> <span class="pre">*</span> <span class="pre">lambda</span> <span class="pre">*</span> <span class="pre">gamma</span> <span class="pre">/</span> <span class="pre">(C</span> <span class="pre">*</span> <span class="pre">C0)))</span></code> with
+<code class="docutils literal notranslate"><span class="pre">b</span> <span class="pre">=</span> <span class="pre">(lambda</span> <span class="pre">+</span> <span class="pre">gamma)</span> <span class="pre">/</span> <span class="pre">C</span> <span class="pre">+</span> <span class="pre">gamma</span> <span class="pre">/</span> <span class="pre">C0</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.climate</span><span class="w"> </span><span class="kn">import</span> <span class="n">two_box_timescales</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">two_box_timescales</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="mi">5</span><span class="p">)</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
+<span class="go">[0.38197, 2.61803]</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1116,6 +1501,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">water_mass</span> <span class="pre">/</span> <span class="pre">(ocean_area</span> <span class="pre">*</span> <span class="pre">water_density)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.climate</span><span class="w"> </span><span class="kn">import</span> <span class="n">water_equivalent_sea_level</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">water_equivalent_sea_level</span><span class="p">(</span><span class="mf">1000000000000.0</span><span class="p">,</span> <span class="mf">1000000000000.0</span><span class="p">,</span> <span class="mi">1000</span><span class="p">))</span>
+<span class="go">0.001</span>
+</pre></div>
+</div>
 </dd></dl>
 
 </section>
@@ -1155,7 +1546,7 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
             
             
               
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
@@ -1180,16 +1571,22 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.climate.heat_capacity_column"><code class="docutils literal notranslate"><span class="pre">heat_capacity_column()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.climate.heat_uptake"><code class="docutils literal notranslate"><span class="pre">heat_uptake()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.climate.ice_albedo"><code class="docutils literal notranslate"><span class="pre">ice_albedo()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.climate.insolation_distribution"><code class="docutils literal notranslate"><span class="pre">insolation_distribution()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.climate.methane_forcing"><code class="docutils literal notranslate"><span class="pre">methane_forcing()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.climate.nitrous_oxide_forcing"><code class="docutils literal notranslate"><span class="pre">nitrous_oxide_forcing()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.climate.north_temperature_profile"><code class="docutils literal notranslate"><span class="pre">north_temperature_profile()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.climate.outgoing_longwave"><code class="docutils literal notranslate"><span class="pre">outgoing_longwave()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.climate.planck_feedback"><code class="docutils literal notranslate"><span class="pre">planck_feedback()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.climate.radiative_convective_temperature"><code class="docutils literal notranslate"><span class="pre">radiative_convective_temperature()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.climate.red_noise_spectrum"><code class="docutils literal notranslate"><span class="pre">red_noise_spectrum()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.climate.response_timescale"><code class="docutils literal notranslate"><span class="pre">response_timescale()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.climate.simulate_latitudinal_energy_balance"><code class="docutils literal notranslate"><span class="pre">simulate_latitudinal_energy_balance()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.climate.simulate_one_box"><code class="docutils literal notranslate"><span class="pre">simulate_one_box()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.climate.simulate_two_box"><code class="docutils literal notranslate"><span class="pre">simulate_two_box()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.climate.step_temperature"><code class="docutils literal notranslate"><span class="pre">step_temperature()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.climate.thermal_expansion_sea_level"><code class="docutils literal notranslate"><span class="pre">thermal_expansion_sea_level()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.climate.two_box_fast_warming"><code class="docutils literal notranslate"><span class="pre">two_box_fast_warming()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.climate.two_box_timescales"><code class="docutils literal notranslate"><span class="pre">two_box_timescales()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.climate.water_equivalent_sea_level"><code class="docutils literal notranslate"><span class="pre">water_equivalent_sea_level()</span></code></a></li>
 </ul>
   </nav></div>
@@ -1215,9 +1612,9 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
     </div>
   </div>
   
-  <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be"></script>
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -1227,7 +1624,7 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
   </p>
 </div>
       
@@ -1240,7 +1637,7 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.23.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.26.0.
 </p></div>
       
     </div>

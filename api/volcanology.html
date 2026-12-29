@@ -11,7 +11,7 @@
 <meta property="og:url" content="https://cpoli.github.io/earthsciencekit/api/volcanology.html" />
 <meta property="og:site_name" content="earthsciencekit" />
 <meta property="og:description" content="Domain hub · History · Examples · API reference Inspectable volcanology and geochemistry models; SI units unless stated otherwise." />
-<meta property="og:image" content="https://cpoli.github.io/earthsciencekit/_static/images/readme_hero.png" />
+<meta property="og:image" content="https://cpoli.github.io/earthsciencekit/_static/images/earthsciencekit_logo.png" />
 <meta property="og:image:alt" content="earthsciencekit" />
 <meta name="description" content="Domain hub · History · Examples · API reference Inspectable volcanology and geochemistry models; SI units unless stated otherwise." />
 
@@ -33,9 +33,9 @@
     </style>
   </noscript>
   
-  <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
+  
+  <link href="../_static/styles/theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx_autodoc_typehints.css?v=057ac668" />
@@ -45,23 +45,24 @@
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/earthsciencekit.css?v=62935cec" />
   
-  <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=18bd87630a240e9c25be"></script>
-  <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=366ec14ee10bffa6bf17"></script>
+  
+  <link rel=preload as=script href="../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17">
+<link rel=preload as=script href="../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17">
 
     <script src="../_static/documentation_options.js?v=f129cdf0"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/sg-tags.js?v=d80f6fa4"></script>
     <script src="../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
-    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'api/volcanology';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
     <link rel="canonical" href="https://cpoli.github.io/earthsciencekit/api/volcanology.html" />
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
@@ -92,7 +93,8 @@
   
   
   
-  <dialog id="pst-search-dialog">
+  
+  <dialog id="pst-search-dialog" tabindex="-1">
     
 <form class="bd-search d-flex align-items-center"
       action="../search.html"
@@ -107,7 +109,7 @@
          autocorrect="off"
          autocapitalize="off"
          spellcheck="false"/>
-  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+  <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
 </form>
   </dialog>
 
@@ -118,7 +120,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -137,8 +139,14 @@
   
   
   
+    
+    
+      
+    
+    
+    <img src="../_static/earthsciencekit_logo_transparent.png" class="logo__image only-light" alt="earthsciencekit logo"/>
+    <img src="../_static/earthsciencekit_logo_transparent.png" class="logo__image only-dark pst-js-only" alt="earthsciencekit logo"/>
   
-    <p class="title logo__title">earthsciencekit</p>
   
 </a></div>
     
@@ -190,10 +198,10 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
         </div>
       
@@ -202,14 +210,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -237,6 +245,17 @@
           
           <a href="https://pypi.org/project/earthsciencekit/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
         </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
 </ul></div>
       
     </div>
@@ -246,16 +265,16 @@
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
     </div>
   
 
   
-    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -269,7 +288,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -326,14 +345,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -360,6 +379,17 @@
           
           
           <a href="https://pypi.org/project/earthsciencekit/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
         </li>
 </ul></div>
         
@@ -390,6 +420,7 @@
 <li class="toctree-l1"><a class="reference internal" href="geophysics.html">earthsciencekit.geophysics</a></li>
 <li class="toctree-l1"><a class="reference internal" href="hydrology.html">earthsciencekit.hydrology</a></li>
 <li class="toctree-l1"><a class="reference internal" href="glaciology.html">earthsciencekit.glaciology</a></li>
+<li class="toctree-l1"><a class="reference internal" href="geomorphology.html">earthsciencekit.geomorphology</a></li>
 </ul>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="integrators.html">earthsciencekit.integrators</a></li>
@@ -437,7 +468,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     
@@ -492,6 +523,12 @@
 Equation: <code class="docutils literal notranslate"><span class="pre">reference_viscosity</span> <span class="pre">*</span> <span class="pre">np.exp(activation_energy</span> <span class="pre">/</span> <span class="pre">R_GAS</span> <span class="pre">*</span> <span class="pre">(1</span> <span class="pre">/</span> <span class="pre">temperature</span> <span class="pre">-</span> <span class="pre">1</span> <span class="pre">/</span> <span class="pre">reference_temperature))</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.volcanology</span><span class="w"> </span><span class="kn">import</span> <span class="n">arrhenius_viscosity</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">arrhenius_viscosity</span><span class="p">(</span><span class="mi">1000</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mf">8314.46261815324</span><span class="p">,</span> <span class="mi">500</span><span class="p">)),</span> <span class="mi">5</span><span class="p">)</span>
+<span class="go">3.67879</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -516,6 +553,12 @@ wind bends weak plumes lower.
 Equation: <code class="docutils literal notranslate"><span class="pre">8.2</span> <span class="pre">*</span> <span class="pre">heat_flux**0.25</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.volcanology</span><span class="w"> </span><span class="kn">import</span> <span class="n">column_height</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">column_height</span><span class="p">(</span><span class="mf">1000000000000.0</span><span class="p">))</span>
+<span class="go">8200.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -540,6 +583,13 @@ straight chord (discordia) between the concordia points of formation and loss.
 Equation: <code class="docutils literal notranslate"><span class="pre">[np.expm1(LAMBDA_U235</span> <span class="pre">*</span> <span class="pre">time),</span> <span class="pre">np.expm1(LAMBDA_U238</span> <span class="pre">*</span> <span class="pre">time)]</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.volcanology</span><span class="w"> </span><span class="kn">import</span> <span class="n">concordia_ratios</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">concordia_ratios</span><span class="p">(</span><span class="mf">1.4100926004988576e+17</span><span class="p">),</span> <span class="mi">4</span><span class="p">)</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
+<span class="go">[80.5013, 1.0]</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -563,6 +613,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">np.log(2)</span> <span class="pre">/</span> <span class="pre">half_life</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.volcanology</span><span class="w"> </span><span class="kn">import</span> <span class="n">decay_constant</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">decay_constant</span><span class="p">(</span><span class="mi">2</span><span class="p">)),</span> <span class="mi">6</span><span class="p">)</span>
+<span class="go">0.346574</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -589,6 +645,47 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">(ratio</span> <span class="pre">/</span> <span class="pre">standard_ratio</span> <span class="pre">-</span> <span class="pre">1)</span> <span class="pre">*</span> <span class="pre">1000</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.volcanology</span><span class="w"> </span><span class="kn">import</span> <span class="n">delta_value</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">delta_value</span><span class="p">(</span><span class="mf">1.01</span><span class="p">,</span> <span class="mi">1</span><span class="p">)),</span> <span class="mi">4</span><span class="p">)</span>
+<span class="go">10.0</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.volcanology.diffusive_supersaturation">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.volcanology.</span></span><span class="sig-name descname"><span class="pre">diffusive_supersaturation</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">initial_water</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">surface_water</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">melt_density</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">gas_density</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/volcanology/systems/bubbles.html#diffusive_supersaturation"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.volcanology.diffusive_supersaturation" title="Link to this definition">#</a></dt>
+<dd><p>Dimensionless supersaturation that drives diffusive bubble growth.</p>
+<p>After decompression the melt holds more water than it can keep in solution, and the excess, measured in volumes of
+gas, sets how fast bubbles grow.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>initial_water</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, mass fraction dissolved far from the bubble; constraint: between surface_water and 1.</p></li>
+<li><p><strong>surface_water</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, mass fraction in equilibrium with the gas at the bubble wall; constraint: between 0 and 1.</p></li>
+<li><p><strong>melt_density</strong> (<em>float</em><em> or </em><em>array_like</em>) – kg/m^3; constraint: positive.</p></li>
+<li><p><strong>gas_density</strong> (<em>float</em><em> or </em><em>array_like</em>) – kg/m^3; constraint: positive.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [1]. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>The mass-transfer analogue of the Jakob number of boiling, the input of <a class="reference internal" href="#earthsciencekit.volcanology.scriven_growth_constant" title="earthsciencekit.volcanology.scriven_growth_constant"><code class="xref py py-func docutils literal notranslate"><span class="pre">scriven_growth_constant()</span></code></a>.
+Equation: <code class="docutils literal notranslate"><span class="pre">melt_density</span> <span class="pre">*</span> <span class="pre">(initial_water</span> <span class="pre">-</span> <span class="pre">surface_water)</span> <span class="pre">/</span> <span class="pre">gas_density</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.volcanology</span><span class="w"> </span><span class="kn">import</span> <span class="n">diffusive_supersaturation</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">diffusive_supersaturation</span><span class="p">(</span><span class="mf">0.05</span><span class="p">,</span> <span class="mf">0.03</span><span class="p">,</span> <span class="mi">2300</span><span class="p">,</span> <span class="mi">100</span><span class="p">)),</span> <span class="mi">6</span><span class="p">)</span>
+<span class="go">0.46</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -618,6 +715,12 @@ number <code class="docutils literal notranslate"><span class="pre">magma_densit
 Equation: <code class="docutils literal notranslate"><span class="pre">width**2</span> <span class="pre">*</span> <span class="pre">density_contrast</span> <span class="pre">*</span> <span class="pre">gravity</span> <span class="pre">/</span> <span class="pre">(12</span> <span class="pre">*</span> <span class="pre">viscosity)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.volcanology</span><span class="w"> </span><span class="kn">import</span> <span class="n">dike_ascent_velocity</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">dike_ascent_velocity</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">300</span><span class="p">,</span> <span class="mi">100</span><span class="p">,</span> <span class="mi">10</span><span class="p">))</span>
+<span class="go">10.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -646,6 +749,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">initial_concentration</span> <span class="pre">/</span> <span class="pre">(partition_coefficient</span> <span class="pre">+</span> <span class="pre">melt_fraction</span> <span class="pre">*</span> <span class="pre">(1</span> <span class="pre">-</span> <span class="pre">partition_coefficient))</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.volcanology</span><span class="w"> </span><span class="kn">import</span> <span class="n">equilibrium_crystallization_melt</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">equilibrium_crystallization_melt</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">)),</span> <span class="mi">4</span><span class="p">)</span>
+<span class="go">13.3333</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -674,6 +783,12 @@ coefficient is constant.
 Equation: <code class="docutils literal notranslate"><span class="pre">initial_concentration</span> <span class="pre">*</span> <span class="pre">melt_fraction**(partition_coefficient</span> <span class="pre">-</span> <span class="pre">1)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.volcanology</span><span class="w"> </span><span class="kn">import</span> <span class="n">fractional_crystallization_melt</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">fractional_crystallization_melt</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mf">0.25</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">))</span>
+<span class="go">20.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -702,6 +817,13 @@ the initial daughter.</p>
 squares without measurement-error weighting (a York fit would weight them). The slope must be positive.
 Equation: <code class="docutils literal notranslate"><span class="pre">daughter_ratio</span> <span class="pre">=</span> <span class="pre">initial_ratio</span> <span class="pre">+</span> <span class="pre">parent_ratio</span> <span class="pre">*</span> <span class="pre">np.expm1(decay_constant</span> <span class="pre">*</span> <span class="pre">age)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.volcanology</span><span class="w"> </span><span class="kn">import</span> <span class="n">isochron_fit</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">isochron_fit</span><span class="p">([</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">],</span> <span class="p">[</span><span class="mf">0.7</span><span class="p">,</span> <span class="mf">2.418281828459045</span><span class="p">,</span> <span class="mf">4.13656365691809</span><span class="p">],</span> <span class="mi">1</span><span class="p">),</span> <span class="mi">5</span><span class="p">)</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
+<span class="go">[1.0, 0.7]</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -730,6 +852,12 @@ valid for about 7-30 degC and equilibrium calcite.
 Equation: <code class="docutils literal notranslate"><span class="pre">273.15</span> <span class="pre">+</span> <span class="pre">16.5</span> <span class="pre">-</span> <span class="pre">4.3</span> <span class="pre">*</span> <span class="pre">d</span> <span class="pre">+</span> <span class="pre">0.14</span> <span class="pre">*</span> <span class="pre">d**2</span></code> with <code class="docutils literal notranslate"><span class="pre">d</span> <span class="pre">=</span> <span class="pre">delta_calcite</span> <span class="pre">-</span> <span class="pre">delta_water</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.volcanology</span><span class="w"> </span><span class="kn">import</span> <span class="n">isotope_temperature</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">isotope_temperature</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">)),</span> <span class="mi">3</span><span class="p">)</span>
+<span class="go">285.49</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -761,6 +889,12 @@ Equation: <code class="docutils literal notranslate"><span class="pre">peak_part
 <span class="pre">+</span> <span class="pre">(ionic_radius</span> <span class="pre">-</span> <span class="pre">optimal_radius)**3</span> <span class="pre">/</span> <span class="pre">3)</span> <span class="pre">/</span> <span class="pre">(R_GAS</span> <span class="pre">*</span> <span class="pre">temperature))</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.volcanology</span><span class="w"> </span><span class="kn">import</span> <span class="n">lattice_strain_partition</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">lattice_strain_partition</span><span class="p">(</span><span class="mf">2e-10</span><span class="p">,</span> <span class="mf">1e-10</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mf">1318422678.149293</span><span class="p">,</span> <span class="mi">1000</span><span class="p">)),</span> <span class="mi">5</span><span class="p">)</span>
+<span class="go">1.10364</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -784,6 +918,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 <p>Inverts radiogenic_lead_ratio by Brent’s method between one year and 10 Ga; same closed-system assumptions.
 Equation: <code class="docutils literal notranslate"><span class="pre">radiogenic_lead_ratio(age)</span> <span class="pre">=</span> <span class="pre">lead_ratio</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.volcanology</span><span class="w"> </span><span class="kn">import</span> <span class="n">lead_lead_age</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">lead_lead_age</span><span class="p">(</span><span class="mf">0.5838503844760619</span><span class="p">)),</span> <span class="o">-</span><span class="mi">10</span><span class="p">)</span>
+<span class="go">1.4100926e+17</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -813,6 +953,13 @@ uplift halves at <code class="docutils literal notranslate"><span class="pre">ra
 Equation: <code class="docutils literal notranslate"><span class="pre">(1</span> <span class="pre">-</span> <span class="pre">poisson_ratio)</span> <span class="pre">*</span> <span class="pre">volume_change</span> <span class="pre">/</span> <span class="pre">np.pi</span> <span class="pre">*</span> <span class="pre">[radial_distance,</span> <span class="pre">depth]</span> <span class="pre">/</span> <span class="pre">(radial_distance**2</span> <span class="pre">+</span> <span class="pre">depth**2)**1.5</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.volcanology</span><span class="w"> </span><span class="kn">import</span> <span class="n">mogi_displacement</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">mogi_displacement</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1000</span><span class="p">,</span> <span class="mf">3.141592653589793</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">),</span> <span class="mi">12</span><span class="p">)</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
+<span class="go">[0.0, 5e-07]</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -839,6 +986,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">np.exp(-decay_constant</span> <span class="pre">*</span> <span class="pre">time)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.volcanology</span><span class="w"> </span><span class="kn">import</span> <span class="n">parent_fraction</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">parent_fraction</span><span class="p">(</span><span class="mf">0.6931471805599453</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
+<span class="go">0.5</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -867,6 +1020,12 @@ constant 5.0 (entrainment about 0.1); source momentum, wind and moisture are neg
 Equation: <code class="docutils literal notranslate"><span class="pre">5.0</span> <span class="pre">*</span> <span class="pre">buoyancy_flux**0.25</span> <span class="pre">*</span> <span class="pre">buoyancy_frequency**-0.75</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.volcanology</span><span class="w"> </span><span class="kn">import</span> <span class="n">plume_rise_height</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">plume_rise_height</span><span class="p">(</span><span class="mi">16</span><span class="p">,</span> <span class="mf">0.0625</span><span class="p">))</span>
+<span class="go">80.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -891,6 +1050,12 @@ age, not a calendar age, until calibrated.
 Equation: <code class="docutils literal notranslate"><span class="pre">-LIBBY_MEAN_LIFE</span> <span class="pre">*</span> <span class="pre">np.log(fraction_modern)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.volcanology</span><span class="w"> </span><span class="kn">import</span> <span class="n">radiocarbon_age</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">radiocarbon_age</span><span class="p">(</span><span class="mf">0.36787944117144233</span><span class="p">)),</span> <span class="mi">0</span><span class="p">)</span>
+<span class="go">253502200800.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -919,6 +1084,12 @@ radiometric time scale.
 Equation: <code class="docutils literal notranslate"><span class="pre">parent</span> <span class="pre">*</span> <span class="pre">np.expm1(decay_constant</span> <span class="pre">*</span> <span class="pre">time)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.volcanology</span><span class="w"> </span><span class="kn">import</span> <span class="n">radiogenic_daughter</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">radiogenic_daughter</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mf">0.6931471805599453</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
+<span class="go">3.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -944,6 +1115,12 @@ ratio tends to LAMBDA_U235 / (U238_U235 * LAMBDA_U238) at zero age.
 Equation: <code class="docutils literal notranslate"><span class="pre">np.expm1(LAMBDA_U235</span> <span class="pre">*</span> <span class="pre">time)</span> <span class="pre">/</span> <span class="pre">(U238_U235</span> <span class="pre">*</span> <span class="pre">np.expm1(LAMBDA_U238</span> <span class="pre">*</span> <span class="pre">time))</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.volcanology</span><span class="w"> </span><span class="kn">import</span> <span class="n">radiogenic_lead_ratio</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">radiogenic_lead_ratio</span><span class="p">(</span><span class="mf">1.4100926004988576e+17</span><span class="p">)),</span> <span class="mi">6</span><span class="p">)</span>
+<span class="go">0.58385</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -970,6 +1147,12 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 Equation: <code class="docutils literal notranslate"><span class="pre">np.log1p(daughter_parent_ratio)</span> <span class="pre">/</span> <span class="pre">decay_constant</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.volcanology</span><span class="w"> </span><span class="kn">import</span> <span class="n">radiometric_age</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">radiometric_age</span><span class="p">(</span><span class="mf">1.718281828459045</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
+<span class="go">0.5</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -998,6 +1181,85 @@ from its starting composition.</p>
 Equation: <code class="docutils literal notranslate"><span class="pre">initial_ratio</span> <span class="pre">*</span> <span class="pre">remaining_fraction**(fractionation_factor</span> <span class="pre">-</span> <span class="pre">1)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.volcanology</span><span class="w"> </span><span class="kn">import</span> <span class="n">rayleigh_fractionation</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">rayleigh_fractionation</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mf">0.25</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">))</span>
+<span class="go">4.0</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.volcanology.scriven_bubble_radius">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.volcanology.</span></span><span class="sig-name descname"><span class="pre">scriven_bubble_radius</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">time</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">diffusivity</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">growth_constant</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/volcanology/systems/bubbles.html#scriven_bubble_radius"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.volcanology.scriven_bubble_radius" title="Link to this definition">#</a></dt>
+<dd><p>Radius of a bubble growing by diffusion at constant supersaturation.</p>
+<p>Diffusion-limited growth slows as the depleted shell around the bubble thickens, so the radius grows only as the
+square root of time.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>time</strong> (<em>float</em><em> or </em><em>array_like</em>) – s, since nucleation; constraint: nonnegative.</p></li>
+<li><p><strong>diffusivity</strong> (<em>float</em><em> or </em><em>array_like</em>) – m^2/s, of water in the melt (about 1e-11 for rhyolite near 850 degC); constraint: positive.</p></li>
+<li><p><strong>growth_constant</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, from <a class="reference internal" href="#earthsciencekit.volcanology.scriven_growth_constant" title="earthsciencekit.volcanology.scriven_growth_constant"><code class="xref py py-func docutils literal notranslate"><span class="pre">scriven_growth_constant()</span></code></a>; constraint: nonnegative.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [m]. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Scriven (1959), growth from zero radius in an unbounded melt with constant diffusivity; a melt that runs out of
+water, as in <a class="reference internal" href="#earthsciencekit.volcanology.simulate_bubble_growth" title="earthsciencekit.volcanology.simulate_bubble_growth"><code class="xref py py-func docutils literal notranslate"><span class="pre">simulate_bubble_growth()</span></code></a>, slows the growth further.
+Equation: <code class="docutils literal notranslate"><span class="pre">2</span> <span class="pre">*</span> <span class="pre">growth_constant</span> <span class="pre">*</span> <span class="pre">np.sqrt(diffusivity</span> <span class="pre">*</span> <span class="pre">time)</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.volcanology</span><span class="w"> </span><span class="kn">import</span> <span class="n">scriven_bubble_radius</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">scriven_bubble_radius</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">))</span>
+<span class="go">2.0</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.volcanology.scriven_growth_constant">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.volcanology.</span></span><span class="sig-name descname"><span class="pre">scriven_growth_constant</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">supersaturation</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">density_ratio</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/volcanology/systems/bubbles.html#scriven_growth_constant"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.volcanology.scriven_growth_constant" title="Link to this definition">#</a></dt>
+<dd><p>Growth constant of a bubble growing by diffusion from a supersaturated liquid.</p>
+<p>A bubble nucleated in a supersaturated melt grows as the square root of time, at a rate set by how much excess gas
+the melt holds and by how fast it diffuses.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>supersaturation</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, from <a class="reference internal" href="#earthsciencekit.volcanology.diffusive_supersaturation" title="earthsciencekit.volcanology.diffusive_supersaturation"><code class="xref py py-func docutils literal notranslate"><span class="pre">diffusive_supersaturation()</span></code></a>; constraint: positive and below <code class="docutils literal notranslate"><span class="pre">1</span> <span class="pre">/</span> <span class="pre">density_ratio</span></code>.</p></li>
+<li><p><strong>density_ratio</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, gas density over melt density; constraint: between 0 and 1.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [1], <code class="docutils literal notranslate"><span class="pre">beta</span></code> in <code class="docutils literal notranslate"><span class="pre">R</span> <span class="pre">=</span> <span class="pre">2</span> <span class="pre">beta</span> <span class="pre">sqrt(D</span> <span class="pre">t)</span></code>. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Scriven (1959): the self-similar growth of a sphere from zero radius at constant supersaturation, including the
+radial flow the expanding bubble drives in the liquid. Solved by root finding on the integral equation, whose
+right-hand side rises from 0 to <code class="docutils literal notranslate"><span class="pre">1</span> <span class="pre">/</span> <span class="pre">density_ratio</span></code> as <code class="docutils literal notranslate"><span class="pre">beta</span></code> grows; for small
+supersaturation <code class="docutils literal notranslate"><span class="pre">beta</span> <span class="pre">=</span> <span class="pre">np.sqrt(supersaturation</span> <span class="pre">/</span> <span class="pre">2)</span></code>, and for a light gas and large supersaturation
+<code class="docutils literal notranslate"><span class="pre">beta</span> <span class="pre">=</span> <span class="pre">np.sqrt(3</span> <span class="pre">/</span> <span class="pre">np.pi)</span> <span class="pre">*</span> <span class="pre">supersaturation</span></code>. Surface tension, viscosity and inertia are neglected.
+Equation: <code class="docutils literal notranslate"><span class="pre">supersaturation</span> <span class="pre">=</span> <span class="pre">2</span> <span class="pre">*</span> <span class="pre">beta**3</span> <span class="pre">*</span> <span class="pre">np.exp(beta**2</span> <span class="pre">+</span> <span class="pre">2</span> <span class="pre">*</span> <span class="pre">e</span> <span class="pre">*</span> <span class="pre">beta**2)</span> <span class="pre">*</span> <span class="pre">integral(x**-2</span> <span class="pre">*</span> <span class="pre">np.exp(-x**2</span> <span class="pre">-</span>
+<span class="pre">2</span> <span class="pre">*</span> <span class="pre">e</span> <span class="pre">*</span> <span class="pre">beta**3</span> <span class="pre">/</span> <span class="pre">x),</span> <span class="pre">x</span> <span class="pre">from</span> <span class="pre">beta</span> <span class="pre">to</span> <span class="pre">infinity)</span></code> with <code class="docutils literal notranslate"><span class="pre">e</span> <span class="pre">=</span> <span class="pre">1</span> <span class="pre">-</span> <span class="pre">density_ratio</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.volcanology</span><span class="w"> </span><span class="kn">import</span> <span class="n">scriven_growth_constant</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">scriven_growth_constant</span><span class="p">(</span><span class="mf">0.4842556877173758</span><span class="p">,</span> <span class="mi">1</span><span class="p">)),</span> <span class="mi">12</span><span class="p">)</span>
+<span class="go">1.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1025,6 +1287,47 @@ bubble-free Newtonian melt; about 0.2 log units of accuracy.
 Equation: <code class="docutils literal notranslate"><span class="pre">0.1</span> <span class="pre">*</span> <span class="pre">np.exp(slope</span> <span class="pre">*</span> <span class="pre">(1e4</span> <span class="pre">/</span> <span class="pre">temperature)</span> <span class="pre">-</span> <span class="pre">1.5</span> <span class="pre">*</span> <span class="pre">slope</span> <span class="pre">-</span> <span class="pre">6.4)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.volcanology</span><span class="w"> </span><span class="kn">import</span> <span class="n">shaw_viscosity</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">shaw_viscosity</span><span class="p">(</span><span class="mf">6666.666666666667</span><span class="p">,</span> <span class="mi">2</span><span class="p">)),</span> <span class="mi">9</span><span class="p">)</span>
+<span class="go">0.000166156</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.volcanology.simulate_bubble_growth">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.volcanology.</span></span><span class="sig-name descname"><span class="pre">simulate_bubble_growth</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">initial_radius</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">shell_radius</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">initial_water</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pressure</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">temperature</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">time</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">solubility_constant</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">4.1e-06</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">diffusivity</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1e-11</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">melt_density</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">2300.0</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/volcanology/systems/bubbles.html#simulate_bubble_growth"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.volcanology.simulate_bubble_growth" title="Link to this definition">#</a></dt>
+<dd><p>Growth of one water bubble in its shell of melt after a sudden decompression.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>initial_radius</strong> (<em>float</em>) – Positive scalar bubble radius at the first sample [m].</p></li>
+<li><p><strong>shell_radius</strong> (<em>float</em>) – Scalar outer radius of the bubble’s share of melt, above initial_radius [m]; for <code class="docutils literal notranslate"><span class="pre">N</span></code> bubbles per cubic
+metre it is about <code class="docutils literal notranslate"><span class="pre">(3</span> <span class="pre">/</span> <span class="pre">(4</span> <span class="pre">pi</span> <span class="pre">N))**(1/3)</span></code>.</p></li>
+<li><p><strong>initial_water</strong> (<em>float</em>) – Scalar dissolved water mass fraction before growth, in [0, 1) [1].</p></li>
+<li><p><strong>pressure</strong> (<em>float</em>) – Positive scalar ambient pressure after decompression [Pa].</p></li>
+<li><p><strong>temperature</strong> (<em>float</em>) – Positive scalar melt and gas temperature [K].</p></li>
+<li><p><strong>time</strong> (<em>array_like</em>) – Nonnegative strictly increasing sampled times [s].</p></li>
+<li><p><strong>solubility_constant</strong> (<em>float</em><em>, </em><em>optional</em>) – Positive scalar of <a class="reference internal" href="#earthsciencekit.volcanology.water_solubility" title="earthsciencekit.volcanology.water_solubility"><code class="xref py py-func docutils literal notranslate"><span class="pre">water_solubility()</span></code></a> [1/sqrt(Pa)], 4.1e-6 for rhyolite.</p></li>
+<li><p><strong>diffusivity</strong> (<em>float</em><em>, </em><em>optional</em>) – Positive scalar water diffusivity in the melt [m^2/s].</p></li>
+<li><p><strong>melt_density</strong> (<em>float</em><em>, </em><em>optional</em>) – Positive scalar [kg/m^3].</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Bubble radius [m], mean dissolved water in the shell [1] and vesicularity, the gas volume fraction [1].</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference internal" href="results.html#earthsciencekit.results.TimeSeries" title="earthsciencekit.results.TimeSeries">TimeSeries</a></p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>The bubble wall holds the water solubility at the ambient pressure, and the gas is ideal water vapour of density
+<code class="docutils literal notranslate"><span class="pre">pressure</span> <span class="pre">/</span> <span class="pre">(R_VAPOR</span> <span class="pre">*</span> <span class="pre">temperature)</span></code>. Growth is quasi-static diffusion, <code class="docutils literal notranslate"><span class="pre">d(gas</span> <span class="pre">mass)/dt</span> <span class="pre">=</span> <span class="pre">4</span> <span class="pre">pi</span> <span class="pre">R</span> <span class="pre">melt_density</span> <span class="pre">D</span>
+<span class="pre">(c</span> <span class="pre">-</span> <span class="pre">c_s)</span></code>, which is Scriven’s (1959) small-supersaturation limit, driven by the mean dissolved water <code class="docutils literal notranslate"><span class="pre">c</span></code> of a
+melt shell of fixed mass that the bubble depletes (a cell model, after Proussevitch et al. 1993). The bubble
+approaches the radius at which the melt is just saturated. Surface tension, viscous resistance, gas expansion
+during ascent and neighbouring bubbles’ overlap are neglected.</p>
 </dd></dl>
 
 <dl class="py function">
@@ -1081,6 +1384,12 @@ Equation: <code class="docutils literal notranslate"><span class="pre">np.where(
 <span class="pre">np.clip(np.floor(np.log10(erupted_volume))</span> <span class="pre">-</span> <span class="pre">4,</span> <span class="pre">2,</span> <span class="pre">8)))</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.volcanology</span><span class="w"> </span><span class="kn">import</span> <span class="n">volcanic_explosivity_index</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">volcanic_explosivity_index</span><span class="p">(</span><span class="mf">50000000.0</span><span class="p">))</span>
+<span class="go">3.0</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1108,6 +1417,12 @@ bubbles.</p>
 Equation: <code class="docutils literal notranslate"><span class="pre">solubility_constant</span> <span class="pre">*</span> <span class="pre">np.sqrt(pressure)</span></code>.
 Invalid, empty, nonreal or nonfinite inputs raise ValueError.
 NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.volcanology</span><span class="w"> </span><span class="kn">import</span> <span class="n">water_solubility</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">water_solubility</span><span class="p">(</span><span class="mf">400000000.0</span><span class="p">,</span> <span class="mf">4e-06</span><span class="p">))</span>
+<span class="go">0.08</span>
+</pre></div>
+</div>
 </dd></dl>
 
 </section>
@@ -1147,7 +1462,7 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
             
             
               
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
@@ -1164,6 +1479,7 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.volcanology.concordia_ratios"><code class="docutils literal notranslate"><span class="pre">concordia_ratios()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.volcanology.decay_constant"><code class="docutils literal notranslate"><span class="pre">decay_constant()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.volcanology.delta_value"><code class="docutils literal notranslate"><span class="pre">delta_value()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.volcanology.diffusive_supersaturation"><code class="docutils literal notranslate"><span class="pre">diffusive_supersaturation()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.volcanology.dike_ascent_velocity"><code class="docutils literal notranslate"><span class="pre">dike_ascent_velocity()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.volcanology.equilibrium_crystallization_melt"><code class="docutils literal notranslate"><span class="pre">equilibrium_crystallization_melt()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.volcanology.fractional_crystallization_melt"><code class="docutils literal notranslate"><span class="pre">fractional_crystallization_melt()</span></code></a></li>
@@ -1179,7 +1495,10 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.volcanology.radiogenic_lead_ratio"><code class="docutils literal notranslate"><span class="pre">radiogenic_lead_ratio()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.volcanology.radiometric_age"><code class="docutils literal notranslate"><span class="pre">radiometric_age()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.volcanology.rayleigh_fractionation"><code class="docutils literal notranslate"><span class="pre">rayleigh_fractionation()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.volcanology.scriven_bubble_radius"><code class="docutils literal notranslate"><span class="pre">scriven_bubble_radius()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.volcanology.scriven_growth_constant"><code class="docutils literal notranslate"><span class="pre">scriven_growth_constant()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.volcanology.shaw_viscosity"><code class="docutils literal notranslate"><span class="pre">shaw_viscosity()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.volcanology.simulate_bubble_growth"><code class="docutils literal notranslate"><span class="pre">simulate_bubble_growth()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.volcanology.simulate_eruption_column"><code class="docutils literal notranslate"><span class="pre">simulate_eruption_column()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.volcanology.volcanic_explosivity_index"><code class="docutils literal notranslate"><span class="pre">volcanic_explosivity_index()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.volcanology.water_solubility"><code class="docutils literal notranslate"><span class="pre">water_solubility()</span></code></a></li>
@@ -1207,9 +1526,9 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
     </div>
   </div>
   
-  <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be"></script>
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -1219,7 +1538,7 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
   </p>
 </div>
       
@@ -1232,7 +1551,7 @@ NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.23.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.26.0.
 </p></div>
       
     </div>

@@ -262,14 +262,31 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. raw:: html
 
-    <div class="sphx-glr-thumbcontainer" tooltip="Jean-Marc Barnola and colleagues measured the carbon dioxide in air bubbles from the Vostok ice core through the last glacial cycle, 160,000 years. CO2 was about 190 ppm in the glacial periods and 280 ppm in the interglacials, and tracked the isotope temperature closely. The air is younger than the ice that holds it, because the firn stays open to the atmosphere until the bubbles close about 100 m down, and the gap is largest in the dry glacial climate. The example uses a synthetic record with Vostok-like amplitudes.">
+    <div class="sphx-glr-thumbcontainer" tooltip="Michael Herron and Chester Langway fitted the density-depth profiles of cores from Greenland and Antarctica with a model in two stages: grain settling and packing up to 550 kg/m^3, then slower sintering to the pore close-off near 830 kg/m^3. The first stage depends only on temperature, the second also on accumulation. Warm, snowy sites seal their air near 50 m within a few centuries; cold, dry plateaus like Vostok seal it near 100 m after thousands of years, which is the ice-age minus gas-age difference of an ice core.">
 
 .. only:: html
 
-  .. image:: /api/gallery/glaciology/images/thumb/sphx_glr_plot_15_barnola_vostok_co2_record_thumb.png
+  .. image:: /api/gallery/glaciology/images/thumb/sphx_glr_plot_15_herron_langway_firn_densification_thumb.png
     :alt:
 
-  :doc:`/api/gallery/glaciology/plot_15_barnola_vostok_co2_record`
+  :doc:`/api/gallery/glaciology/plot_15_herron_langway_firn_densification`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Herron and Langway's firn densification (1980)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Jean-Marc Barnola and colleagues measured the carbon dioxide in air bubbles from the Vostok ice core through the last glacial cycle, 160,000 years. CO2 was about 190 ppm in the glacial periods and 280 ppm in the interglacials, and tracked the isotope temperature closely. The air is younger than the ice that holds it, because the firn stays open to the atmosphere until the bubbles close about 100 m down, and the gap is largest in the cold, dry glacial climate. The example uses a synthetic record with Vostok-like amplitudes and computes the gap from Herron and Langway&#x27;s (1980) firn densification at each climate.">
+
+.. only:: html
+
+  .. image:: /api/gallery/glaciology/images/thumb/sphx_glr_plot_16_barnola_vostok_co2_record_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/glaciology/plot_16_barnola_vostok_co2_record`
 
 .. raw:: html
 
@@ -279,14 +296,31 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. raw:: html
 
+    <div class="sphx-glr-thumbcontainer" tooltip="Niels Reeh estimated the melt of the whole Greenland ice sheet from air temperature alone. A sinusoidal annual cycle with normally distributed daily departures gives the expected positive degree-days even where the mean stays below freezing. Those degree-days melt the year&#x27;s snow at about 3 mm per degree-day and then the ice beneath at about 8, and up to 60% of the snowfall can be refilled by refreezing meltwater before any runs off. Along a synthetic flow line the surface mass balance changes sign at the equilibrium line.">
+
+.. only:: html
+
+  .. image:: /api/gallery/glaciology/images/thumb/sphx_glr_plot_17_reeh_positive_degree_day_melt_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/glaciology/plot_17_reeh_positive_degree_day_melt`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Reeh's positive-degree-day model (1991)</div>
+    </div>
+
+
+.. raw:: html
+
     <div class="sphx-glr-thumbcontainer" tooltip="Christian Schoof resolved the boundary layer where a sliding ice sheet meets its shelf and found that the flux across the grounding line is a power of the flotation thickness, about 4.75 for Glen&#x27;s n = 3 and a sliding exponent of 1/3. A grounding line is steady where this flux equals the snowfall upstream, and stable only where the bed rises inland. On an overdeepened bed the steady states come in pairs, and the inner one is unstable.">
 
 .. only:: html
 
-  .. image:: /api/gallery/glaciology/images/thumb/sphx_glr_plot_16_schoof_grounding_line_flux_thumb.png
+  .. image:: /api/gallery/glaciology/images/thumb/sphx_glr_plot_18_schoof_grounding_line_flux_thumb.png
     :alt:
 
-  :doc:`/api/gallery/glaciology/plot_16_schoof_grounding_line_flux`
+  :doc:`/api/gallery/glaciology/plot_18_schoof_grounding_line_flux`
 
 .. raw:: html
 
@@ -318,8 +352,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
    /api/gallery/glaciology/plot_12_dansgaard_johnsen_age_depth_model
    /api/gallery/glaciology/plot_13_weertman_marine_ice_sheet_instability
    /api/gallery/glaciology/plot_14_mahaffy_shallow_ice_model
-   /api/gallery/glaciology/plot_15_barnola_vostok_co2_record
-   /api/gallery/glaciology/plot_16_schoof_grounding_line_flux
+   /api/gallery/glaciology/plot_15_herron_langway_firn_densification
+   /api/gallery/glaciology/plot_16_barnola_vostok_co2_record
+   /api/gallery/glaciology/plot_17_reeh_positive_degree_day_melt
+   /api/gallery/glaciology/plot_18_schoof_grounding_line_flux
 
 
 .. only:: html

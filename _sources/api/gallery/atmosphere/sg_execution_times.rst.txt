@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:02.134** total execution time for 16 files **from api/gallery/atmosphere**:
+**00:01.382** total execution time for 19 files **from api/gallery/atmosphere**:
 
 .. container::
 
@@ -32,51 +32,60 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_10_teisserenc_de_bort_stratosphere.py` (``plot_10_teisserenc_de_bort_stratosphere.py``)
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_09_buys_ballot_law.py` (``plot_09_buys_ballot_law.py``)
      - 00:00.202
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_16_charney_eniac_forecast.py` (``plot_16_charney_eniac_forecast.py``)
-     - 00:00.201
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_10_hertz_moist_adiabats.py` (``plot_10_hertz_moist_adiabats.py``)
+     - 00:00.185
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_07_espy_cloud_base.py` (``plot_07_espy_cloud_base.py``)
+     - 00:00.112
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_12_teisserenc_de_bort_stratosphere.py` (``plot_12_teisserenc_de_bort_stratosphere.py``)
+     - 00:00.104
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_18_charney_eniac_forecast.py` (``plot_18_charney_eniac_forecast.py``)
+     - 00:00.088
      - 0.0
    * - :ref:`sphx_glr_api_gallery_atmosphere_plot_04_hadley_circulation.py` (``plot_04_hadley_circulation.py``)
-     - 00:00.186
+     - 00:00.079
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_07_magnus_vapour_pressure.py` (``plot_07_magnus_vapour_pressure.py``)
-     - 00:00.181
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_08_magnus_vapour_pressure.py` (``plot_08_magnus_vapour_pressure.py``)
+     - 00:00.067
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_13_richardson_numerical_forecast.py` (``plot_13_richardson_numerical_forecast.py``)
-     - 00:00.170
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_01_torricelli_barometer.py` (``plot_01_torricelli_barometer.py``)
-     - 00:00.169
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_15_richardson_numerical_forecast.py` (``plot_15_richardson_numerical_forecast.py``)
+     - 00:00.064
      - 0.0
    * - :ref:`sphx_glr_api_gallery_atmosphere_plot_06_poisson_adiabat.py` (``plot_06_poisson_adiabat.py``)
-     - 00:00.167
+     - 00:00.064
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_14_vaisala_brunt_buoyancy_frequency.py` (``plot_14_vaisala_brunt_buoyancy_frequency.py``)
-     - 00:00.127
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_19_moncrieff_miller_cape.py` (``plot_19_moncrieff_miller_cape.py``)
+     - 00:00.056
      - 0.0
    * - :ref:`sphx_glr_api_gallery_atmosphere_plot_03_halley_barometric_altitude.py` (``plot_03_halley_barometric_altitude.py``)
-     - 00:00.119
+     - 00:00.053
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_12_richardson_turbulence_criterion.py` (``plot_12_richardson_turbulence_criterion.py``)
-     - 00:00.106
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_01_torricelli_barometer.py` (``plot_01_torricelli_barometer.py``)
+     - 00:00.052
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_08_buys_ballot_law.py` (``plot_08_buys_ballot_law.py``)
-     - 00:00.100
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_02_pascal_perier_puy_de_dome.py` (``plot_02_pascal_perier_puy_de_dome.py``)
-     - 00:00.089
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_14_richardson_turbulence_criterion.py` (``plot_14_richardson_turbulence_criterion.py``)
+     - 00:00.041
      - 0.0
    * - :ref:`sphx_glr_api_gallery_atmosphere_plot_05_dalton_partial_pressures.py` (``plot_05_dalton_partial_pressures.py``)
-     - 00:00.087
+     - 00:00.040
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_15_rossby_planetary_waves.py` (``plot_15_rossby_planetary_waves.py``)
-     - 00:00.080
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_11_von_bezold_potential_temperature.py` (``plot_11_von_bezold_potential_temperature.py``)
+     - 00:00.039
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_11_bjerknes_forecasting_programme.py` (``plot_11_bjerknes_forecasting_programme.py``)
-     - 00:00.076
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_17_rossby_planetary_waves.py` (``plot_17_rossby_planetary_waves.py``)
+     - 00:00.036
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_09_von_bezold_potential_temperature.py` (``plot_09_von_bezold_potential_temperature.py``)
-     - 00:00.074
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_16_vaisala_brunt_buoyancy_frequency.py` (``plot_16_vaisala_brunt_buoyancy_frequency.py``)
+     - 00:00.036
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_02_pascal_perier_puy_de_dome.py` (``plot_02_pascal_perier_puy_de_dome.py``)
+     - 00:00.035
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_13_bjerknes_forecasting_programme.py` (``plot_13_bjerknes_forecasting_programme.py``)
+     - 00:00.030
      - 0.0

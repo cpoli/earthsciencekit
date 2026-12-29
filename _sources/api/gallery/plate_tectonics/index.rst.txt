@@ -177,14 +177,31 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. raw:: html
 
+    <div class="sphx-glr-thumbcontainer" tooltip="Edward Bullard, Jim Everett and Alan Smith fitted the continents around the Atlantic with a computer. They matched the 500-fathom contours of the continental slopes, not the coastlines, and found the finite rotation about one Euler pole that brought them together with the least misfit. South America closes onto Africa by a rotation of about 57 degrees about a pole near 44 degN, 31 degW. Here a coarse West African margin, and a South American margin made from it with synthetic irregularities, are closed by that rotation. Interpolating it shows the Atlantic opening at a steady rate about the same pole, and composing it with a synthetic motion of Africa gives South America&#x27;s rotation in that frame as a single rotation.">
+
+.. only:: html
+
+  .. image:: /api/gallery/plate_tectonics/images/thumb/sphx_glr_plot_09_bullard_fit_of_the_continents_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/plate_tectonics/plot_09_bullard_fit_of_the_continents`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Bullard's fit of the continents (1965)</div>
+    </div>
+
+
+.. raw:: html
+
     <div class="sphx-glr-thumbcontainer" tooltip="J. Tuzo Wilson recognised that the faults offsetting mid-ocean ridges slip only between the two ridge tips, and in the opposite sense to the apparent offset. There the boundary is parallel to the relative motion, so all of the full spreading rate is strike slip and none of it is convergence.">
 
 .. only:: html
 
-  .. image:: /api/gallery/plate_tectonics/images/thumb/sphx_glr_plot_09_wilson_transform_faults_thumb.png
+  .. image:: /api/gallery/plate_tectonics/images/thumb/sphx_glr_plot_10_wilson_transform_faults_thumb.png
     :alt:
 
-  :doc:`/api/gallery/plate_tectonics/plot_09_wilson_transform_faults`
+  :doc:`/api/gallery/plate_tectonics/plot_10_wilson_transform_faults`
 
 .. raw:: html
 
@@ -198,10 +215,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/plate_tectonics/images/thumb/sphx_glr_plot_10_mckenzie_parker_plates_on_sphere_thumb.png
+  .. image:: /api/gallery/plate_tectonics/images/thumb/sphx_glr_plot_11_mckenzie_parker_plates_on_sphere_thumb.png
     :alt:
 
-  :doc:`/api/gallery/plate_tectonics/plot_10_mckenzie_parker_plates_on_sphere`
+  :doc:`/api/gallery/plate_tectonics/plot_11_mckenzie_parker_plates_on_sphere`
 
 .. raw:: html
 
@@ -215,10 +232,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/plate_tectonics/images/thumb/sphx_glr_plot_11_isacks_oliver_sykes_subducting_slabs_thumb.png
+  .. image:: /api/gallery/plate_tectonics/images/thumb/sphx_glr_plot_12_isacks_oliver_sykes_subducting_slabs_thumb.png
     :alt:
 
-  :doc:`/api/gallery/plate_tectonics/plot_11_isacks_oliver_sykes_subducting_slabs`
+  :doc:`/api/gallery/plate_tectonics/plot_12_isacks_oliver_sykes_subducting_slabs`
 
 .. raw:: html
 
@@ -232,10 +249,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/plate_tectonics/images/thumb/sphx_glr_plot_12_walcott_lithospheric_flexure_thumb.png
+  .. image:: /api/gallery/plate_tectonics/images/thumb/sphx_glr_plot_13_walcott_lithospheric_flexure_thumb.png
     :alt:
 
-  :doc:`/api/gallery/plate_tectonics/plot_12_walcott_lithospheric_flexure`
+  :doc:`/api/gallery/plate_tectonics/plot_13_walcott_lithospheric_flexure`
 
 .. raw:: html
 
@@ -249,10 +266,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/plate_tectonics/images/thumb/sphx_glr_plot_13_morgan_hotspot_tracks_thumb.png
+  .. image:: /api/gallery/plate_tectonics/images/thumb/sphx_glr_plot_14_morgan_hotspot_tracks_thumb.png
     :alt:
 
-  :doc:`/api/gallery/plate_tectonics/plot_13_morgan_hotspot_tracks`
+  :doc:`/api/gallery/plate_tectonics/plot_14_morgan_hotspot_tracks`
 
 .. raw:: html
 
@@ -266,10 +283,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/plate_tectonics/images/thumb/sphx_glr_plot_14_forsyth_uyeda_slab_pull_thumb.png
+  .. image:: /api/gallery/plate_tectonics/images/thumb/sphx_glr_plot_15_forsyth_uyeda_slab_pull_thumb.png
     :alt:
 
-  :doc:`/api/gallery/plate_tectonics/plot_14_forsyth_uyeda_slab_pull`
+  :doc:`/api/gallery/plate_tectonics/plot_15_forsyth_uyeda_slab_pull`
 
 .. raw:: html
 
@@ -283,10 +300,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/plate_tectonics/images/thumb/sphx_glr_plot_15_parsons_sclater_depth_age_thumb.png
+  .. image:: /api/gallery/plate_tectonics/images/thumb/sphx_glr_plot_16_parsons_sclater_depth_age_thumb.png
     :alt:
 
-  :doc:`/api/gallery/plate_tectonics/plot_15_parsons_sclater_depth_age`
+  :doc:`/api/gallery/plate_tectonics/plot_16_parsons_sclater_depth_age`
 
 .. raw:: html
 
@@ -300,10 +317,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/plate_tectonics/images/thumb/sphx_glr_plot_16_nuvel1_euler_circuit_thumb.png
+  .. image:: /api/gallery/plate_tectonics/images/thumb/sphx_glr_plot_17_nuvel1_euler_circuit_thumb.png
     :alt:
 
-  :doc:`/api/gallery/plate_tectonics/plot_16_nuvel1_euler_circuit`
+  :doc:`/api/gallery/plate_tectonics/plot_17_nuvel1_euler_circuit`
 
 .. raw:: html
 
@@ -330,14 +347,15 @@ limits; all examples use deterministic synthetic inputs and require no downloads
    /api/gallery/plate_tectonics/plot_06_holmes_mantle_convection
    /api/gallery/plate_tectonics/plot_07_hess_seafloor_spreading
    /api/gallery/plate_tectonics/plot_08_vine_matthews_magnetic_stripes
-   /api/gallery/plate_tectonics/plot_09_wilson_transform_faults
-   /api/gallery/plate_tectonics/plot_10_mckenzie_parker_plates_on_sphere
-   /api/gallery/plate_tectonics/plot_11_isacks_oliver_sykes_subducting_slabs
-   /api/gallery/plate_tectonics/plot_12_walcott_lithospheric_flexure
-   /api/gallery/plate_tectonics/plot_13_morgan_hotspot_tracks
-   /api/gallery/plate_tectonics/plot_14_forsyth_uyeda_slab_pull
-   /api/gallery/plate_tectonics/plot_15_parsons_sclater_depth_age
-   /api/gallery/plate_tectonics/plot_16_nuvel1_euler_circuit
+   /api/gallery/plate_tectonics/plot_09_bullard_fit_of_the_continents
+   /api/gallery/plate_tectonics/plot_10_wilson_transform_faults
+   /api/gallery/plate_tectonics/plot_11_mckenzie_parker_plates_on_sphere
+   /api/gallery/plate_tectonics/plot_12_isacks_oliver_sykes_subducting_slabs
+   /api/gallery/plate_tectonics/plot_13_walcott_lithospheric_flexure
+   /api/gallery/plate_tectonics/plot_14_morgan_hotspot_tracks
+   /api/gallery/plate_tectonics/plot_15_forsyth_uyeda_slab_pull
+   /api/gallery/plate_tectonics/plot_16_parsons_sclater_depth_age
+   /api/gallery/plate_tectonics/plot_17_nuvel1_euler_circuit
 
 
 .. only:: html

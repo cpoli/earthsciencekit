@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:02.404** total execution time for 17 files **from api/gallery/plate_tectonics**:
+**00:02.458** total execution time for 18 files **from api/gallery/plate_tectonics**:
 
 .. container::
 
@@ -33,53 +33,56 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_03_kelvin_cooling_earth.py` (``plot_03_kelvin_cooling_earth.py``)
-     - 00:00.335
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_06_holmes_mantle_convection.py` (``plot_06_holmes_mantle_convection.py``)
-     - 00:00.296
+     - 00:00.523
      - 0.0
    * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_03_kelvin_cooling_earth_grid.py` (``plot_03_kelvin_cooling_earth_grid.py``)
-     - 00:00.235
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_11_isacks_oliver_sykes_subducting_slabs.py` (``plot_11_isacks_oliver_sykes_subducting_slabs.py``)
-     - 00:00.206
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_15_parsons_sclater_depth_age.py` (``plot_15_parsons_sclater_depth_age.py``)
-     - 00:00.169
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_09_wilson_transform_faults.py` (``plot_09_wilson_transform_faults.py``)
-     - 00:00.165
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_08_vine_matthews_magnetic_stripes.py` (``plot_08_vine_matthews_magnetic_stripes.py``)
-     - 00:00.129
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_04_hertz_floating_plate.py` (``plot_04_hertz_floating_plate.py``)
-     - 00:00.122
+     - 00:00.378
      - 0.0
    * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_01_euler_rotation_theorem.py` (``plot_01_euler_rotation_theorem.py``)
-     - 00:00.104
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_07_hess_seafloor_spreading.py` (``plot_07_hess_seafloor_spreading.py``)
-     - 00:00.099
+     - 00:00.345
      - 0.0
    * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_02_airy_isostasy.py` (``plot_02_airy_isostasy.py``)
+     - 00:00.311
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_06_holmes_mantle_convection.py` (``plot_06_holmes_mantle_convection.py``)
+     - 00:00.224
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_04_hertz_floating_plate.py` (``plot_04_hertz_floating_plate.py``)
+     - 00:00.162
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_09_bullard_fit_of_the_continents.py` (``plot_09_bullard_fit_of_the_continents.py``)
      - 00:00.084
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_14_forsyth_uyeda_slab_pull.py` (``plot_14_forsyth_uyeda_slab_pull.py``)
-     - 00:00.084
+   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_12_isacks_oliver_sykes_subducting_slabs.py` (``plot_12_isacks_oliver_sykes_subducting_slabs.py``)
+     - 00:00.070
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_13_morgan_hotspot_tracks.py` (``plot_13_morgan_hotspot_tracks.py``)
-     - 00:00.082
+   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_10_wilson_transform_faults.py` (``plot_10_wilson_transform_faults.py``)
+     - 00:00.060
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_12_walcott_lithospheric_flexure.py` (``plot_12_walcott_lithospheric_flexure.py``)
-     - 00:00.079
+   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_16_parsons_sclater_depth_age.py` (``plot_16_parsons_sclater_depth_age.py``)
+     - 00:00.052
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_08_vine_matthews_magnetic_stripes.py` (``plot_08_vine_matthews_magnetic_stripes.py``)
+     - 00:00.041
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_15_forsyth_uyeda_slab_pull.py` (``plot_15_forsyth_uyeda_slab_pull.py``)
+     - 00:00.037
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_07_hess_seafloor_spreading.py` (``plot_07_hess_seafloor_spreading.py``)
+     - 00:00.037
      - 0.0
    * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_05_wegener_continental_drift.py` (``plot_05_wegener_continental_drift.py``)
-     - 00:00.078
+     - 00:00.033
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_10_mckenzie_parker_plates_on_sphere.py` (``plot_10_mckenzie_parker_plates_on_sphere.py``)
-     - 00:00.069
+   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_14_morgan_hotspot_tracks.py` (``plot_14_morgan_hotspot_tracks.py``)
+     - 00:00.030
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_16_nuvel1_euler_circuit.py` (``plot_16_nuvel1_euler_circuit.py``)
-     - 00:00.068
+   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_13_walcott_lithospheric_flexure.py` (``plot_13_walcott_lithospheric_flexure.py``)
+     - 00:00.026
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_11_mckenzie_parker_plates_on_sphere.py` (``plot_11_mckenzie_parker_plates_on_sphere.py``)
+     - 00:00.022
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_17_nuvel1_euler_circuit.py` (``plot_17_nuvel1_euler_circuit.py``)
+     - 00:00.022
      - 0.0

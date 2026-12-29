@@ -24,9 +24,9 @@
     </style>
   </noscript>
   
-  <!-- Loaded before other Sphinx assets -->
-  <link href="../../../../_static/styles/theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
-<link href="../../../../_static/styles/pydata-sphinx-theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
+  
+  <link href="../../../../_static/styles/theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
+<link href="../../../../_static/styles/pydata-sphinx-theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
 
     <link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/sphinx_autodoc_typehints.css?v=057ac668" />
@@ -36,23 +36,24 @@
     <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
-    <link rel="stylesheet" type="text/css" href="../../../../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/earthsciencekit.css?v=62935cec" />
   
-  <!-- So that users can add custom icons -->
-  <script defer src="../../../../_static/scripts/fontawesome.js?digest=18bd87630a240e9c25be"></script>
-  <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../../../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
-<link rel="preload" as="script" href="../../../../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
+  
+  <script defer src="../../../../_static/scripts/fontawesome.js?digest=366ec14ee10bffa6bf17"></script>
+  
+  <link rel=preload as=script href="../../../../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17">
+<link rel=preload as=script href="../../../../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17">
 
     <script src="../../../../_static/documentation_options.js?v=f129cdf0"></script>
     <script src="../../../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../../../_static/sg-tags.js?v=d80f6fa4"></script>
     <script src="../../../../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
-    <script src="../../../../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../../../_static/design-tabs.js?v=fcb327ea"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = '_modules/earthsciencekit/geophysics/systems/magnetism';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
     <link rel="canonical" href="https://cpoli.github.io/earthsciencekit/_modules/earthsciencekit/geophysics/systems/magnetism.html" />
     <link rel="index" title="Index" href="../../../../genindex.html" />
     <link rel="search" title="Search" href="../../../../search.html" />
@@ -81,7 +82,8 @@
   
   
   
-  <dialog id="pst-search-dialog">
+  
+  <dialog id="pst-search-dialog" tabindex="-1">
     
 <form class="bd-search d-flex align-items-center"
       action="../../../../search.html"
@@ -96,7 +98,7 @@
          autocorrect="off"
          autocapitalize="off"
          spellcheck="false"/>
-  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+  <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
 </form>
   </dialog>
 
@@ -107,7 +109,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -126,8 +128,14 @@
   
   
   
+    
+    
+      
+    
+    
+    <img src="../../../../_static/earthsciencekit_logo_transparent.png" class="logo__image only-light" alt="earthsciencekit logo"/>
+    <img src="../../../../_static/earthsciencekit_logo_transparent.png" class="logo__image only-dark pst-js-only" alt="earthsciencekit logo"/>
   
-    <p class="title logo__title">earthsciencekit</p>
   
 </a></div>
     
@@ -179,10 +187,10 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
         </div>
       
@@ -191,14 +199,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -226,6 +234,17 @@
           
           <a href="https://pypi.org/project/earthsciencekit/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
         </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
 </ul></div>
       
     </div>
@@ -235,10 +254,10 @@
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
     </div>
   
@@ -256,7 +275,7 @@
       
         
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
         
 
@@ -313,14 +332,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -347,6 +366,17 @@
           
           
           <a href="https://pypi.org/project/earthsciencekit/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
         </li>
 </ul></div>
         
@@ -386,7 +416,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../../../../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     
@@ -416,7 +446,7 @@
 <span class="sd">"""</span>
 
 <span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">scipy.special</span><span class="w"> </span><span class="kn">import</span> <span class="n">lpmv</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">scipy.special</span><span class="w"> </span><span class="kn">import</span> <span class="n">gammaln</span><span class="p">,</span> <span class="n">lpmv</span>
 
 <span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit._validation</span><span class="w"> </span><span class="kn">import</span> <span class="n">model</span><span class="p">,</span> <span class="n">quantity</span><span class="p">,</span> <span class="n">require</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.constants</span><span class="w"> </span><span class="kn">import</span> <span class="n">MU0</span>
@@ -431,6 +461,8 @@
     <span class="s2">"direction_angle"</span><span class="p">,</span>
     <span class="s2">"virtual_geomagnetic_pole"</span><span class="p">,</span>
     <span class="s2">"block_magnetic_anomaly"</span><span class="p">,</span>
+    <span class="s2">"schmidt_legendre"</span><span class="p">,</span>
+    <span class="s2">"geomagnetic_field"</span><span class="p">,</span>
 <span class="p">]</span>
 
 
@@ -466,6 +498,13 @@
 <span class="sd">    Equation: ``MU0 * moment / (4 * np.pi * distance**3) * [np.cos(latitude), 2 * np.sin(latitude)]``.</span>
 <span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
 <span class="sd">    NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; import numpy as np</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.geophysics import dipole_field</span>
+<span class="sd">    &gt;&gt;&gt; np.round(dipole_field(0, 1, 10000000), 5).tolist()</span>
+<span class="sd">    [1.0, 0.0]</span>
 <span class="sd">    """</span>
     <span class="n">latitude</span> <span class="o">=</span> <span class="n">_latitude</span><span class="p">(</span><span class="s2">"latitude"</span><span class="p">,</span> <span class="n">latitude</span><span class="p">)</span>
     <span class="n">distance</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"distance"</span><span class="p">,</span> <span class="n">distance</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
@@ -499,6 +538,12 @@
 <span class="sd">    Equation: ``np.arctan2(2 * np.sin(latitude), np.cos(latitude))``.</span>
 <span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
 <span class="sd">    NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.geophysics import dipole_inclination</span>
+<span class="sd">    &gt;&gt;&gt; round(float(dipole_inclination(0.7853981633974483)), 5)</span>
+<span class="sd">    1.10715</span>
 <span class="sd">    """</span>
     <span class="n">latitude</span> <span class="o">=</span> <span class="n">_latitude</span><span class="p">(</span><span class="s2">"latitude"</span><span class="p">,</span> <span class="n">latitude</span><span class="p">)</span>
     <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">arctan2</span><span class="p">(</span><span class="mi">2</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">latitude</span><span class="p">),</span> <span class="n">np</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">latitude</span><span class="p">))</span></div>
@@ -529,6 +574,12 @@
 <span class="sd">    Equation: ``np.arctan2(np.sin(inclination), 2 * np.cos(inclination))``.</span>
 <span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
 <span class="sd">    NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.geophysics import paleolatitude</span>
+<span class="sd">    &gt;&gt;&gt; round(float(paleolatitude(1.1071487177940906)), 6)</span>
+<span class="sd">    0.785398</span>
 <span class="sd">    """</span>
     <span class="n">inclination</span> <span class="o">=</span> <span class="n">_latitude</span><span class="p">(</span><span class="s2">"inclination"</span><span class="p">,</span> <span class="n">inclination</span><span class="p">)</span>
     <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">arctan2</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">inclination</span><span class="p">),</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">inclination</span><span class="p">))</span></div>
@@ -569,6 +620,13 @@
 <span class="sd">    ``x = np.sin(latitude)``, ``a = reference_radius``, ``r = distance`` and ``n = degree``.</span>
 <span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
 <span class="sd">    NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; import numpy as np</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.geophysics import zonal_field</span>
+<span class="sd">    &gt;&gt;&gt; np.round(zonal_field(0.5235987755982988, 1, 2, 1, 1), 5).tolist()</span>
+<span class="sd">    [-1.29904, 0.375]</span>
 <span class="sd">    """</span>
     <span class="n">latitude</span> <span class="o">=</span> <span class="n">_latitude</span><span class="p">(</span><span class="s2">"latitude"</span><span class="p">,</span> <span class="n">latitude</span><span class="p">)</span>
     <span class="n">distance</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"distance"</span><span class="p">,</span> <span class="n">distance</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
@@ -610,6 +668,12 @@
 <span class="sd">    Equation: ``4 * np.pi * reference_radius**3 / MU0 * np.sqrt(g10**2 + g11**2 + h11**2)``.</span>
 <span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
 <span class="sd">    NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.geophysics import gauss_dipole_moment</span>
+<span class="sd">    &gt;&gt;&gt; float(gauss_dipole_moment(3, 4, 12, 1))</span>
+<span class="sd">    130000000.0</span>
 <span class="sd">    """</span>
     <span class="n">g10</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"g10"</span><span class="p">,</span> <span class="n">g10</span><span class="p">)</span>
     <span class="n">g11</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"g11"</span><span class="p">,</span> <span class="n">g11</span><span class="p">)</span>
@@ -643,6 +707,13 @@
 <span class="sd">    Equation: ``[np.arctan2(east, north), np.arctan2(down, np.hypot(north, east)), np.sqrt(north**2 + east**2 + down**2)]``.</span>
 <span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
 <span class="sd">    NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; import numpy as np</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.geophysics import field_elements</span>
+<span class="sd">    &gt;&gt;&gt; np.round(field_elements(1, 1, 1.4142135623730951), 5).tolist()</span>
+<span class="sd">    [0.7854, 0.7854, 2.0]</span>
 <span class="sd">    """</span>
     <span class="n">north</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"north"</span><span class="p">,</span> <span class="n">north</span><span class="p">)</span>
     <span class="n">east</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"east"</span><span class="p">,</span> <span class="n">east</span><span class="p">)</span>
@@ -681,6 +752,12 @@
 <span class="sd">    Equation: ``np.arccos(np.sin(Ia) * np.sin(Ib) + np.cos(Ia) * np.cos(Ib) * np.cos(Da - Db))``.</span>
 <span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
 <span class="sd">    NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.geophysics import direction_angle</span>
+<span class="sd">    &gt;&gt;&gt; round(float(direction_angle(0, 0.5, 0, -0.5)), 6)</span>
+<span class="sd">    1.0</span>
 <span class="sd">    """</span>
     <span class="n">declination_a</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"declination_a"</span><span class="p">,</span> <span class="n">declination_a</span><span class="p">)</span>
     <span class="n">inclination_a</span> <span class="o">=</span> <span class="n">_latitude</span><span class="p">(</span><span class="s2">"inclination_a"</span><span class="p">,</span> <span class="n">inclination_a</span><span class="p">)</span>
@@ -726,6 +803,13 @@
 <span class="sd">    position vector and local north and east unit vectors; latitude ``np.arctan2(z, np.hypot(x, y))``.</span>
 <span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
 <span class="sd">    NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; import numpy as np</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.geophysics import virtual_geomagnetic_pole</span>
+<span class="sd">    &gt;&gt;&gt; np.round(virtual_geomagnetic_pole(0, 0, 1.5707963267948966, 0), 5).tolist()</span>
+<span class="sd">    [0.0, 1.5708]</span>
 <span class="sd">    """</span>
     <span class="n">site_latitude</span> <span class="o">=</span> <span class="n">_latitude</span><span class="p">(</span><span class="s2">"site_latitude"</span><span class="p">,</span> <span class="n">site_latitude</span><span class="p">)</span>
     <span class="n">site_longitude</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"site_longitude"</span><span class="p">,</span> <span class="n">site_longitude</span><span class="p">)</span>
@@ -776,6 +860,12 @@
 <span class="sd">    ``phi(z) = np.arctan((right - x) / z) - np.arctan((left - x) / z)``.</span>
 <span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
 <span class="sd">    NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.geophysics import block_magnetic_anomaly</span>
+<span class="sd">    &gt;&gt;&gt; round(float(block_magnetic_anomaly(0, -1, 1, 1, 1.7320508075688772, 9549296.58551372)), 6)</span>
+<span class="sd">    1.0</span>
 <span class="sd">    """</span>
     <span class="n">x</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"x"</span><span class="p">,</span> <span class="n">x</span><span class="p">)</span>
     <span class="n">left</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"left"</span><span class="p">,</span> <span class="n">left</span><span class="p">)</span>
@@ -790,6 +880,135 @@
         <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">arctan</span><span class="p">((</span><span class="n">right</span> <span class="o">-</span> <span class="n">x</span><span class="p">)</span> <span class="o">/</span> <span class="n">depth</span><span class="p">)</span> <span class="o">-</span> <span class="n">np</span><span class="o">.</span><span class="n">arctan</span><span class="p">((</span><span class="n">left</span> <span class="o">-</span> <span class="n">x</span><span class="p">)</span> <span class="o">/</span> <span class="n">depth</span><span class="p">)</span>
 
     <span class="k">return</span> <span class="n">MU0</span> <span class="o">*</span> <span class="n">magnetization</span> <span class="o">/</span> <span class="p">(</span><span class="mi">2</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">pi</span><span class="p">)</span> <span class="o">*</span> <span class="p">(</span><span class="n">subtended</span><span class="p">(</span><span class="n">top</span><span class="p">)</span> <span class="o">-</span> <span class="n">subtended</span><span class="p">(</span><span class="n">bottom</span><span class="p">))</span></div>
+
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_ferrers</span><span class="p">(</span><span class="n">order</span><span class="p">,</span> <span class="n">degree</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Associated Legendre function without the Condon-Shortley phase; zero for order &gt; degree."""</span>
+    <span class="k">return</span> <span class="p">(</span><span class="o">-</span><span class="mf">1.0</span><span class="p">)</span> <span class="o">**</span> <span class="n">order</span> <span class="o">*</span> <span class="n">lpmv</span><span class="p">(</span><span class="n">order</span><span class="p">,</span> <span class="n">degree</span><span class="p">,</span> <span class="n">x</span><span class="p">)</span> <span class="k">if</span> <span class="n">order</span> <span class="o">&lt;=</span> <span class="n">degree</span> <span class="k">else</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros_like</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_schmidt_factor</span><span class="p">(</span><span class="n">degree</span><span class="p">,</span> <span class="n">order</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">order</span> <span class="o">==</span> <span class="mi">0</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">,</span> <span class="mf">2.0</span><span class="p">)</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="n">gammaln</span><span class="p">(</span><span class="n">degree</span> <span class="o">-</span> <span class="n">order</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="o">-</span> <span class="n">gammaln</span><span class="p">(</span><span class="n">degree</span> <span class="o">+</span> <span class="n">order</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)))</span>
+
+
+<div class="viewcode-block" id="schmidt_legendre">
+<a class="viewcode-back" href="../../../../api/geophysics.html#earthsciencekit.geophysics.schmidt_legendre">[docs]</a>
+<span class="nd">@model</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">schmidt_legendre</span><span class="p">(</span><span class="n">degree</span><span class="p">,</span> <span class="n">order</span><span class="p">,</span> <span class="n">latitude</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Schmidt semi-normalized associated Legendre function of the sine of latitude.</span>
+
+<span class="sd">    Geomagnetism normalizes its spherical harmonics so that every order of one degree carries the same mean square,</span>
+<span class="sd">    which makes Gauss coefficients of different orders directly comparable.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    degree : float or array_like</span>
+<span class="sd">        1; constraint: integer &gt;= 0.</span>
+<span class="sd">    order : float or array_like</span>
+<span class="sd">        1; constraint: integer, 0 &lt;= order &lt;= degree.</span>
+<span class="sd">    latitude : float or array_like</span>
+<span class="sd">        rad; constraint: -pi/2 &lt;= latitude &lt;= pi/2. Geocentric latitude.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    numpy scalar or ndarray</span>
+<span class="sd">        Model value [1]. Scalar input returns a NumPy scalar; arrays broadcast.</span>
+
+<span class="sd">    Notes</span>
+<span class="sd">    -----</span>
+<span class="sd">    Without the Condon-Shortley phase, as in the IGRF (Winch et al. 2005); over the sphere</span>
+<span class="sd">    ``mean((S_n^m cos(m lon))**2) = 1 / (2 n + 1)``. Degrees above about 150 lose accuracy in ``lpmv``.</span>
+<span class="sd">    Equation: ``np.sqrt((2 - (order == 0)) * factorial(n - m) / factorial(n + m)) * (-1)**m * lpmv(m, n, np.sin(latitude))``.</span>
+<span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
+<span class="sd">    NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.geophysics import schmidt_legendre</span>
+<span class="sd">    &gt;&gt;&gt; round(float(schmidt_legendre(2, 1, 0.5235987755982988)), 6)</span>
+<span class="sd">    0.75</span>
+<span class="sd">    """</span>
+    <span class="n">degree</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"degree"</span><span class="p">,</span> <span class="n">degree</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+    <span class="n">order</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"order"</span><span class="p">,</span> <span class="n">order</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+    <span class="n">require</span><span class="p">((</span><span class="n">degree</span> <span class="o">==</span> <span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">degree</span><span class="p">))</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">order</span> <span class="o">==</span> <span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">order</span><span class="p">)),</span> <span class="s2">"degree and order must be integers"</span><span class="p">)</span>
+    <span class="n">require</span><span class="p">(</span><span class="n">order</span> <span class="o">&lt;=</span> <span class="n">degree</span><span class="p">,</span> <span class="s2">"order must not exceed degree"</span><span class="p">)</span>
+    <span class="n">latitude</span> <span class="o">=</span> <span class="n">_latitude</span><span class="p">(</span><span class="s2">"latitude"</span><span class="p">,</span> <span class="n">latitude</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">_schmidt_factor</span><span class="p">(</span><span class="n">degree</span><span class="p">,</span> <span class="n">order</span><span class="p">)</span> <span class="o">*</span> <span class="p">(</span><span class="o">-</span><span class="mf">1.0</span><span class="p">)</span> <span class="o">**</span> <span class="n">order</span> <span class="o">*</span> <span class="n">lpmv</span><span class="p">(</span><span class="n">order</span><span class="p">,</span> <span class="n">degree</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">latitude</span><span class="p">))</span></div>
+
+
+
+<div class="viewcode-block" id="geomagnetic_field">
+<a class="viewcode-back" href="../../../../api/geophysics.html#earthsciencekit.geophysics.geomagnetic_field">[docs]</a>
+<span class="nd">@model</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">geomagnetic_field</span><span class="p">(</span><span class="n">latitude</span><span class="p">,</span> <span class="n">longitude</span><span class="p">,</span> <span class="n">distance</span><span class="p">,</span> <span class="n">g</span><span class="p">,</span> <span class="n">h</span><span class="p">,</span> <span class="n">reference_radius</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Magnetic field of an internal spherical-harmonic model from its Gauss coefficients.</span>
+
+<span class="sd">    A table of Gauss coefficients, such as the International Geomagnetic Reference Field, fixes the main field and its</span>
+<span class="sd">    declination and inclination everywhere above the core.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    latitude : float or array_like</span>
+<span class="sd">        rad; constraint: -pi/2 &lt; latitude &lt; pi/2. Geocentric latitude.</span>
+<span class="sd">    longitude : float or array_like</span>
+<span class="sd">        rad, east; constraint: real.</span>
+<span class="sd">    distance : float or array_like</span>
+<span class="sd">        m, from the Earth's centre; constraint: positive.</span>
+<span class="sd">    g, h : array_like, shape (N + 1, N + 1), N &gt;= 1</span>
+<span class="sd">        T, Gauss coefficients ``g[n, m]`` and ``h[n, m]``; constraint: real, zero where ``m &gt; n``, in row ``n = 0``</span>
+<span class="sd">        and in ``h[:, 0]``.</span>
+<span class="sd">    reference_radius : float</span>
+<span class="sd">        m; constraint: positive scalar, 6371.2 km for the IGRF.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    ndarray, shape (..., 3)</span>
+<span class="sd">        Model value [T]: the northward, eastward and downward components on the last axis.</span>
+
+<span class="sd">    Notes</span>
+<span class="sd">    -----</span>
+<span class="sd">    Potential ``V = a * sum((a / r)**(n + 1) * (g[n, m] cos(m lon) + h[n, m] sin(m lon)) * S_n^m)`` with</span>
+<span class="sd">    :func:`schmidt_legendre` ``S_n^m`` of the colatitude ``theta``, and ``B = -grad V``. Spherical Earth, internal</span>
+<span class="sd">    sources only; the m = 0 terms equal :func:`zonal_field`. The east component divides by ``sin(theta)``, so the</span>
+<span class="sd">    geographic poles are excluded.</span>
+<span class="sd">    Equation: ``sum((a / r)**(n + 2) * [(g cos + h sin) dS/dtheta, m (g sin - h cos) S / sin(theta),</span>
+<span class="sd">    -(n + 1) (g cos + h sin) S])``.</span>
+<span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
+<span class="sd">    NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; import numpy as np</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.geophysics import geomagnetic_field</span>
+<span class="sd">    &gt;&gt;&gt; (np.round(geomagnetic_field(0, 1.5707963267948966, 1, [[0, 0], [0, 1]], [[0, 0], [0, 0]], 1), 5) + 0.0).tolist()</span>
+<span class="sd">    [0.0, 1.0, 0.0]</span>
+<span class="sd">    """</span>
+    <span class="n">latitude</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"latitude"</span><span class="p">,</span> <span class="n">latitude</span><span class="p">,</span> <span class="n">lower</span><span class="o">=-</span><span class="n">np</span><span class="o">.</span><span class="n">pi</span> <span class="o">/</span> <span class="mi">2</span><span class="p">,</span> <span class="n">upper</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">pi</span> <span class="o">/</span> <span class="mi">2</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">strict_upper</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">longitude</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"longitude"</span><span class="p">,</span> <span class="n">longitude</span><span class="p">)</span>
+    <span class="n">distance</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"distance"</span><span class="p">,</span> <span class="n">distance</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">g</span><span class="p">,</span> <span class="n">h</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"g"</span><span class="p">,</span> <span class="n">g</span><span class="p">),</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"h"</span><span class="p">,</span> <span class="n">h</span><span class="p">)</span>
+    <span class="n">reference_radius</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"reference_radius"</span><span class="p">,</span> <span class="n">reference_radius</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">require</span><span class="p">(</span><span class="n">reference_radius</span><span class="o">.</span><span class="n">ndim</span> <span class="o">==</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">"reference_radius must be a scalar"</span><span class="p">)</span>
+    <span class="n">require</span><span class="p">(</span><span class="n">g</span><span class="o">.</span><span class="n">ndim</span> <span class="o">==</span> <span class="mi">2</span> <span class="ow">and</span> <span class="n">g</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">==</span> <span class="n">g</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">&gt;=</span> <span class="mi">2</span> <span class="ow">and</span> <span class="n">h</span><span class="o">.</span><span class="n">shape</span> <span class="o">==</span> <span class="n">g</span><span class="o">.</span><span class="n">shape</span><span class="p">,</span> <span class="s2">"g and h must be square (N + 1, N + 1) tables"</span><span class="p">)</span>
+    <span class="n">require</span><span class="p">((</span><span class="n">np</span><span class="o">.</span><span class="n">triu</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">all</span><span class="p">()</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">triu</span><span class="p">(</span><span class="n">h</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">all</span><span class="p">(),</span> <span class="s2">"coefficients with m &gt; n must be zero"</span><span class="p">)</span>
+    <span class="n">require</span><span class="p">((</span><span class="n">g</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">==</span> <span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">all</span><span class="p">()</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">h</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">==</span> <span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">all</span><span class="p">()</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">h</span><span class="p">[:,</span> <span class="mi">0</span><span class="p">]</span> <span class="o">==</span> <span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">all</span><span class="p">(),</span> <span class="s2">"row n = 0 and h[:, 0] must be zero"</span><span class="p">)</span>
+    <span class="n">latitude</span><span class="p">,</span> <span class="n">longitude</span><span class="p">,</span> <span class="n">distance</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">broadcast_arrays</span><span class="p">(</span><span class="n">latitude</span><span class="p">,</span> <span class="n">longitude</span><span class="p">,</span> <span class="n">distance</span><span class="p">)</span>
+    <span class="n">x</span><span class="p">,</span> <span class="n">sine</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">latitude</span><span class="p">),</span> <span class="n">np</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">latitude</span><span class="p">)</span>
+    <span class="n">north</span><span class="p">,</span> <span class="n">east</span><span class="p">,</span> <span class="n">down</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros_like</span><span class="p">(</span><span class="n">x</span><span class="p">),</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros_like</span><span class="p">(</span><span class="n">x</span><span class="p">),</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros_like</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">g</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">]):</span>
+        <span class="n">scale</span> <span class="o">=</span> <span class="p">(</span><span class="n">reference_radius</span> <span class="o">/</span> <span class="n">distance</span><span class="p">)</span> <span class="o">**</span> <span class="p">(</span><span class="n">n</span> <span class="o">+</span> <span class="mi">2</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n</span> <span class="o">+</span> <span class="mi">1</span><span class="p">):</span>
+            <span class="n">factor</span> <span class="o">=</span> <span class="n">_schmidt_factor</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="n">m</span><span class="p">)</span>
+            <span class="n">cosine</span><span class="p">,</span> <span class="n">sinusoid</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">m</span> <span class="o">*</span> <span class="n">longitude</span><span class="p">),</span> <span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">m</span> <span class="o">*</span> <span class="n">longitude</span><span class="p">)</span>
+            <span class="n">even</span> <span class="o">=</span> <span class="n">g</span><span class="p">[</span><span class="n">n</span><span class="p">,</span> <span class="n">m</span><span class="p">]</span> <span class="o">*</span> <span class="n">cosine</span> <span class="o">+</span> <span class="n">h</span><span class="p">[</span><span class="n">n</span><span class="p">,</span> <span class="n">m</span><span class="p">]</span> <span class="o">*</span> <span class="n">sinusoid</span>
+            <span class="n">odd</span> <span class="o">=</span> <span class="n">g</span><span class="p">[</span><span class="n">n</span><span class="p">,</span> <span class="n">m</span><span class="p">]</span> <span class="o">*</span> <span class="n">sinusoid</span> <span class="o">-</span> <span class="n">h</span><span class="p">[</span><span class="n">n</span><span class="p">,</span> <span class="n">m</span><span class="p">]</span> <span class="o">*</span> <span class="n">cosine</span>
+            <span class="n">value</span> <span class="o">=</span> <span class="n">factor</span> <span class="o">*</span> <span class="n">_ferrers</span><span class="p">(</span><span class="n">m</span><span class="p">,</span> <span class="n">n</span><span class="p">,</span> <span class="n">x</span><span class="p">)</span>
+            <span class="n">slope</span> <span class="o">=</span> <span class="o">-</span><span class="n">_ferrers</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">n</span><span class="p">,</span> <span class="n">x</span><span class="p">)</span> <span class="k">if</span> <span class="n">m</span> <span class="o">==</span> <span class="mi">0</span> <span class="k">else</span> <span class="p">(</span><span class="n">n</span> <span class="o">+</span> <span class="n">m</span><span class="p">)</span> <span class="o">*</span> <span class="p">(</span><span class="n">n</span> <span class="o">-</span> <span class="n">m</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="o">*</span> <span class="n">_ferrers</span><span class="p">(</span><span class="n">m</span> <span class="o">-</span> <span class="mi">1</span><span class="p">,</span> <span class="n">n</span><span class="p">,</span> <span class="n">x</span><span class="p">)</span> <span class="o">/</span> <span class="mi">2</span> <span class="o">-</span> <span class="n">_ferrers</span><span class="p">(</span><span class="n">m</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="n">n</span><span class="p">,</span> <span class="n">x</span><span class="p">)</span> <span class="o">/</span> <span class="mi">2</span>
+            <span class="n">north</span> <span class="o">+=</span> <span class="n">scale</span> <span class="o">*</span> <span class="n">even</span> <span class="o">*</span> <span class="n">factor</span> <span class="o">*</span> <span class="n">slope</span>
+            <span class="n">east</span> <span class="o">+=</span> <span class="n">scale</span> <span class="o">*</span> <span class="n">m</span> <span class="o">*</span> <span class="n">odd</span> <span class="o">*</span> <span class="n">value</span> <span class="o">/</span> <span class="n">sine</span>
+            <span class="n">down</span> <span class="o">-=</span> <span class="n">scale</span> <span class="o">*</span> <span class="p">(</span><span class="n">n</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="o">*</span> <span class="n">even</span> <span class="o">*</span> <span class="n">value</span>
+    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">stack</span><span class="p">([</span><span class="n">north</span><span class="p">,</span> <span class="n">east</span><span class="p">,</span> <span class="n">down</span><span class="p">],</span> <span class="n">axis</span><span class="o">=-</span><span class="mi">1</span><span class="p">)</span></div>
 
 </pre></div>
 
@@ -819,9 +1038,9 @@
     </div>
   </div>
   
-  <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../../../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be"></script>
-<script defer src="../../../../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be"></script>
+  
+  <script defer src="../../../../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17"></script>
+<script defer src="../../../../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -831,7 +1050,7 @@
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
   </p>
 </div>
       
@@ -844,7 +1063,7 @@
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.23.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.26.0.
 </p></div>
       
     </div>

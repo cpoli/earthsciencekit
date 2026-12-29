@@ -27,7 +27,7 @@ rotating ocean, and each layer drags the one below, turned further to the
 right and slower. The surface current is 45 degrees to the right of the wind,
 and the net transport is at right angles to it.
 
-.. GENERATED FROM PYTHON SOURCE LINES 11-34
+.. GENERATED FROM PYTHON SOURCE LINES 11-35
 
 
 
@@ -45,6 +45,7 @@ and the net transport is at right angles to it.
 
     import matplotlib.pyplot as plt
     import numpy as np
+    from scipy.integrate import trapezoid
 
     from earthsciencekit.atmosphere import coriolis_parameter
     from earthsciencekit.oceanography import ekman_spiral_velocity, ekman_transport
@@ -54,7 +55,7 @@ and the net transport is at right angles to it.
     depth = np.linspace(0, 400, 4001)
     velocity = ekman_spiral_velocity(depth, stress, density, viscosity, f)
     assert np.isclose(np.degrees(np.arctan2(velocity[0, 1], velocity[0, 0])), 45)
-    assert np.isclose(np.trapezoid(velocity[:, 1], depth), ekman_transport(stress, density, f), rtol=1e-4)
+    assert np.isclose(trapezoid(velocity[:, 1], depth), ekman_transport(stress, density, f), rtol=1e-4)
 
     fig, ax = plt.subplots()
     ax.plot(velocity[:, 1], velocity[:, 0])
@@ -69,7 +70,7 @@ and the net transport is at right angles to it.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.078 seconds)
+   **Total running time of the script:** (0 minutes 0.029 seconds)
 
 
 .. _sphx_glr_download_api_gallery_oceanography_plot_09_ekman_spiral.py:

@@ -1,7 +1,7 @@
 earthsciencekit.glaciology
 ==========================
 
-Glen's flow law, plastic and shallow-ice profiles, sliding, crevasses, mass balance, sea-ice growth, postglacial rebound, ice-core dating and marine grounding lines.
+Glen's flow law, plastic and shallow-ice profiles, sliding, crevasses, mass balance, sea-ice growth, postglacial rebound, ice-core dating, firn densification, degree-day melt and marine grounding lines.
 
 .. grid:: 1 2 3 3
    :gutter: 2

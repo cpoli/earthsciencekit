@@ -1,0 +1,85 @@
+
+:orphan:
+
+.. _sphx_glr_api_gallery_geomorphology_sg_execution_times:
+
+
+Computation times
+=================
+**00:01.772** total execution time for 17 files **from api/gallery/geomorphology**:
+
+.. container::
+
+  .. raw:: html
+
+    <style scoped>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.datatables.net/1.13.6/css/dataTables.bootstrap5.min.css" rel="stylesheet" />
+    </style>
+    <script src="https://code.jquery.com/jquery-3.7.0.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/dataTables.bootstrap5.min.js"></script>
+    <script type="text/javascript" class="init">
+    $(document).ready( function () {
+        $('table.sg-datatable').DataTable({order: [[1, 'desc']]});
+    } );
+    </script>
+
+  .. list-table::
+   :header-rows: 1
+   :class: table table-striped sg-datatable
+
+   * - Example
+     - Time
+     - Mem (MB)
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_04_davis_geographical_cycle.py` (``plot_04_davis_geographical_cycle.py``)
+     - 00:00.275
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_03_gilbert_graded_river.py` (``plot_03_gilbert_graded_river.py``)
+     - 00:00.180
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_11_leopold_maddock_hydraulic_geometry.py` (``plot_11_leopold_maddock_hydraulic_geometry.py``)
+     - 00:00.169
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_17_lal_cosmogenic_erosion_rates.py` (``plot_17_lal_cosmogenic_erosion_rates.py``)
+     - 00:00.156
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_16_howard_kerby_knickpoint_migration.py` (``plot_16_howard_kerby_knickpoint_migration.py``)
+     - 00:00.125
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_13_culling_hillslope_diffusion.py` (``plot_13_culling_hillslope_diffusion.py``)
+     - 00:00.105
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_05_hjulstrom_curve.py` (``plot_05_hjulstrom_curve.py``)
+     - 00:00.101
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_01_playfair_accordant_junctions.py` (``plot_01_playfair_accordant_junctions.py``)
+     - 00:00.089
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_09_meyer_peter_muller_bedload.py` (``plot_09_meyer_peter_muller_bedload.py``)
+     - 00:00.079
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_08_bagnold_blown_sand.py` (``plot_08_bagnold_blown_sand.py``)
+     - 00:00.078
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_06_shields_threshold_of_motion.py` (``plot_06_shields_threshold_of_motion.py``)
+     - 00:00.077
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_15_flint_slope_area_relation.py` (``plot_15_flint_slope_area_relation.py``)
+     - 00:00.074
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_12_hack_law.py` (``plot_12_hack_law.py``)
+     - 00:00.073
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_02_stokes_settling_velocity.py` (``plot_02_stokes_settling_velocity.py``)
+     - 00:00.071
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_10_strahler_stream_order.py` (``plot_10_strahler_stream_order.py``)
+     - 00:00.048
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_14_wolman_miller_effective_discharge.py` (``plot_14_wolman_miller_effective_discharge.py``)
+     - 00:00.036
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_07_rouse_suspended_sediment_profile.py` (``plot_07_rouse_suspended_sediment_profile.py``)
+     - 00:00.036
+     - 0.0

@@ -71,7 +71,7 @@ Poisson's ratio is 1/4. With no rigidity the shear wave vanishes, as in a fluid.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.075 seconds)
+   **Total running time of the script:** (0 minutes 0.042 seconds)
 
 
 .. _sphx_glr_download_api_gallery_seismology_plot_01_poisson_two_elastic_waves.py:

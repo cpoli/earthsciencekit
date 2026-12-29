@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>earthsciencekit.atmosphere.systems.convection &#8212; earthsciencekit</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  
+  <link href="../../../../_static/styles/theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
+<link href="../../../../_static/styles/pydata-sphinx-theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
+
+    <link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sphinx_autodoc_typehints.css?v=057ac668" />
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/jupyterlite_sphinx.css?v=f676e775" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-binder.css?v=f4aeca0c" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/earthsciencekit.css?v=62935cec" />
+  
+  
+  <script defer src="../../../../_static/scripts/fontawesome.js?digest=366ec14ee10bffa6bf17"></script>
+  
+  <link rel=preload as=script href="../../../../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17">
+<link rel=preload as=script href="../../../../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17">
+
+    <script src="../../../../_static/documentation_options.js?v=f129cdf0"></script>
+    <script src="../../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../../../_static/sg-tags.js?v=d80f6fa4"></script>
+    <script src="../../../../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../../../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/earthsciencekit/atmosphere/systems/convection';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
+    <link rel="canonical" href="https://cpoli.github.io/earthsciencekit/_modules/earthsciencekit/atmosphere/systems/convection.html" />
+    <link rel="index" title="Index" href="../../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../../../_static/searchtools.js"></script>
+    <script src="../../../../_static/language_data.js"></script>
+    <script src="../../../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  
+  <dialog id="pst-search-dialog" tabindex="-1">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../../../_static/earthsciencekit_logo_transparent.png" class="logo__image only-light" alt="earthsciencekit logo"/>
+    <img src="../../../../_static/earthsciencekit_logo_transparent.png" class="logo__image only-dark pst-js-only" alt="earthsciencekit logo"/>
+  
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../subpackages/index.html">
+    Subpackages
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../history/index.html">
+    History
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../examples/index.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../api/index.html">
+    API
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/cpoli/earthsciencekit" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://pypi.org/project/earthsciencekit/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../subpackages/index.html">
+    Subpackages
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../history/index.html">
+    History
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../examples/index.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../../api/index.html">
+    API
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/cpoli/earthsciencekit" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://pypi.org/project/earthsciencekit/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../../../index.html" class="nav-link">Module code</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">earthsciencekit.atmosphere.systems.convection</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for earthsciencekit.atmosphere.systems.convection</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""Moist convection: the lifting condensation level, the moist pseudo-adiabat, CAPE, CIN and moist parcel ascent.</span>
+
+<span class="sd">SI units unless stated otherwise. Moisture follows :mod:`earthsciencekit.atmosphere.systems.moisture`: a liquid-water</span>
+<span class="sd">saturation vapour pressure with the constant latent heat ``LATENT_HEAT_VAPORIZATION``.</span>
+<span class="sd">"""</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit._validation</span><span class="w"> </span><span class="kn">import</span> <span class="n">model</span><span class="p">,</span> <span class="n">quantity</span><span class="p">,</span> <span class="n">require</span><span class="p">,</span> <span class="n">safe_arithmetic</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.atmosphere.systems.moisture</span><span class="w"> </span><span class="kn">import</span> <span class="n">mixing_ratio</span><span class="p">,</span> <span class="n">saturation_vapor_pressure</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.constants</span><span class="w"> </span><span class="kn">import</span> <span class="n">CP_DRY_AIR</span><span class="p">,</span> <span class="n">EPSILON_WATER</span><span class="p">,</span> <span class="n">GRAVITY</span><span class="p">,</span> <span class="n">LATENT_HEAT_VAPORIZATION</span><span class="p">,</span> <span class="n">R_DRY_AIR</span>
+
+<span class="n">__all__</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s2">"lcl_temperature"</span><span class="p">,</span>
+    <span class="s2">"lcl_pressure"</span><span class="p">,</span>
+    <span class="s2">"lcl_height"</span><span class="p">,</span>
+    <span class="s2">"moist_adiabatic_lapse_rate"</span><span class="p">,</span>
+    <span class="s2">"parcel_temperature_profile"</span><span class="p">,</span>
+    <span class="s2">"convective_available_potential_energy"</span><span class="p">,</span>
+    <span class="s2">"convective_inhibition"</span><span class="p">,</span>
+    <span class="s2">"simulate_moist_ascent"</span><span class="p">,</span>
+<span class="p">]</span>
+
+
+<div class="viewcode-block" id="lcl_temperature">
+<a class="viewcode-back" href="../../../../api/atmosphere.html#earthsciencekit.atmosphere.lcl_temperature">[docs]</a>
+<span class="nd">@model</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">lcl_temperature</span><span class="p">(</span><span class="n">temperature</span><span class="p">,</span> <span class="n">dewpoint</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Temperature at the lifting condensation level.</span>
+
+<span class="sd">    Air lifted dry-adiabatically cools faster than its dew point falls, and condenses where the two meet: the base of</span>
+<span class="sd">    a cumulus cloud.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    temperature : float or array_like</span>
+<span class="sd">        K, of the air before lifting; constraint: at least dewpoint.</span>
+<span class="sd">    dewpoint : float or array_like</span>
+<span class="sd">        K; constraint: above 56 K.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    numpy scalar or ndarray</span>
+<span class="sd">        Model value [K]. Scalar input returns a NumPy scalar; arrays broadcast.</span>
+
+<span class="sd">    Notes</span>
+<span class="sd">    -----</span>
+<span class="sd">    Bolton (1980, his equation 15), accurate to about 0.1 K for terrestrial air; it does not depend on pressure.</span>
+<span class="sd">    Equation: ``1 / (1 / (dewpoint - 56) + np.log(temperature / dewpoint) / 800) + 56``.</span>
+<span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
+<span class="sd">    NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.atmosphere import lcl_temperature</span>
+<span class="sd">    &gt;&gt;&gt; round(float(lcl_temperature(300, 290)), 3)</span>
+<span class="sd">    287.702</span>
+<span class="sd">    """</span>
+    <span class="n">temperature</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"temperature"</span><span class="p">,</span> <span class="n">temperature</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">dewpoint</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"dewpoint"</span><span class="p">,</span> <span class="n">dewpoint</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">56</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">require</span><span class="p">(</span><span class="n">dewpoint</span> <span class="o">&lt;=</span> <span class="n">temperature</span><span class="p">,</span> <span class="s2">"dewpoint must not exceed the temperature"</span><span class="p">)</span>
+    <span class="k">return</span> <span class="mi">1</span> <span class="o">/</span> <span class="p">(</span><span class="mi">1</span> <span class="o">/</span> <span class="p">(</span><span class="n">dewpoint</span> <span class="o">-</span> <span class="mi">56</span><span class="p">)</span> <span class="o">+</span> <span class="n">np</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="n">temperature</span> <span class="o">/</span> <span class="n">dewpoint</span><span class="p">)</span> <span class="o">/</span> <span class="mi">800</span><span class="p">)</span> <span class="o">+</span> <span class="mi">56</span></div>
+
+
+
+<div class="viewcode-block" id="lcl_pressure">
+<a class="viewcode-back" href="../../../../api/atmosphere.html#earthsciencekit.atmosphere.lcl_pressure">[docs]</a>
+<span class="nd">@model</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">lcl_pressure</span><span class="p">(</span><span class="n">pressure</span><span class="p">,</span> <span class="n">temperature</span><span class="p">,</span> <span class="n">lcl_temperature</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Pressure at the lifting condensation level.</span>
+
+<span class="sd">    Below cloud base the lifted parcel keeps its potential temperature, so the condensation temperature fixes the</span>
+<span class="sd">    condensation pressure.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    pressure : float or array_like</span>
+<span class="sd">        Pa, of the air before lifting; constraint: positive.</span>
+<span class="sd">    temperature : float or array_like</span>
+<span class="sd">        K, of the air before lifting; constraint: positive.</span>
+<span class="sd">    lcl_temperature : float or array_like</span>
+<span class="sd">        K; constraint: positive and at most temperature.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    numpy scalar or ndarray</span>
+<span class="sd">        Model value [Pa]. Scalar input returns a NumPy scalar; arrays broadcast.</span>
+
+<span class="sd">    Notes</span>
+<span class="sd">    -----</span>
+<span class="sd">    Poisson's dry adiabat with constant heat capacity, the inverse of ``potential_temperature``.</span>
+<span class="sd">    Equation: ``pressure * (lcl_temperature / temperature)**(CP_DRY_AIR / R_DRY_AIR)``.</span>
+<span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
+<span class="sd">    NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.atmosphere import lcl_pressure</span>
+<span class="sd">    &gt;&gt;&gt; round(float(lcl_pressure(100000.0, 300, 270)), 1)</span>
+<span class="sd">    69176.1</span>
+<span class="sd">    """</span>
+    <span class="n">pressure</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"pressure"</span><span class="p">,</span> <span class="n">pressure</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">temperature</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"temperature"</span><span class="p">,</span> <span class="n">temperature</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">lcl_temperature</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"lcl_temperature"</span><span class="p">,</span> <span class="n">lcl_temperature</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">require</span><span class="p">(</span><span class="n">lcl_temperature</span> <span class="o">&lt;=</span> <span class="n">temperature</span><span class="p">,</span> <span class="s2">"lcl_temperature must not exceed the temperature"</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">pressure</span> <span class="o">*</span> <span class="p">(</span><span class="n">lcl_temperature</span> <span class="o">/</span> <span class="n">temperature</span><span class="p">)</span> <span class="o">**</span> <span class="p">(</span><span class="n">CP_DRY_AIR</span> <span class="o">/</span> <span class="n">R_DRY_AIR</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="lcl_height">
+<a class="viewcode-back" href="../../../../api/atmosphere.html#earthsciencekit.atmosphere.lcl_height">[docs]</a>
+<span class="nd">@model</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">lcl_height</span><span class="p">(</span><span class="n">temperature</span><span class="p">,</span> <span class="n">lcl_temperature</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Height of the lifting condensation level above the starting level.</span>
+
+<span class="sd">    The dry adiabatic lapse rate turns the cooling needed for condensation into a cloud-base height, about 125 m per</span>
+<span class="sd">    kelvin of dew-point depression.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    temperature : float or array_like</span>
+<span class="sd">        K, of the air before lifting; constraint: positive.</span>
+<span class="sd">    lcl_temperature : float or array_like</span>
+<span class="sd">        K; constraint: positive and at most temperature.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    numpy scalar or ndarray</span>
+<span class="sd">        Model value [m]. Scalar input returns a NumPy scalar; arrays broadcast.</span>
+
+<span class="sd">    Notes</span>
+<span class="sd">    -----</span>
+<span class="sd">    Dry adiabatic ascent at ``GRAVITY / CP_DRY_AIR`` with no mixing; pass ``lcl_temperature`` from</span>
+<span class="sd">    :func:`lcl_temperature`.</span>
+<span class="sd">    Equation: ``CP_DRY_AIR * (temperature - lcl_temperature) / GRAVITY``.</span>
+<span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
+<span class="sd">    NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.atmosphere import lcl_height</span>
+<span class="sd">    &gt;&gt;&gt; round(float(lcl_height(300, 290)), 2)</span>
+<span class="sd">    1023.8</span>
+<span class="sd">    """</span>
+    <span class="n">temperature</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"temperature"</span><span class="p">,</span> <span class="n">temperature</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">lcl_temperature</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"lcl_temperature"</span><span class="p">,</span> <span class="n">lcl_temperature</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">require</span><span class="p">(</span><span class="n">lcl_temperature</span> <span class="o">&lt;=</span> <span class="n">temperature</span><span class="p">,</span> <span class="s2">"lcl_temperature must not exceed the temperature"</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">CP_DRY_AIR</span> <span class="o">*</span> <span class="p">(</span><span class="n">temperature</span> <span class="o">-</span> <span class="n">lcl_temperature</span><span class="p">)</span> <span class="o">/</span> <span class="n">GRAVITY</span></div>
+
+
+
+<div class="viewcode-block" id="moist_adiabatic_lapse_rate">
+<a class="viewcode-back" href="../../../../api/atmosphere.html#earthsciencekit.atmosphere.moist_adiabatic_lapse_rate">[docs]</a>
+<span class="nd">@model</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">moist_adiabatic_lapse_rate</span><span class="p">(</span><span class="n">temperature</span><span class="p">,</span> <span class="n">pressure</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Pseudo-adiabatic lapse rate of saturated rising air.</span>
+
+<span class="sd">    Condensation releases latent heat inside a rising cloud, so saturated air cools more slowly with height than dry</span>
+<span class="sd">    air: about 4 K/km in warm, moist air and close to the dry rate in cold air.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    temperature : float or array_like</span>
+<span class="sd">        K; constraint: 180 to 330 K, the range of ``saturation_vapor_pressure``.</span>
+<span class="sd">    pressure : float or array_like</span>
+<span class="sd">        Pa; constraint: above the saturation vapour pressure.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    numpy scalar or ndarray</span>
+<span class="sd">        Model value [K/m], a positive magnitude; temperature decreases upward. Scalar input returns a NumPy scalar;</span>
+<span class="sd">        arrays broadcast.</span>
+
+<span class="sd">    Notes</span>
+<span class="sd">    -----</span>
+<span class="sd">    Pseudo-adiabatic: condensate falls out at once, and the heat capacities of vapour and water are neglected (AMS</span>
+<span class="sd">    Glossary form). ``r_s`` is the saturation mixing ratio from ``saturation_vapor_pressure`` and ``L`` is</span>
+<span class="sd">    ``LATENT_HEAT_VAPORIZATION``.</span>
+<span class="sd">    Equation: ``GRAVITY * (1 + L * r_s / (R_DRY_AIR * temperature)) / (CP_DRY_AIR + L**2 * r_s * EPSILON_WATER /</span>
+<span class="sd">    (R_DRY_AIR * temperature**2))``.</span>
+<span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
+<span class="sd">    NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.atmosphere import moist_adiabatic_lapse_rate</span>
+<span class="sd">    &gt;&gt;&gt; round(float(moist_adiabatic_lapse_rate(300, 100000.0)), 8)</span>
+<span class="sd">    0.003647</span>
+<span class="sd">    """</span>
+    <span class="n">temperature</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"temperature"</span><span class="p">,</span> <span class="n">temperature</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">180</span><span class="p">,</span> <span class="n">upper</span><span class="o">=</span><span class="mi">330</span><span class="p">)</span>
+    <span class="n">pressure</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"pressure"</span><span class="p">,</span> <span class="n">pressure</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">_moist_lapse</span><span class="p">(</span><span class="n">temperature</span><span class="p">,</span> <span class="n">pressure</span><span class="p">)</span></div>
+
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_moist_lapse</span><span class="p">(</span><span class="n">temperature</span><span class="p">,</span> <span class="n">pressure</span><span class="p">):</span>
+    <span class="n">saturation</span> <span class="o">=</span> <span class="n">mixing_ratio</span><span class="p">(</span><span class="n">saturation_vapor_pressure</span><span class="p">(</span><span class="n">temperature</span><span class="p">),</span> <span class="n">pressure</span><span class="p">)</span>
+    <span class="n">latent</span> <span class="o">=</span> <span class="n">LATENT_HEAT_VAPORIZATION</span> <span class="o">*</span> <span class="n">saturation</span> <span class="o">/</span> <span class="p">(</span><span class="n">R_DRY_AIR</span> <span class="o">*</span> <span class="n">temperature</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">GRAVITY</span> <span class="o">*</span> <span class="p">(</span><span class="mi">1</span> <span class="o">+</span> <span class="n">latent</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="n">CP_DRY_AIR</span> <span class="o">+</span> <span class="n">latent</span> <span class="o">*</span> <span class="n">LATENT_HEAT_VAPORIZATION</span> <span class="o">*</span> <span class="n">EPSILON_WATER</span> <span class="o">/</span> <span class="n">temperature</span><span class="p">)</span>
+
+
+<div class="viewcode-block" id="parcel_temperature_profile">
+<a class="viewcode-back" href="../../../../api/atmosphere.html#earthsciencekit.atmosphere.parcel_temperature_profile">[docs]</a>
+<span class="nd">@model</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">parcel_temperature_profile</span><span class="p">(</span><span class="n">pressure</span><span class="p">,</span> <span class="n">temperature</span><span class="p">,</span> <span class="n">dewpoint</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Temperature of a lifted surface parcel: dry below cloud base, moist pseudo-adiabatic above.</span>
+
+<span class="sd">    The parcel curve on a sounding is the reference against which buoyancy, and hence convective energy, is</span>
+<span class="sd">    measured.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    pressure : array_like, shape (n,), n &gt;= 2</span>
+<span class="sd">        Pa, strictly decreasing, starting at the parcel's level; constraint: positive.</span>
+<span class="sd">    temperature : float</span>
+<span class="sd">        K, scalar starting temperature; constraint: positive.</span>
+<span class="sd">    dewpoint : float</span>
+<span class="sd">        K, scalar starting dew point; constraint: above 56 K and at most temperature.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    ndarray, shape (n,)</span>
+<span class="sd">        Model value [K]: the parcel temperature at each pressure.</span>
+
+<span class="sd">    Notes</span>
+<span class="sd">    -----</span>
+<span class="sd">    Poisson's dry adiabat up to the lifting condensation level of :func:`lcl_temperature` (Bolton 1980), then</span>
+<span class="sd">    ``dT/d(ln p) = moist_adiabatic_lapse_rate * R_DRY_AIR * T / GRAVITY`` integrated with</span>
+<span class="sd">    ``integrators.integrate_ode``, using the dry-air hydrostatic thickness. The moist part must stay within 180-330 K.</span>
+<span class="sd">    Equation: ``T (p / p0)**(R_DRY_AIR / CP_DRY_AIR)`` below cloud base, the pseudo-adiabat above.</span>
+<span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; import numpy as np</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.atmosphere import parcel_temperature_profile</span>
+<span class="sd">    &gt;&gt;&gt; np.round(parcel_temperature_profile([100000.0, 90000.0], 300, 250), 3).tolist()</span>
+<span class="sd">    [300.0, 291.098]</span>
+<span class="sd">    """</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.integrators</span><span class="w"> </span><span class="kn">import</span> <span class="n">integrate_ode</span>
+
+    <span class="n">pressure</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"pressure"</span><span class="p">,</span> <span class="n">pressure</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">temperature</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"temperature"</span><span class="p">,</span> <span class="n">temperature</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">dewpoint</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"dewpoint"</span><span class="p">,</span> <span class="n">dewpoint</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">56</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">require</span><span class="p">(</span><span class="n">pressure</span><span class="o">.</span><span class="n">ndim</span> <span class="o">==</span> <span class="mi">1</span> <span class="ow">and</span> <span class="n">pressure</span><span class="o">.</span><span class="n">size</span> <span class="o">&gt;=</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">"pressure must be a vector with at least two levels"</span><span class="p">)</span>
+    <span class="n">require</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">all</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">diff</span><span class="p">(</span><span class="n">pressure</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">),</span> <span class="s2">"pressure must strictly decrease"</span><span class="p">)</span>
+    <span class="n">require</span><span class="p">(</span><span class="n">temperature</span><span class="o">.</span><span class="n">ndim</span> <span class="o">==</span> <span class="n">dewpoint</span><span class="o">.</span><span class="n">ndim</span> <span class="o">==</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">"temperature and dewpoint must be scalars"</span><span class="p">)</span>
+    <span class="n">base_temperature</span> <span class="o">=</span> <span class="n">lcl_temperature</span><span class="p">(</span><span class="n">temperature</span><span class="p">,</span> <span class="n">dewpoint</span><span class="p">)</span>
+    <span class="n">base_pressure</span> <span class="o">=</span> <span class="n">lcl_pressure</span><span class="p">(</span><span class="n">pressure</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">temperature</span><span class="p">,</span> <span class="n">base_temperature</span><span class="p">)</span>
+    <span class="n">profile</span> <span class="o">=</span> <span class="n">temperature</span> <span class="o">*</span> <span class="p">(</span><span class="n">pressure</span> <span class="o">/</span> <span class="n">pressure</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span> <span class="o">**</span> <span class="p">(</span><span class="n">R_DRY_AIR</span> <span class="o">/</span> <span class="n">CP_DRY_AIR</span><span class="p">)</span>
+    <span class="n">moist</span> <span class="o">=</span> <span class="n">pressure</span> <span class="o">&lt;</span> <span class="n">base_pressure</span>
+    <span class="k">if</span> <span class="n">np</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">moist</span><span class="p">):</span>
+        <span class="n">log_pressure</span> <span class="o">=</span> <span class="o">-</span><span class="n">np</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">concatenate</span><span class="p">([[</span><span class="n">base_pressure</span><span class="p">],</span> <span class="n">pressure</span><span class="p">[</span><span class="n">moist</span><span class="p">]]))</span>
+        <span class="n">result</span> <span class="o">=</span> <span class="n">integrate_ode</span><span class="p">(</span>
+            <span class="k">lambda</span> <span class="n">s</span><span class="p">,</span> <span class="n">state</span><span class="p">:</span> <span class="n">_moist_lapse</span><span class="p">(</span><span class="n">state</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="o">-</span><span class="n">s</span><span class="p">))</span> <span class="o">*</span> <span class="n">R_DRY_AIR</span> <span class="o">*</span> <span class="n">state</span> <span class="o">/</span> <span class="n">GRAVITY</span> <span class="o">*</span> <span class="o">-</span><span class="mi">1</span><span class="p">,</span>
+            <span class="p">[</span><span class="n">base_temperature</span><span class="p">],</span>
+            <span class="n">log_pressure</span><span class="p">,</span>
+            <span class="n">rtol</span><span class="o">=</span><span class="mf">1e-10</span><span class="p">,</span>
+            <span class="n">atol</span><span class="o">=</span><span class="mf">1e-8</span><span class="p">,</span>
+        <span class="p">)</span>
+        <span class="n">profile</span><span class="p">[</span><span class="n">moist</span><span class="p">]</span> <span class="o">=</span> <span class="n">result</span><span class="o">.</span><span class="n">values</span><span class="p">[</span><span class="mi">1</span><span class="p">:,</span> <span class="mi">0</span><span class="p">]</span>
+    <span class="k">return</span> <span class="n">profile</span></div>
+
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_buoyancy</span><span class="p">(</span><span class="n">height</span><span class="p">,</span> <span class="n">parcel_virtual_temperature</span><span class="p">,</span> <span class="n">environment_virtual_temperature</span><span class="p">):</span>
+    <span class="n">height</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"height"</span><span class="p">,</span> <span class="n">height</span><span class="p">)</span>
+    <span class="n">parcel</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"parcel_virtual_temperature"</span><span class="p">,</span> <span class="n">parcel_virtual_temperature</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">environment</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"environment_virtual_temperature"</span><span class="p">,</span> <span class="n">environment_virtual_temperature</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">require</span><span class="p">(</span><span class="n">height</span><span class="o">.</span><span class="n">ndim</span> <span class="o">==</span> <span class="mi">1</span> <span class="ow">and</span> <span class="n">height</span><span class="o">.</span><span class="n">size</span> <span class="o">&gt;=</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">"height must be a vector with at least two levels"</span><span class="p">)</span>
+    <span class="n">require</span><span class="p">(</span><span class="n">parcel</span><span class="o">.</span><span class="n">shape</span> <span class="o">==</span> <span class="n">environment</span><span class="o">.</span><span class="n">shape</span> <span class="o">==</span> <span class="n">height</span><span class="o">.</span><span class="n">shape</span><span class="p">,</span> <span class="s2">"temperatures must have the same shape as height"</span><span class="p">)</span>
+    <span class="n">require</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">all</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">diff</span><span class="p">(</span><span class="n">height</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">),</span> <span class="s2">"height must strictly increase"</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">GRAVITY</span> <span class="o">*</span> <span class="p">(</span><span class="n">parcel</span> <span class="o">-</span> <span class="n">environment</span><span class="p">)</span> <span class="o">/</span> <span class="n">environment</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">diff</span><span class="p">(</span><span class="n">height</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_positive_area</span><span class="p">(</span><span class="n">buoyancy</span><span class="p">,</span> <span class="n">thickness</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Exact integral of the positive part of a piecewise-linear profile over each layer."""</span>
+    <span class="n">lower</span><span class="p">,</span> <span class="n">upper</span> <span class="o">=</span> <span class="n">buoyancy</span><span class="p">[:</span><span class="o">-</span><span class="mi">1</span><span class="p">],</span> <span class="n">buoyancy</span><span class="p">[</span><span class="mi">1</span><span class="p">:]</span>
+    <span class="n">same_sign</span> <span class="o">=</span> <span class="n">lower</span> <span class="o">*</span> <span class="n">upper</span> <span class="o">&gt;=</span> <span class="mi">0</span>
+    <span class="n">span</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">same_sign</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">lower</span><span class="p">)</span> <span class="o">+</span> <span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">upper</span><span class="p">))</span>
+    <span class="n">crossing</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">maximum</span><span class="p">(</span><span class="n">lower</span><span class="p">,</span> <span class="n">upper</span><span class="p">)</span> <span class="o">**</span> <span class="mi">2</span> <span class="o">/</span> <span class="p">(</span><span class="mi">2</span> <span class="o">*</span> <span class="n">span</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">thickness</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">same_sign</span><span class="p">,</span> <span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">maximum</span><span class="p">(</span><span class="n">lower</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span> <span class="o">+</span> <span class="n">np</span><span class="o">.</span><span class="n">maximum</span><span class="p">(</span><span class="n">upper</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span> <span class="o">/</span> <span class="mi">2</span><span class="p">,</span> <span class="n">crossing</span><span class="p">)</span>
+
+
+<div class="viewcode-block" id="convective_available_potential_energy">
+<a class="viewcode-back" href="../../../../api/atmosphere.html#earthsciencekit.atmosphere.convective_available_potential_energy">[docs]</a>
+<span class="nd">@model</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">convective_available_potential_energy</span><span class="p">(</span><span class="n">height</span><span class="p">,</span> <span class="n">parcel_virtual_temperature</span><span class="p">,</span> <span class="n">environment_virtual_temperature</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Convective available potential energy (CAPE) of a sounding.</span>
+
+<span class="sd">    The work buoyancy can do on a lifted parcel bounds the updraught speed of a thunderstorm, about</span>
+<span class="sd">    ``np.sqrt(2 * CAPE)``.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    height : array_like, shape (n,), n &gt;= 2</span>
+<span class="sd">        m, strictly increasing; constraint: real.</span>
+<span class="sd">    parcel_virtual_temperature : array_like, shape (n,)</span>
+<span class="sd">        K, of the lifted parcel at each height; constraint: positive.</span>
+<span class="sd">    environment_virtual_temperature : array_like, shape (n,)</span>
+<span class="sd">        K, of the environment at each height; constraint: positive.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    numpy scalar</span>
+<span class="sd">        Model value [J/kg], nonnegative.</span>
+
+<span class="sd">    Notes</span>
+<span class="sd">    -----</span>
+<span class="sd">    Moncrieff and Miller (1976): the integral of positive buoyancy ``GRAVITY * (Tv_parcel - Tv_env) / Tv_env``, taken</span>
+<span class="sd">    exactly for buoyancy linear between levels, over every positively buoyant layer. Pass virtual temperatures to</span>
+<span class="sd">    include the buoyancy of vapour; condensate loading and entrainment are neglected.</span>
+<span class="sd">    Equation: ``sum(integral of max(GRAVITY * (Tv_parcel - Tv_env) / Tv_env, 0) dz)``.</span>
+<span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.atmosphere import convective_available_potential_energy</span>
+<span class="sd">    &gt;&gt;&gt; round(float(convective_available_potential_energy([0, 1000, 2000], [300, 302, 300], [300, 300, 300])), 4)</span>
+<span class="sd">    65.3777</span>
+<span class="sd">    """</span>
+    <span class="n">buoyancy</span><span class="p">,</span> <span class="n">thickness</span> <span class="o">=</span> <span class="n">_buoyancy</span><span class="p">(</span><span class="n">height</span><span class="p">,</span> <span class="n">parcel_virtual_temperature</span><span class="p">,</span> <span class="n">environment_virtual_temperature</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">_positive_area</span><span class="p">(</span><span class="n">buoyancy</span><span class="p">,</span> <span class="n">thickness</span><span class="p">))</span></div>
+
+
+
+<div class="viewcode-block" id="convective_inhibition">
+<a class="viewcode-back" href="../../../../api/atmosphere.html#earthsciencekit.atmosphere.convective_inhibition">[docs]</a>
+<span class="nd">@model</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">convective_inhibition</span><span class="p">(</span><span class="n">height</span><span class="p">,</span> <span class="n">parcel_virtual_temperature</span><span class="p">,</span> <span class="n">environment_virtual_temperature</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Convective inhibition (CIN) below the level of free convection.</span>
+
+<span class="sd">    A stable layer above the surface can hold back a very unstable sounding until lifting supplies this much energy.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    height : array_like, shape (n,), n &gt;= 2</span>
+<span class="sd">        m, strictly increasing from the parcel's starting level; constraint: real.</span>
+<span class="sd">    parcel_virtual_temperature : array_like, shape (n,)</span>
+<span class="sd">        K; constraint: positive.</span>
+<span class="sd">    environment_virtual_temperature : array_like, shape (n,)</span>
+<span class="sd">        K; constraint: positive.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    numpy scalar</span>
+<span class="sd">        Model value [J/kg], nonpositive.</span>
+
+<span class="sd">    Notes</span>
+<span class="sd">    -----</span>
+<span class="sd">    The negative buoyancy integrated from the first level up to the level of free convection, where the parcel first</span>
+<span class="sd">    becomes buoyant (over the whole profile if it never does), exactly for buoyancy linear between levels.</span>
+<span class="sd">    Equation: ``-sum(integral of max(-GRAVITY * (Tv_parcel - Tv_env) / Tv_env, 0) dz)`` below the level of free</span>
+<span class="sd">    convection.</span>
+<span class="sd">    Invalid, empty, nonreal or nonfinite inputs raise ValueError.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; from earthsciencekit.atmosphere import convective_inhibition</span>
+<span class="sd">    &gt;&gt;&gt; float(convective_inhibition([0, 1000, 2000], [300, 299, 301], [300, 300, 300]))</span>
+<span class="sd">    -24.516625</span>
+<span class="sd">    """</span>
+    <span class="n">buoyancy</span><span class="p">,</span> <span class="n">thickness</span> <span class="o">=</span> <span class="n">_buoyancy</span><span class="p">(</span><span class="n">height</span><span class="p">,</span> <span class="n">parcel_virtual_temperature</span><span class="p">,</span> <span class="n">environment_virtual_temperature</span><span class="p">)</span>
+    <span class="n">buoyant</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">flatnonzero</span><span class="p">(</span><span class="n">buoyancy</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">)</span>
+    <span class="n">layers</span> <span class="o">=</span> <span class="n">buoyant</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="k">if</span> <span class="n">buoyant</span><span class="o">.</span><span class="n">size</span> <span class="k">else</span> <span class="n">thickness</span><span class="o">.</span><span class="n">size</span>
+    <span class="k">return</span> <span class="o">-</span><span class="n">np</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">_positive_area</span><span class="p">(</span><span class="o">-</span><span class="n">buoyancy</span><span class="p">,</span> <span class="n">thickness</span><span class="p">)[:</span><span class="n">layers</span><span class="p">])</span></div>
+
+
+
+<div class="viewcode-block" id="simulate_moist_ascent">
+<a class="viewcode-back" href="../../../../api/atmosphere.html#earthsciencekit.atmosphere.simulate_moist_ascent">[docs]</a>
+<span class="nd">@safe_arithmetic</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">simulate_moist_ascent</span><span class="p">(</span><span class="n">initial_temperature</span><span class="p">,</span> <span class="n">initial_dewpoint</span><span class="p">,</span> <span class="n">initial_pressure</span><span class="p">,</span> <span class="n">vertical_speed</span><span class="p">,</span> <span class="n">time</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Follow a rising parcel that condenses its vapour above the lifting condensation level.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    initial_temperature : float</span>
+<span class="sd">        Scalar starting temperature [K].</span>
+<span class="sd">    initial_dewpoint : float</span>
+<span class="sd">        Scalar starting dew point, at most the temperature [K].</span>
+<span class="sd">    initial_pressure : float</span>
+<span class="sd">        Positive scalar starting pressure [Pa].</span>
+<span class="sd">    vertical_speed : float</span>
+<span class="sd">        Positive scalar ascent rate [m/s].</span>
+<span class="sd">    time : array_like</span>
+<span class="sd">        Nonnegative strictly increasing sampled times [s].</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    TimeSeries</span>
+<span class="sd">        Parcel temperature [K], pressure [Pa], vapour mixing ratio [kg/kg] and the water condensed so far [kg/kg].</span>
+
+<span class="sd">    Notes</span>
+<span class="sd">    -----</span>
+<span class="sd">    The moist successor of ``simulate_dry_ascent``: hydrostatic pressure with the dry-air density and constant</span>
+<span class="sd">    standard gravity, the dry lapse rate while the vapour mixing ratio is below saturation and</span>
+<span class="sd">    :func:`moist_adiabatic_lapse_rate` once it reaches it. The dry ascent is evaluated in closed form and the moment of</span>
+<span class="sd">    saturation found by root finding, so the integrator never steps across the kink at cloud base. Condensate is</span>
+<span class="sd">    removed at once (pseudo-adiabatic), and there is no entrainment or ice. The saturation formula restricts the</span>
+<span class="sd">    parcel to 180-330 K.</span>
+<span class="sd">    """</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">scipy.optimize</span><span class="w"> </span><span class="kn">import</span> <span class="n">brentq</span>
+
+    <span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit._validation</span><span class="w"> </span><span class="kn">import</span> <span class="n">time_grid</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.integrators</span><span class="w"> </span><span class="kn">import</span> <span class="n">integrate_ode</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.results</span><span class="w"> </span><span class="kn">import</span> <span class="n">TimeSeries</span>
+
+    <span class="n">temperature</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"initial_temperature"</span><span class="p">,</span> <span class="n">initial_temperature</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">180</span><span class="p">,</span> <span class="n">upper</span><span class="o">=</span><span class="mi">330</span><span class="p">)</span>
+    <span class="n">dewpoint</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"initial_dewpoint"</span><span class="p">,</span> <span class="n">initial_dewpoint</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">180</span><span class="p">,</span> <span class="n">upper</span><span class="o">=</span><span class="mi">330</span><span class="p">)</span>
+    <span class="n">pressure</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"initial_pressure"</span><span class="p">,</span> <span class="n">initial_pressure</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">speed</span> <span class="o">=</span> <span class="n">quantity</span><span class="p">(</span><span class="s2">"vertical_speed"</span><span class="p">,</span> <span class="n">vertical_speed</span><span class="p">,</span> <span class="n">lower</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">strict_lower</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">require</span><span class="p">(</span><span class="nb">all</span><span class="p">(</span><span class="n">v</span><span class="o">.</span><span class="n">ndim</span> <span class="o">==</span> <span class="mi">0</span> <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="p">(</span><span class="n">temperature</span><span class="p">,</span> <span class="n">dewpoint</span><span class="p">,</span> <span class="n">pressure</span><span class="p">,</span> <span class="n">speed</span><span class="p">)),</span> <span class="s2">"parcel parameters must be scalars"</span><span class="p">)</span>
+    <span class="n">require</span><span class="p">(</span><span class="n">dewpoint</span> <span class="o">&lt;=</span> <span class="n">temperature</span><span class="p">,</span> <span class="s2">"initial_dewpoint must not exceed the initial temperature"</span><span class="p">)</span>
+    <span class="n">time</span> <span class="o">=</span> <span class="n">time_grid</span><span class="p">(</span><span class="n">time</span><span class="p">)</span>
+    <span class="n">vapor</span> <span class="o">=</span> <span class="n">mixing_ratio</span><span class="p">(</span><span class="n">saturation_vapor_pressure</span><span class="p">(</span><span class="n">dewpoint</span><span class="p">),</span> <span class="n">pressure</span><span class="p">)</span>
+    <span class="n">dry_rate</span> <span class="o">=</span> <span class="n">GRAVITY</span> <span class="o">/</span> <span class="n">CP_DRY_AIR</span> <span class="o">*</span> <span class="n">speed</span>
+    <span class="n">elapsed</span> <span class="o">=</span> <span class="n">time</span> <span class="o">-</span> <span class="n">time</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">dry</span><span class="p">(</span><span class="n">tau</span><span class="p">):</span>
+        <span class="n">cooled</span> <span class="o">=</span> <span class="n">temperature</span> <span class="o">-</span> <span class="n">dry_rate</span> <span class="o">*</span> <span class="n">tau</span>
+        <span class="k">return</span> <span class="n">cooled</span><span class="p">,</span> <span class="n">pressure</span> <span class="o">*</span> <span class="p">(</span><span class="n">cooled</span> <span class="o">/</span> <span class="n">temperature</span><span class="p">)</span> <span class="o">**</span> <span class="p">(</span><span class="n">CP_DRY_AIR</span> <span class="o">/</span> <span class="n">R_DRY_AIR</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">excess</span><span class="p">(</span><span class="n">tau</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">mixing_ratio</span><span class="p">(</span><span class="n">saturation_vapor_pressure</span><span class="p">(</span><span class="n">dry</span><span class="p">(</span><span class="n">tau</span><span class="p">)[</span><span class="mi">0</span><span class="p">]),</span> <span class="n">dry</span><span class="p">(</span><span class="n">tau</span><span class="p">)[</span><span class="mi">1</span><span class="p">])</span> <span class="o">-</span> <span class="n">vapor</span>
+
+    <span class="c1"># The dry ascent is analytic; the parcel saturates where its saturation mixing ratio falls to its own.</span>
+    <span class="n">coldest</span> <span class="o">=</span> <span class="p">(</span><span class="n">temperature</span> <span class="o">-</span> <span class="mi">180</span><span class="p">)</span> <span class="o">/</span> <span class="n">dry_rate</span>
+    <span class="k">if</span> <span class="n">excess</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span> <span class="o">&lt;=</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="n">saturation</span> <span class="o">=</span> <span class="mf">0.0</span>
+    <span class="k">elif</span> <span class="n">excess</span><span class="p">(</span><span class="n">coldest</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="n">saturation</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">inf</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="n">saturation</span> <span class="o">=</span> <span class="n">brentq</span><span class="p">(</span><span class="n">excess</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">coldest</span><span class="p">,</span> <span class="n">xtol</span><span class="o">=</span><span class="mf">1e-12</span><span class="p">,</span> <span class="n">rtol</span><span class="o">=</span><span class="mf">1e-14</span><span class="p">)</span>
+    <span class="n">state</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">column_stack</span><span class="p">(</span><span class="n">dry</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">minimum</span><span class="p">(</span><span class="n">elapsed</span><span class="p">,</span> <span class="n">saturation</span><span class="p">)))</span>
+    <span class="n">moist</span> <span class="o">=</span> <span class="n">elapsed</span> <span class="o">&gt;</span> <span class="n">saturation</span>
+    <span class="k">if</span> <span class="n">np</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">moist</span><span class="p">):</span>
+        <span class="n">result</span> <span class="o">=</span> <span class="n">integrate_ode</span><span class="p">(</span>
+            <span class="k">lambda</span> <span class="n">t</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="p">[</span><span class="o">-</span><span class="n">_moist_lapse</span><span class="p">(</span><span class="n">y</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">y</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span> <span class="o">*</span> <span class="n">speed</span><span class="p">,</span> <span class="o">-</span><span class="n">GRAVITY</span> <span class="o">*</span> <span class="n">y</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">*</span> <span class="n">speed</span> <span class="o">/</span> <span class="p">(</span><span class="n">R_DRY_AIR</span> <span class="o">*</span> <span class="n">y</span><span class="p">[</span><span class="mi">0</span><span class="p">])],</span>
+            <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">dry</span><span class="p">(</span><span class="n">saturation</span><span class="p">)),</span>
+            <span class="n">np</span><span class="o">.</span><span class="n">concatenate</span><span class="p">([[</span><span class="n">saturation</span><span class="p">],</span> <span class="n">elapsed</span><span class="p">[</span><span class="n">moist</span><span class="p">]]),</span>
+            <span class="n">names</span><span class="o">=</span><span class="p">(</span><span class="s2">"temperature"</span><span class="p">,</span> <span class="s2">"pressure"</span><span class="p">),</span>
+            <span class="n">units</span><span class="o">=</span><span class="p">(</span><span class="s2">"K"</span><span class="p">,</span> <span class="s2">"Pa"</span><span class="p">),</span>
+        <span class="p">)</span>
+        <span class="n">state</span><span class="p">[</span><span class="n">moist</span><span class="p">]</span> <span class="o">=</span> <span class="n">result</span><span class="o">.</span><span class="n">values</span><span class="p">[</span><span class="mi">1</span><span class="p">:]</span>
+    <span class="n">remaining</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">minimum</span><span class="p">(</span><span class="n">vapor</span><span class="p">,</span> <span class="n">mixing_ratio</span><span class="p">(</span><span class="n">saturation_vapor_pressure</span><span class="p">(</span><span class="n">state</span><span class="p">[:,</span> <span class="mi">0</span><span class="p">]),</span> <span class="n">state</span><span class="p">[:,</span> <span class="mi">1</span><span class="p">]))</span>
+    <span class="n">values</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">column_stack</span><span class="p">([</span><span class="n">state</span><span class="p">,</span> <span class="n">remaining</span><span class="p">,</span> <span class="n">vapor</span> <span class="o">-</span> <span class="n">remaining</span><span class="p">])</span>
+    <span class="n">names</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"temperature"</span><span class="p">,</span> <span class="s2">"pressure"</span><span class="p">,</span> <span class="s2">"mixing_ratio"</span><span class="p">,</span> <span class="s2">"condensed_water"</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">TimeSeries</span><span class="p">(</span><span class="n">time</span><span class="p">,</span> <span class="n">values</span><span class="p">,</span> <span class="n">names</span><span class="p">,</span> <span class="p">(</span><span class="s2">"K"</span><span class="p">,</span> <span class="s2">"Pa"</span><span class="p">,</span> <span class="s2">"kg/kg"</span><span class="p">,</span> <span class="s2">"kg/kg"</span><span class="p">))</span></div>
+
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  
+  <script defer src="../../../../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17"></script>
+<script defer src="../../../../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.26.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

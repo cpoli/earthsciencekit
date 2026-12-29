@@ -109,14 +109,31 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. raw:: html
 
+    <div class="sphx-glr-thumbcontainer" tooltip="Sebastian Finsterwalder and Hans Schunk, surveying the Suldenferner glacier in the Ortler Alps, related its melt to the sum of positive air temperatures rather than to the full energy balance, which nobody could then measure. The degree-day factor, a few millimetres of water per degree per day, has served snow hydrology ever since. A synthetic mountain year shows the snowpack storing winter precipitation and releasing it as a spring melt pulse whose volume follows the accumulated positive degree-days.">
+
+.. only:: html
+
+  .. image:: /api/gallery/hydrology/images/thumb/sphx_glr_plot_06_finsterwalder_schunk_degree_day_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/hydrology/plot_06_finsterwalder_schunk_degree_day`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Finsterwalder and Schunk's degree-day melt (1887)</div>
+    </div>
+
+
+.. raw:: html
+
     <div class="sphx-glr-thumbcontainer" tooltip="Robert Manning compared the many empirical formulas proposed after Chézy with the gaugings of rivers and canals, and found that the Chézy coefficient grows roughly as the sixth root of the hydraulic radius for a given bed. The mean velocity then becomes R(2/3) S(1/2) / n, with one roughness number per kind of channel. The example shows that Chézy&#x27;s C is not a constant, and that Manning&#x27;s formula is Chézy&#x27;s with C = R(1/6) / n.">
 
 .. only:: html
 
-  .. image:: /api/gallery/hydrology/images/thumb/sphx_glr_plot_06_manning_formula_thumb.png
+  .. image:: /api/gallery/hydrology/images/thumb/sphx_glr_plot_07_manning_formula_thumb.png
     :alt:
 
-  :doc:`/api/gallery/hydrology/plot_06_manning_formula`
+  :doc:`/api/gallery/hydrology/plot_07_manning_formula`
 
 .. raw:: html
 
@@ -130,10 +147,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/hydrology/images/thumb/sphx_glr_plot_07_green_ampt_infiltration_thumb.png
+  .. image:: /api/gallery/hydrology/images/thumb/sphx_glr_plot_08_green_ampt_infiltration_thumb.png
     :alt:
 
-  :doc:`/api/gallery/hydrology/plot_07_green_ampt_infiltration`
+  :doc:`/api/gallery/hydrology/plot_08_green_ampt_infiltration`
 
 .. raw:: html
 
@@ -147,10 +164,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/hydrology/images/thumb/sphx_glr_plot_08_richards_equation_thumb.png
+  .. image:: /api/gallery/hydrology/images/thumb/sphx_glr_plot_09_richards_equation_thumb.png
     :alt:
 
-  :doc:`/api/gallery/hydrology/plot_08_richards_equation`
+  :doc:`/api/gallery/hydrology/plot_09_richards_equation`
 
 .. raw:: html
 
@@ -164,10 +181,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/hydrology/images/thumb/sphx_glr_plot_09_sherman_unit_hydrograph_thumb.png
+  .. image:: /api/gallery/hydrology/images/thumb/sphx_glr_plot_10_sherman_unit_hydrograph_thumb.png
     :alt:
 
-  :doc:`/api/gallery/hydrology/plot_09_sherman_unit_hydrograph`
+  :doc:`/api/gallery/hydrology/plot_10_sherman_unit_hydrograph`
 
 .. raw:: html
 
@@ -181,10 +198,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/hydrology/images/thumb/sphx_glr_plot_10_horton_infiltration_capacity_thumb.png
+  .. image:: /api/gallery/hydrology/images/thumb/sphx_glr_plot_11_horton_infiltration_capacity_thumb.png
     :alt:
 
-  :doc:`/api/gallery/hydrology/plot_10_horton_infiltration_capacity`
+  :doc:`/api/gallery/hydrology/plot_11_horton_infiltration_capacity`
 
 .. raw:: html
 
@@ -198,10 +215,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/hydrology/images/thumb/sphx_glr_plot_11_theis_well_solution_thumb.png
+  .. image:: /api/gallery/hydrology/images/thumb/sphx_glr_plot_12_theis_well_solution_thumb.png
     :alt:
 
-  :doc:`/api/gallery/hydrology/plot_11_theis_well_solution`
+  :doc:`/api/gallery/hydrology/plot_12_theis_well_solution`
 
 .. raw:: html
 
@@ -215,10 +232,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/hydrology/images/thumb/sphx_glr_plot_12_mccarthy_muskingum_routing_thumb.png
+  .. image:: /api/gallery/hydrology/images/thumb/sphx_glr_plot_13_mccarthy_muskingum_routing_thumb.png
     :alt:
 
-  :doc:`/api/gallery/hydrology/plot_12_mccarthy_muskingum_routing`
+  :doc:`/api/gallery/hydrology/plot_13_mccarthy_muskingum_routing`
 
 .. raw:: html
 
@@ -232,10 +249,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/hydrology/images/thumb/sphx_glr_plot_13_horton_laws_of_stream_numbers_thumb.png
+  .. image:: /api/gallery/hydrology/images/thumb/sphx_glr_plot_14_horton_laws_of_stream_numbers_thumb.png
     :alt:
 
-  :doc:`/api/gallery/hydrology/plot_13_horton_laws_of_stream_numbers`
+  :doc:`/api/gallery/hydrology/plot_14_horton_laws_of_stream_numbers`
 
 .. raw:: html
 
@@ -249,10 +266,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/hydrology/images/thumb/sphx_glr_plot_14_cooper_jacob_straight_line_method_thumb.png
+  .. image:: /api/gallery/hydrology/images/thumb/sphx_glr_plot_15_cooper_jacob_straight_line_method_thumb.png
     :alt:
 
-  :doc:`/api/gallery/hydrology/plot_14_cooper_jacob_straight_line_method`
+  :doc:`/api/gallery/hydrology/plot_15_cooper_jacob_straight_line_method`
 
 .. raw:: html
 
@@ -266,10 +283,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/hydrology/images/thumb/sphx_glr_plot_15_penman_evaporation_thumb.png
+  .. image:: /api/gallery/hydrology/images/thumb/sphx_glr_plot_16_penman_evaporation_thumb.png
     :alt:
 
-  :doc:`/api/gallery/hydrology/plot_15_penman_evaporation`
+  :doc:`/api/gallery/hydrology/plot_16_penman_evaporation`
 
 .. raw:: html
 
@@ -279,14 +296,31 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. raw:: html
 
+    <div class="sphx-glr-thumbcontainer" tooltip="James Lighthill and Gerald Whitham showed that a flood in a long river is governed by continuity alone when friction balances the slope. Discharge is then a function of depth, and a flood crest travels at dQ/dA, faster than the water: 5/3 of the mean velocity for Manning&#x27;s law in a wide channel. A kinematic wave neither spreads nor shrinks, so the attenuation seen in rivers comes from the pressure-gradient and inertia terms it neglects. Here a flood is routed down a 50 km reach and compared with Muskingum routing using the same travel time.">
+
+.. only:: html
+
+  .. image:: /api/gallery/hydrology/images/thumb/sphx_glr_plot_17_lighthill_whitham_kinematic_waves_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/hydrology/plot_17_lighthill_whitham_kinematic_waves`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Lighthill and Whitham's kinematic waves (1955)</div>
+    </div>
+
+
+.. raw:: html
+
     <div class="sphx-glr-thumbcontainer" tooltip="John Monteith treated a vegetated surface as one big leaf whose stomata add a surface resistance in series with the aerodynamic resistance of the air above it. Penman&#x27;s equation becomes the Penman-Monteith equation, which reduces to Penman&#x27;s for a wet surface and falls as the stomata close. The example computes the aerodynamic and surface resistances of the FAO reference grass and the evaporation it gives, a few millimetres a day.">
 
 .. only:: html
 
-  .. image:: /api/gallery/hydrology/images/thumb/sphx_glr_plot_16_monteith_canopy_resistance_thumb.png
+  .. image:: /api/gallery/hydrology/images/thumb/sphx_glr_plot_18_monteith_canopy_resistance_thumb.png
     :alt:
 
-  :doc:`/api/gallery/hydrology/plot_16_monteith_canopy_resistance`
+  :doc:`/api/gallery/hydrology/plot_18_monteith_canopy_resistance`
 
 .. raw:: html
 
@@ -300,14 +334,31 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/hydrology/images/thumb/sphx_glr_plot_17_beven_kirkby_topmodel_thumb.png
+  .. image:: /api/gallery/hydrology/images/thumb/sphx_glr_plot_19_beven_kirkby_topmodel_thumb.png
     :alt:
 
-  :doc:`/api/gallery/hydrology/plot_17_beven_kirkby_topmodel`
+  :doc:`/api/gallery/hydrology/plot_19_beven_kirkby_topmodel`
 
 .. raw:: html
 
       <div class="sphx-glr-thumbnail-title">Beven and Kirkby's TOPMODEL (1979)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Michael Celia, Efthimios Bouloutas and Rebecca Zarba showed why numerical solutions of Richards&#x27;s equation lost or gained water: they stepped the pressure head through a capacity term that cannot be evaluated consistently over a time step. Writing the storage in terms of water content, the mixed form, removed the error. Here water content is the state of every cell. Rain at half the saturated conductivity wets a 3 m column from the top, the wetting front reaches the water table, and the profile settles on Richards&#x27;s steady solution while the water balance closes.">
+
+.. only:: html
+
+  .. image:: /api/gallery/hydrology/images/thumb/sphx_glr_plot_20_celia_mass_conservative_richards_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/hydrology/plot_20_celia_mass_conservative_richards`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Celia's mass-conservative Richards solver (1990)</div>
     </div>
 
 
@@ -326,18 +377,21 @@ limits; all examples use deterministic synthetic inputs and require no downloads
    /api/gallery/hydrology/plot_03_dalton_evaporation_law
    /api/gallery/hydrology/plot_04_darcy_law
    /api/gallery/hydrology/plot_05_dupuit_unconfined_flow
-   /api/gallery/hydrology/plot_06_manning_formula
-   /api/gallery/hydrology/plot_07_green_ampt_infiltration
-   /api/gallery/hydrology/plot_08_richards_equation
-   /api/gallery/hydrology/plot_09_sherman_unit_hydrograph
-   /api/gallery/hydrology/plot_10_horton_infiltration_capacity
-   /api/gallery/hydrology/plot_11_theis_well_solution
-   /api/gallery/hydrology/plot_12_mccarthy_muskingum_routing
-   /api/gallery/hydrology/plot_13_horton_laws_of_stream_numbers
-   /api/gallery/hydrology/plot_14_cooper_jacob_straight_line_method
-   /api/gallery/hydrology/plot_15_penman_evaporation
-   /api/gallery/hydrology/plot_16_monteith_canopy_resistance
-   /api/gallery/hydrology/plot_17_beven_kirkby_topmodel
+   /api/gallery/hydrology/plot_06_finsterwalder_schunk_degree_day
+   /api/gallery/hydrology/plot_07_manning_formula
+   /api/gallery/hydrology/plot_08_green_ampt_infiltration
+   /api/gallery/hydrology/plot_09_richards_equation
+   /api/gallery/hydrology/plot_10_sherman_unit_hydrograph
+   /api/gallery/hydrology/plot_11_horton_infiltration_capacity
+   /api/gallery/hydrology/plot_12_theis_well_solution
+   /api/gallery/hydrology/plot_13_mccarthy_muskingum_routing
+   /api/gallery/hydrology/plot_14_horton_laws_of_stream_numbers
+   /api/gallery/hydrology/plot_15_cooper_jacob_straight_line_method
+   /api/gallery/hydrology/plot_16_penman_evaporation
+   /api/gallery/hydrology/plot_17_lighthill_whitham_kinematic_waves
+   /api/gallery/hydrology/plot_18_monteith_canopy_resistance
+   /api/gallery/hydrology/plot_19_beven_kirkby_topmodel
+   /api/gallery/hydrology/plot_20_celia_mass_conservative_richards
 
 
 .. only:: html

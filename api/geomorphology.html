@@ -1,0 +1,1951 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta property="og:title" content="earthsciencekit.geomorphology" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://cpoli.github.io/earthsciencekit/api/geomorphology.html" />
+<meta property="og:site_name" content="earthsciencekit" />
+<meta property="og:description" content="Domain hub · History · Examples · API reference Inspectable geomorphology models of hillslopes, sediment transport, rivers, blown sand and landform dating; SI units." />
+<meta property="og:image" content="https://cpoli.github.io/earthsciencekit/_static/images/earthsciencekit_logo.png" />
+<meta property="og:image:alt" content="earthsciencekit" />
+<meta name="description" content="Domain hub · History · Examples · API reference Inspectable geomorphology models of hillslopes, sediment transport, rivers, blown sand and landform dating; SI units." />
+
+    <title>earthsciencekit.geomorphology &#8212; earthsciencekit</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  
+  <link href="../_static/styles/theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx_autodoc_typehints.css?v=057ac668" />
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
+    <link rel="stylesheet" type="text/css" href="../_static/jupyterlite_sphinx.css?v=f676e775" />
+    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-binder.css?v=f4aeca0c" />
+    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-dataframe.css?v=2082cf3c" />
+    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/earthsciencekit.css?v=62935cec" />
+  
+  
+  <script defer src="../_static/scripts/fontawesome.js?digest=366ec14ee10bffa6bf17"></script>
+  
+  <link rel=preload as=script href="../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17">
+<link rel=preload as=script href="../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17">
+
+    <script src="../_static/documentation_options.js?v=f129cdf0"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../_static/sg-tags.js?v=d80f6fa4"></script>
+    <script src="../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'api/geomorphology';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script async="async" data-goatcounter="https://cpoli.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
+    <link rel="canonical" href="https://cpoli.github.io/earthsciencekit/api/geomorphology.html" />
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="earthsciencekit.integrators" href="integrators.html" />
+    <link rel="prev" title="earthsciencekit.glaciology" href="glaciology.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  
+  <dialog id="pst-search-dialog" tabindex="-1">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../_static/earthsciencekit_logo_transparent.png" class="logo__image only-light" alt="earthsciencekit logo"/>
+    <img src="../_static/earthsciencekit_logo_transparent.png" class="logo__image only-dark pst-js-only" alt="earthsciencekit logo"/>
+  
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../subpackages/index.html">
+    Subpackages
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../history/index.html">
+    History
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../examples/index.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="index.html">
+    API
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/cpoli/earthsciencekit" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://pypi.org/project/earthsciencekit/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../subpackages/index.html">
+    Subpackages
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../history/index.html">
+    History
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../examples/index.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="index.html">
+    API
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/cpoli/earthsciencekit" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://pypi.org/project/earthsciencekit/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://cpoli.github.io/" title="Charles Poli" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-user fa-lg" aria-hidden="true"></i><span class="visually-hidden">Charles Poli</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item pst-sidebar-collapse"><button type="button" id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
+  <svg class="pst-icon" role="img" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+    <path fill="currentColor" d="M3 15.5C2.36232 15.5 1.74874 15.2564 1.28478 14.8189C0.820828 14.3815 0.541576 13.7832 0.504167 13.1467L0.5 13L0.5 3C0.499965 2.36232 0.743605 1.74874 1.18107 1.28478C1.61854 0.820828 2.21676 0.541576 2.85333 0.504167L3 0.5L13 0.5C13.6377 0.499965 14.2513 0.743605 14.7152 1.18107C15.1792 1.61854 15.4584 2.21676 15.4958 2.85333L15.5 3L15.5 13C15.5 13.6377 15.2564 14.2513 14.8189 14.7152C14.3815 15.1792 13.7832 15.4584 13.1467 15.4958L13 15.5L3 15.5ZM3 13.8333L10.5 13.8333L10.5 2.16667L3 2.16667C2.79589 2.16669 2.59889 2.24163 2.44636 2.37726C2.29383 2.5129 2.19638 2.69979 2.1725 2.9025L2.16667 3L2.16667 13C2.16669 13.2041 2.24163 13.4011 2.37726 13.5536C2.5129 13.7062 2.69979 13.8036 2.9025 13.8275L3 13.8333ZM6.65583 10.325L6.5775 10.2558L4.91083 8.58917C4.76735 8.44567 4.68116 8.25476 4.66843 8.05223C4.65569 7.84971 4.71729 7.6495 4.84167 7.48917L4.91083 7.41083L6.5775 5.74417C6.72747 5.59471 6.9287 5.50794 7.14032 5.50148C7.35194 5.49502 7.55809 5.56935 7.7169 5.70937C7.8757 5.8494 7.97525 6.04463 7.99533 6.25539C8.01541 6.46616 7.95451 6.67667 7.825 6.84417L7.75583 6.9225L6.67917 8L7.75583 9.0775C7.89931 9.22099 7.98551 9.41191 7.99824 9.61443C8.01097 9.81695 7.94938 10.0172 7.825 10.1775L7.75583 10.2558C7.61234 10.3993 7.42142 10.4855 7.2189 10.4982C7.01638 10.511 6.81617 10.4494 6.65583 10.325Z"/>
+  </svg>
+  <span class="pst-collapse-sidebar-label">Collapse Sidebar</span>
+  <span class="pst-expand-sidebar-label">Expand Sidebar</span>
+</button></div>
+        <div class="sidebar-primary-item">
+
+<nav class="bd-docs-nav bd-links"
+     aria-label="Section Navigation">
+  <p class="bd-links__title" role="heading" aria-level="1">Section Navigation</p>
+  <div class="bd-toc-item navbar-nav"><ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="plate_tectonics.html">earthsciencekit.plate_tectonics</a></li>
+<li class="toctree-l1"><a class="reference internal" href="seismology.html">earthsciencekit.seismology</a></li>
+<li class="toctree-l1"><a class="reference internal" href="atmosphere.html">earthsciencekit.atmosphere</a></li>
+<li class="toctree-l1"><a class="reference internal" href="climate.html">earthsciencekit.climate</a></li>
+<li class="toctree-l1"><a class="reference internal" href="oceanography.html">earthsciencekit.oceanography</a></li>
+<li class="toctree-l1"><a class="reference internal" href="volcanology.html">earthsciencekit.volcanology</a></li>
+<li class="toctree-l1"><a class="reference internal" href="geophysics.html">earthsciencekit.geophysics</a></li>
+<li class="toctree-l1"><a class="reference internal" href="hydrology.html">earthsciencekit.hydrology</a></li>
+<li class="toctree-l1"><a class="reference internal" href="glaciology.html">earthsciencekit.glaciology</a></li>
+<li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">earthsciencekit.geomorphology</a></li>
+</ul>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="integrators.html">earthsciencekit.integrators</a></li>
+<li class="toctree-l1"><a class="reference internal" href="results.html">earthsciencekit.results</a></li>
+<li class="toctree-l1"><a class="reference internal" href="visualizers.html">earthsciencekit.visualizers</a></li>
+<li class="toctree-l1"><a class="reference internal" href="units.html">earthsciencekit.units</a></li>
+<li class="toctree-l1"><a class="reference internal" href="constants.html">earthsciencekit.constants</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../validation.html">Validation policy</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../limitations.html">Scope and limitations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../references.html">Scientific teaching references</a></li>
+</ul>
+</div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="index.html" class="nav-link">API</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">earthsciencekit.geomorphology</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="earthsciencekit-geomorphology">
+<h1>earthsciencekit.geomorphology<a class="headerlink" href="#earthsciencekit-geomorphology" title="Link to this heading">#</a></h1>
+<div class="subpkg-nav docutils container">
+<p><a class="reference internal" href="../_generated/subpackages/geomorphology.html"><span class="doc">Domain hub</span></a> · <a class="reference internal" href="../history/geomorphology_breakthroughs.html"><span class="doc">History</span></a> · <a class="reference internal" href="gallery/geomorphology/index.html"><span class="doc">Examples</span></a> · <a class="reference internal" href="#"><span class="doc">API reference</span></a></p>
+</div>
+<p id="module-earthsciencekit.geomorphology">Inspectable geomorphology models of hillslopes, sediment transport, rivers, blown sand and landform dating; SI units.</p>
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.bagnold_sand_flux">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">bagnold_sand_flux</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">shear_velocity</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">diameter</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">air_density</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">gravity</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">coefficient</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/aeolian.html#bagnold_sand_flux"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.bagnold_sand_flux" title="Link to this definition">#</a></dt>
+<dd><p>Bagnold’s saltation mass flux of blown sand.</p>
+<p>The mass of sand carried by the wind grows as the cube of the shear velocity, so a few storms move most of a
+desert’s sand.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>shear_velocity</strong> (<em>float</em><em> or </em><em>array_like</em>) – m/s; constraint: nonnegative.</p></li>
+<li><p><strong>diameter</strong> (<em>float</em><em> or </em><em>array_like</em>) – m; constraint: positive.</p></li>
+<li><p><strong>air_density</strong> (<em>float</em><em> or </em><em>array_like</em>) – kg/m^3; constraint: positive.</p></li>
+<li><p><strong>gravity</strong> (<em>float</em><em> or </em><em>array_like</em>) – m/s^2; constraint: positive.</p></li>
+<li><p><strong>coefficient</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, 1.5 for uniform, 1.8 for naturally graded and 2.8 for poorly sorted sand; constraint: positive.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [kg/(m s)] per unit width across the wind. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Bagnold (1941), referred to a 0.25 mm sand; well above the threshold, since it has no threshold term (see
+<a class="reference internal" href="#earthsciencekit.geomorphology.kawamura_sand_flux" title="earthsciencekit.geomorphology.kawamura_sand_flux"><code class="xref py py-func docutils literal notranslate"><span class="pre">kawamura_sand_flux()</span></code></a>).
+Equation: <code class="docutils literal notranslate"><span class="pre">coefficient</span> <span class="pre">*</span> <span class="pre">np.sqrt(diameter</span> <span class="pre">/</span> <span class="pre">2.5e-4)</span> <span class="pre">*</span> <span class="pre">air_density</span> <span class="pre">/</span> <span class="pre">gravity</span> <span class="pre">*</span> <span class="pre">shear_velocity**3</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">bagnold_sand_flux</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">bagnold_sand_flux</span><span class="p">(</span><span class="mf">0.5</span><span class="p">,</span> <span class="mf">0.00025</span><span class="p">,</span> <span class="mf">1.2</span><span class="p">,</span> <span class="mf">9.81</span><span class="p">,</span> <span class="mf">1.8</span><span class="p">)),</span> <span class="mi">13</span><span class="p">)</span>
+<span class="go">0.0275229357798</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.bed_shear_stress">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">bed_shear_stress</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">hydraulic_radius</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">slope</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">density</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">gravity</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/sediment_transport.html#bed_shear_stress"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.bed_shear_stress" title="Link to this definition">#</a></dt>
+<dd><p>Mean bed shear stress of steady uniform flow.</p>
+<p>The weight of the water resolved down the slope is balanced by friction on the bed, and that friction moves the
+sediment.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>hydraulic_radius</strong> (<em>float</em><em> or </em><em>array_like</em>) – m, the depth in a wide channel; constraint: nonnegative.</p></li>
+<li><p><strong>slope</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, tangent of the water-surface slope; constraint: nonnegative.</p></li>
+<li><p><strong>density</strong> (<em>float</em><em> or </em><em>array_like</em>) – kg/m^3 of the fluid; constraint: positive.</p></li>
+<li><p><strong>gravity</strong> (<em>float</em><em> or </em><em>array_like</em>) – m/s^2; constraint: positive.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [Pa]. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>The depth-slope product of steady uniform flow; bank friction and bedforms take part of it in real channels.
+Equation: <code class="docutils literal notranslate"><span class="pre">density</span> <span class="pre">*</span> <span class="pre">gravity</span> <span class="pre">*</span> <span class="pre">hydraulic_radius</span> <span class="pre">*</span> <span class="pre">slope</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">bed_shear_stress</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">bed_shear_stress</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mf">0.001</span><span class="p">,</span> <span class="mi">1000</span><span class="p">,</span> <span class="mf">9.81</span><span class="p">))</span>
+<span class="go">19.62</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.bedload_flux">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">bedload_flux</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">transport_rate</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">diameter</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sediment_density</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fluid_density</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">gravity</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/sediment_transport.html#bedload_flux"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.bedload_flux" title="Link to this definition">#</a></dt>
+<dd><p>Volumetric bedload flux per unit width from the Einstein number.</p>
+<p>The dimensionless transport rate scales back to a volume of grains crossing each metre of channel width per
+second.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>transport_rate</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, the Einstein number of <a class="reference internal" href="#earthsciencekit.geomorphology.meyer_peter_muller_transport" title="earthsciencekit.geomorphology.meyer_peter_muller_transport"><code class="xref py py-func docutils literal notranslate"><span class="pre">meyer_peter_muller_transport()</span></code></a>; constraint: nonnegative.</p></li>
+<li><p><strong>diameter</strong> (<em>float</em><em> or </em><em>array_like</em>) – m; constraint: positive.</p></li>
+<li><p><strong>sediment_density</strong> (<em>float</em><em> or </em><em>array_like</em>) – kg/m^3; constraint: greater than fluid_density.</p></li>
+<li><p><strong>fluid_density</strong> (<em>float</em><em> or </em><em>array_like</em>) – kg/m^3; constraint: positive.</p></li>
+<li><p><strong>gravity</strong> (<em>float</em><em> or </em><em>array_like</em>) – m/s^2; constraint: positive.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [m^2/s] of solid grains, without pore space. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Einstein (1950) scaling; uniform grains.
+Equation: <code class="docutils literal notranslate"><span class="pre">transport_rate</span> <span class="pre">*</span> <span class="pre">np.sqrt((sediment_density</span> <span class="pre">/</span> <span class="pre">fluid_density</span> <span class="pre">-</span> <span class="pre">1)</span> <span class="pre">*</span> <span class="pre">gravity</span> <span class="pre">*</span> <span class="pre">diameter)</span> <span class="pre">*</span> <span class="pre">diameter</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">bedload_flux</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">bedload_flux</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mf">0.01</span><span class="p">,</span> <span class="mi">2650</span><span class="p">,</span> <span class="mi">1000</span><span class="p">,</span> <span class="mf">9.81</span><span class="p">)),</span> <span class="mi">14</span><span class="p">)</span>
+<span class="go">0.00402324495899</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.chi_coordinate">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">chi_coordinate</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">distance</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">drainage_area</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">reference_area</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">concavity</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/rivers.html#chi_coordinate"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.chi_coordinate" title="Link to this definition">#</a></dt>
+<dd><p>The chi coordinate of a river long profile.</p>
+<p>Rescaling distance by drainage area turns a graded profile into a straight line, so tributaries that share a base
+level and erosion rate plot on top of each other.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>distance</strong> (<em>array_like</em><em>, </em><em>shape</em><em> (</em><em>n</em><em>,</em><em>)</em>) – m upstream from the outlet; constraint: strictly increasing vector.</p></li>
+<li><p><strong>drainage_area</strong> (<em>array_like</em><em>, </em><em>shape</em><em> (</em><em>n</em><em>,</em><em>)</em>) – m^2 at each node; constraint: positive vector.</p></li>
+<li><p><strong>reference_area</strong> (<em>float</em>) – m^2; constraint: positive scalar.</p></li>
+<li><p><strong>concavity</strong> (<em>float</em>) – 1; constraint: nonnegative scalar.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [m], zero at the first node.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>ndarray, shape (n,)</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Perron and Royden (2013), integrated by the trapezoidal rule between nodes; in steady state with
+<a class="reference internal" href="#earthsciencekit.geomorphology.steady_state_slope" title="earthsciencekit.geomorphology.steady_state_slope"><code class="xref py py-func docutils literal notranslate"><span class="pre">steady_state_slope()</span></code></a> the elevation is linear in chi.
+Equation: <code class="docutils literal notranslate"><span class="pre">chi</span> <span class="pre">=</span> <span class="pre">integral</span> <span class="pre">of</span> <span class="pre">(reference_area</span> <span class="pre">/</span> <span class="pre">drainage_area)**concavity</span> <span class="pre">d</span> <span class="pre">distance</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">chi_coordinate</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">chi_coordinate</span><span class="p">([</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1000</span><span class="p">,</span> <span class="mi">2000</span><span class="p">],</span> <span class="p">[</span><span class="mf">4000000.0</span><span class="p">,</span> <span class="mf">1000000.0</span><span class="p">,</span> <span class="mf">250000.0</span><span class="p">],</span> <span class="mf">1000000.0</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">),</span> <span class="mi">6</span><span class="p">)</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
+<span class="go">[0.0, 750.0, 2250.0]</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.cosmogenic_concentration">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">cosmogenic_concentration</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">time</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">production_rate</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">decay_constant</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">erosion_rate</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">density</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">attenuation_length</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/dating.html#cosmogenic_concentration"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.cosmogenic_concentration" title="Link to this definition">#</a></dt>
+<dd><p>Concentration of a cosmogenic nuclide in an eroding surface.</p>
+<p>Nuclides build up until decay and erosion remove them as fast as cosmic rays make them, so a surface’s
+concentration records either its exposure age or its erosion rate.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>time</strong> (<em>float</em><em> or </em><em>array_like</em>) – s of exposure, starting from zero concentration; constraint: nonnegative.</p></li>
+<li><p><strong>production_rate</strong> (<em>float</em><em> or </em><em>array_like</em>) – atoms/(kg s), at the surface; constraint: nonnegative.</p></li>
+<li><p><strong>decay_constant</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1/s, <code class="docutils literal notranslate"><span class="pre">LAMBDA_BE10</span></code> for beryllium-10; constraint: nonnegative.</p></li>
+<li><p><strong>erosion_rate</strong> (<em>float</em><em> or </em><em>array_like</em>) – m/s, steady; constraint: nonnegative.</p></li>
+<li><p><strong>density</strong> (<em>float</em><em> or </em><em>array_like</em>) – kg/m^3; constraint: positive.</p></li>
+<li><p><strong>attenuation_length</strong> (<em>float</em><em> or </em><em>array_like</em>) – kg/m^2; constraint: positive.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [atoms/kg]. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Lal (1991): steady erosion and production, spallation only, no inheritance; <code class="docutils literal notranslate"><span class="pre">production_rate</span> <span class="pre">*</span> <span class="pre">time</span></code> when
+neither decay nor erosion removes nuclides.
+Equation: <code class="docutils literal notranslate"><span class="pre">production_rate</span> <span class="pre">/</span> <span class="pre">r</span> <span class="pre">*</span> <span class="pre">(1</span> <span class="pre">-</span> <span class="pre">np.exp(-r</span> <span class="pre">*</span> <span class="pre">time))</span></code> with
+<code class="docutils literal notranslate"><span class="pre">r</span> <span class="pre">=</span> <span class="pre">decay_constant</span> <span class="pre">+</span> <span class="pre">density</span> <span class="pre">*</span> <span class="pre">erosion_rate</span> <span class="pre">/</span> <span class="pre">attenuation_length</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">cosmogenic_concentration</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">cosmogenic_concentration</span><span class="p">(</span><span class="mf">0.1</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mf">0.05</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">2000</span><span class="p">,</span> <span class="mi">1600</span><span class="p">)),</span> <span class="mi">12</span><span class="p">)</span>
+<span class="go">0.997504161464</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.cosmogenic_production_at_depth">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">cosmogenic_production_at_depth</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">surface_production_rate</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">depth</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">density</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">attenuation_length</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/dating.html#cosmogenic_production_at_depth"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.cosmogenic_production_at_depth" title="Link to this definition">#</a></dt>
+<dd><p>Cosmogenic-nuclide production rate beneath the surface.</p>
+<p>Cosmic-ray neutrons are absorbed within the top two metres of rock, so a grain begins to accumulate nuclides only
+as erosion brings it close to the surface.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>surface_production_rate</strong> (<em>float</em><em> or </em><em>array_like</em>) – atoms/(kg s), at the surface; constraint: nonnegative.</p></li>
+<li><p><strong>depth</strong> (<em>float</em><em> or </em><em>array_like</em>) – m; constraint: nonnegative.</p></li>
+<li><p><strong>density</strong> (<em>float</em><em> or </em><em>array_like</em>) – kg/m^3 of the overburden; constraint: positive.</p></li>
+<li><p><strong>attenuation_length</strong> (<em>float</em><em> or </em><em>array_like</em>) – kg/m^2, about 1600 (160 g/cm^2) for spallation; constraint: positive.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [atoms/(kg s)]. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Lal (1991): neutron spallation only, on a flat surface; muons dominate below a few metres.
+Equation: <code class="docutils literal notranslate"><span class="pre">surface_production_rate</span> <span class="pre">*</span> <span class="pre">np.exp(-density</span> <span class="pre">*</span> <span class="pre">depth</span> <span class="pre">/</span> <span class="pre">attenuation_length)</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">cosmogenic_production_at_depth</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">cosmogenic_production_at_depth</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2000</span><span class="p">,</span> <span class="mi">1600</span><span class="p">)),</span> <span class="mi">11</span><span class="p">)</span>
+<span class="go">2.8650479686</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.critical_shields_number">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">critical_shields_number</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">dimensionless_grain_size</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/sediment_transport.html#critical_shields_number"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.critical_shields_number" title="Link to this definition">#</a></dt>
+<dd><p>Critical Shields number for the threshold of motion.</p>
+<p>The Shields curve falls from fine to medium sand and levels off for gravel, where a grain moves once the bed
+stress reaches about 5% of its submerged weight per unit area.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>dimensionless_grain_size</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, from <a class="reference internal" href="#earthsciencekit.geomorphology.dimensionless_grain_size" title="earthsciencekit.geomorphology.dimensionless_grain_size"><code class="xref py py-func docutils literal notranslate"><span class="pre">dimensionless_grain_size()</span></code></a>; constraint: positive.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [1]. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Soulsby and Whitehouse (1997) fit to Shields’s (1936) data, with the rise for fine grains; uniform cohesionless
+grains on a flat bed, with a scatter of about a factor of two.
+Equation: <code class="docutils literal notranslate"><span class="pre">0.30</span> <span class="pre">/</span> <span class="pre">(1</span> <span class="pre">+</span> <span class="pre">1.2</span> <span class="pre">*</span> <span class="pre">D)</span> <span class="pre">+</span> <span class="pre">0.055</span> <span class="pre">*</span> <span class="pre">(1</span> <span class="pre">-</span> <span class="pre">np.exp(-0.020</span> <span class="pre">*</span> <span class="pre">D))</span></code> with <code class="docutils literal notranslate"><span class="pre">D</span> <span class="pre">=</span> <span class="pre">dimensionless_grain_size</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">critical_shields_number</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">critical_shields_number</span><span class="p">(</span><span class="mi">10</span><span class="p">)),</span> <span class="mi">13</span><span class="p">)</span>
+<span class="go">0.0330467316576</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.diffusive_hillslope_flux">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">diffusive_hillslope_flux</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">diffusivity</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">gradient</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/hillslopes.html#diffusive_hillslope_flux"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.diffusive_hillslope_flux" title="Link to this definition">#</a></dt>
+<dd><p>Linear diffusive sediment flux of soil creep.</p>
+<p>Creep moves soil downhill at a rate proportional to the slope, so convex hilltops lower and their profiles obey a
+diffusion equation.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>diffusivity</strong> (<em>float</em><em> or </em><em>array_like</em>) – m^2/s, the hillslope transport coefficient; constraint: nonnegative.</p></li>
+<li><p><strong>gradient</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, the elevation gradient dz/dx; constraint: real.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [m^2/s] of soil volume per unit contour width, positive toward increasing x. Scalar input returns a
+NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Gilbert (1909) and Culling (1960): gentle soil-mantled slopes; the flux grows faster than linearly near the
+angle of repose (see <a class="reference internal" href="#earthsciencekit.geomorphology.nonlinear_hillslope_flux" title="earthsciencekit.geomorphology.nonlinear_hillslope_flux"><code class="xref py py-func docutils literal notranslate"><span class="pre">nonlinear_hillslope_flux()</span></code></a>).
+Equation: <code class="docutils literal notranslate"><span class="pre">-diffusivity</span> <span class="pre">*</span> <span class="pre">gradient</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">diffusive_hillslope_flux</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">diffusive_hillslope_flux</span><span class="p">(</span><span class="mf">0.01</span><span class="p">,</span> <span class="mf">0.2</span><span class="p">))</span>
+<span class="go">-0.002</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.dimensionless_grain_size">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">dimensionless_grain_size</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">diameter</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sediment_density</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fluid_density</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">kinematic_viscosity</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">gravity</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/sediment_transport.html#dimensionless_grain_size"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.dimensionless_grain_size" title="Link to this definition">#</a></dt>
+<dd><p>Dimensionless grain size of a sediment in a fluid.</p>
+<p>One number combines grain size, density and viscosity, so that a single curve gives the threshold of motion for
+sand in water and in air.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>diameter</strong> (<em>float</em><em> or </em><em>array_like</em>) – m; constraint: positive.</p></li>
+<li><p><strong>sediment_density</strong> (<em>float</em><em> or </em><em>array_like</em>) – kg/m^3; constraint: greater than fluid_density.</p></li>
+<li><p><strong>fluid_density</strong> (<em>float</em><em> or </em><em>array_like</em>) – kg/m^3; constraint: positive.</p></li>
+<li><p><strong>kinematic_viscosity</strong> (<em>float</em><em> or </em><em>array_like</em>) – m^2/s; constraint: positive.</p></li>
+<li><p><strong>gravity</strong> (<em>float</em><em> or </em><em>array_like</em>) – m/s^2; constraint: positive.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [1]. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Soulsby and Whitehouse (1997); about 25 per millimetre of quartz in water at 20 degC.
+Equation: <code class="docutils literal notranslate"><span class="pre">diameter</span> <span class="pre">*</span> <span class="pre">((sediment_density</span> <span class="pre">/</span> <span class="pre">fluid_density</span> <span class="pre">-</span> <span class="pre">1)</span> <span class="pre">*</span> <span class="pre">gravity</span> <span class="pre">/</span> <span class="pre">kinematic_viscosity**2)**(1</span> <span class="pre">/</span> <span class="pre">3)</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">dimensionless_grain_size</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">dimensionless_grain_size</span><span class="p">(</span><span class="mf">0.001</span><span class="p">,</span> <span class="mi">2650</span><span class="p">,</span> <span class="mi">1000</span><span class="p">,</span> <span class="mf">1e-06</span><span class="p">,</span> <span class="mf">9.81</span><span class="p">)),</span> <span class="mi">10</span><span class="p">)</span>
+<span class="go">25.2959494002</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.downstream_hydraulic_geometry">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">downstream_hydraulic_geometry</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">discharge</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">width_coefficient</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">width_exponent</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">depth_coefficient</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">depth_exponent</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/rivers.html#downstream_hydraulic_geometry"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.downstream_hydraulic_geometry" title="Link to this definition">#</a></dt>
+<dd><p>Width, depth and velocity of a channel as powers of discharge.</p>
+<p>Rivers adjust their shape to the water they carry, widening fastest, deepening more slowly and speeding up least.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>discharge</strong> (<em>float</em><em> or </em><em>array_like</em>) – m^3/s, the bankfull or mean discharge; constraint: positive.</p></li>
+<li><p><strong>width_coefficient</strong> (<em>float</em><em> or </em><em>array_like</em>) – m^(1 - 3 width_exponent) s^width_exponent; constraint: positive.</p></li>
+<li><p><strong>width_exponent</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, about 0.5 downstream; constraint: nonnegative.</p></li>
+<li><p><strong>depth_coefficient</strong> (<em>float</em><em> or </em><em>array_like</em>) – m^(1 - 3 depth_exponent) s^depth_exponent; constraint: positive.</p></li>
+<li><p><strong>depth_exponent</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, about 0.4 downstream; constraint: nonnegative.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value: width [m], depth [m] and velocity [m/s] on the last axis.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>ndarray, shape (…, 3)</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Leopold and Maddock (1953): power laws fitted to gauging stations, with the velocity from continuity so that its
+coefficient and exponent are <code class="docutils literal notranslate"><span class="pre">1</span> <span class="pre">/</span> <span class="pre">(a</span> <span class="pre">c)</span></code> and <code class="docutils literal notranslate"><span class="pre">1</span> <span class="pre">-</span> <span class="pre">b</span> <span class="pre">-</span> <span class="pre">f</span></code>.
+Equation: <code class="docutils literal notranslate"><span class="pre">width</span> <span class="pre">=</span> <span class="pre">a</span> <span class="pre">*</span> <span class="pre">Q**b</span></code>, <code class="docutils literal notranslate"><span class="pre">depth</span> <span class="pre">=</span> <span class="pre">c</span> <span class="pre">*</span> <span class="pre">Q**f</span></code>, <code class="docutils literal notranslate"><span class="pre">velocity</span> <span class="pre">=</span> <span class="pre">Q</span> <span class="pre">/</span> <span class="pre">(width</span> <span class="pre">*</span> <span class="pre">depth)</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">downstream_hydraulic_geometry</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">downstream_hydraulic_geometry</span><span class="p">(</span><span class="mi">100</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">,</span> <span class="mf">0.25</span><span class="p">,</span> <span class="mf">0.4</span><span class="p">),</span> <span class="mi">6</span><span class="p">)</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
+<span class="go">[40.0, 1.577393, 1.584893]</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.dune_migration_rate">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">dune_migration_rate</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">sand_flux</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dune_height</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">bulk_density</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/aeolian.html#dune_migration_rate"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.dune_migration_rate" title="Link to this definition">#</a></dt>
+<dd><p>Migration rate of a dune that keeps its shape.</p>
+<p>Sand blown over the crest settles on the lee face, so a dune advances by the sand flux divided by its height; small
+dunes outrun large ones.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>sand_flux</strong> (<em>float</em><em> or </em><em>array_like</em>) – kg/(m s) across the crest; constraint: nonnegative.</p></li>
+<li><p><strong>dune_height</strong> (<em>float</em><em> or </em><em>array_like</em>) – m; constraint: positive.</p></li>
+<li><p><strong>bulk_density</strong> (<em>float</em><em> or </em><em>array_like</em>) – kg/m^3 of the deposited sand, about 1600; constraint: positive.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [m/s]. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Bagnold (1941): a two-dimensional dune of constant shape that traps all the sand crossing its crest.
+Equation: <code class="docutils literal notranslate"><span class="pre">sand_flux</span> <span class="pre">/</span> <span class="pre">(bulk_density</span> <span class="pre">*</span> <span class="pre">dune_height)</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">dune_migration_rate</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">dune_migration_rate</span><span class="p">(</span><span class="mf">0.016</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">1600</span><span class="p">))</span>
+<span class="go">1e-06</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.effective_discharge">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">effective_discharge</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">median_discharge</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">log_standard_deviation</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">rating_exponent</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/rivers.html#effective_discharge"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.effective_discharge" title="Link to this definition">#</a></dt>
+<dd><p>Effective discharge that carries the most sediment over time.</p>
+<p>Rare floods move the most sediment per event but ordinary flows happen far more often; their product peaks at a
+moderate, frequent flood that does most of the geomorphic work.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>median_discharge</strong> (<em>float</em><em> or </em><em>array_like</em>) – m^3/s; constraint: positive.</p></li>
+<li><p><strong>log_standard_deviation</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, standard deviation of the natural logarithm of discharge; constraint: nonnegative.</p></li>
+<li><p><strong>rating_exponent</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, <code class="docutils literal notranslate"><span class="pre">b</span></code> in the sediment rating <code class="docutils literal notranslate"><span class="pre">Qs</span> <span class="pre">=</span> <span class="pre">a</span> <span class="pre">Q**b</span></code>, usually 1.5-3; constraint: nonnegative.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [m^3/s]. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Wolman and Miller (1960), with a lognormal frequency of discharge and a power-law sediment rating; the maximum of
+<code class="docutils literal notranslate"><span class="pre">Q**b</span></code> times the lognormal density.
+Equation: <code class="docutils literal notranslate"><span class="pre">median_discharge</span> <span class="pre">*</span> <span class="pre">np.exp((rating_exponent</span> <span class="pre">-</span> <span class="pre">1)</span> <span class="pre">*</span> <span class="pre">log_standard_deviation**2)</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">effective_discharge</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">effective_discharge</span><span class="p">(</span><span class="mi">50</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">)),</span> <span class="mi">9</span><span class="p">)</span>
+<span class="go">135.914091423</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.ferguson_church_settling_velocity">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">ferguson_church_settling_velocity</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">diameter</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sediment_density</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fluid_density</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">kinematic_viscosity</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">gravity</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/sediment_transport.html#ferguson_church_settling_velocity"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.ferguson_church_settling_velocity" title="Link to this definition">#</a></dt>
+<dd><p>Settling velocity of natural sand grains at any size.</p>
+<p>One formula spans viscous settling of silt and drag-dominated settling of gravel, joining Stokes’s law to the
+turbulent limit.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>diameter</strong> (<em>float</em><em> or </em><em>array_like</em>) – m, sieve diameter; constraint: positive.</p></li>
+<li><p><strong>sediment_density</strong> (<em>float</em><em> or </em><em>array_like</em>) – kg/m^3; constraint: greater than fluid_density.</p></li>
+<li><p><strong>fluid_density</strong> (<em>float</em><em> or </em><em>array_like</em>) – kg/m^3; constraint: positive.</p></li>
+<li><p><strong>kinematic_viscosity</strong> (<em>float</em><em> or </em><em>array_like</em>) – m^2/s; constraint: positive.</p></li>
+<li><p><strong>gravity</strong> (<em>float</em><em> or </em><em>array_like</em>) – m/s^2; constraint: positive.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [m/s], positive downward. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Ferguson and Church (2004) with C1 = 18 and C2 = 1 for natural grains; Stokes’s law for fine grains and a constant
+drag coefficient for coarse ones; spheres need C2 = 0.4.
+Equation: <code class="docutils literal notranslate"><span class="pre">R</span> <span class="pre">*</span> <span class="pre">gravity</span> <span class="pre">*</span> <span class="pre">diameter**2</span> <span class="pre">/</span> <span class="pre">(18</span> <span class="pre">*</span> <span class="pre">kinematic_viscosity</span> <span class="pre">+</span> <span class="pre">np.sqrt(0.75</span> <span class="pre">*</span> <span class="pre">R</span> <span class="pre">*</span> <span class="pre">gravity</span> <span class="pre">*</span> <span class="pre">diameter**3))</span></code> with
+<code class="docutils literal notranslate"><span class="pre">R</span> <span class="pre">=</span> <span class="pre">sediment_density</span> <span class="pre">/</span> <span class="pre">fluid_density</span> <span class="pre">-</span> <span class="pre">1</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">ferguson_church_settling_velocity</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">ferguson_church_settling_velocity</span><span class="p">(</span><span class="mf">0.0001</span><span class="p">,</span> <span class="mi">2650</span><span class="p">,</span> <span class="mi">1000</span><span class="p">,</span> <span class="mf">1e-06</span><span class="p">,</span> <span class="mf">9.81</span><span class="p">)),</span> <span class="mi">14</span><span class="p">)</span>
+<span class="go">0.00753413002789</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.flint_slope">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">flint_slope</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">drainage_area</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">steepness_index</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">concavity</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/rivers.html#flint_slope"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.flint_slope" title="Link to this definition">#</a></dt>
+<dd><p>Flint’s power law of channel slope against drainage area.</p>
+<p>Along almost every river the slope falls as a power of the area drained, so a log-log plot of slope against area
+is a straight line whose slope is the concavity.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>drainage_area</strong> (<em>float</em><em> or </em><em>array_like</em>) – m^2; constraint: positive.</p></li>
+<li><p><strong>steepness_index</strong> (<em>float</em><em> or </em><em>array_like</em>) – m^(2 concavity), the channel steepness; constraint: nonnegative.</p></li>
+<li><p><strong>concavity</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, about 0.4-0.6; constraint: nonnegative.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [1]. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Flint (1974): below the colluvial-fluvial transition at about 1 km^2, in rivers without knickpoints or changes of
+lithology.
+Equation: <code class="docutils literal notranslate"><span class="pre">steepness_index</span> <span class="pre">*</span> <span class="pre">drainage_area**(-concavity)</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">flint_slope</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">flint_slope</span><span class="p">(</span><span class="mf">1000000.0</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">))</span>
+<span class="go">0.01</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.hack_length">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">hack_length</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">drainage_area</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">coefficient</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">exponent</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/rivers.html#hack_length"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.hack_length" title="Link to this definition">#</a></dt>
+<dd><p>Hack’s law of main-stream length against drainage area.</p>
+<p>Larger basins are longer than they are wide, because the main stream grows faster than the square root of the
+area it drains.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>drainage_area</strong> (<em>float</em><em> or </em><em>array_like</em>) – m^2; constraint: nonnegative.</p></li>
+<li><p><strong>coefficient</strong> (<em>float</em><em> or </em><em>array_like</em>) – m^(1 - 2 exponent), about 0.32 for an exponent of 0.6 in SI (1.4 in miles); constraint: positive.</p></li>
+<li><p><strong>exponent</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, about 0.6; constraint: positive.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [m]. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Hack (1957), from basins in Virginia and Maryland; the exponent drifts toward 0.5 in the largest basins.
+Equation: <code class="docutils literal notranslate"><span class="pre">coefficient</span> <span class="pre">*</span> <span class="pre">drainage_area**exponent</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">hack_length</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">hack_length</span><span class="p">(</span><span class="mf">1000000.0</span><span class="p">,</span> <span class="mf">0.32</span><span class="p">,</span> <span class="mf">0.6</span><span class="p">)),</span> <span class="mi">9</span><span class="p">)</span>
+<span class="go">1273.942945771</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.hilltop_curvature">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">hilltop_curvature</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">erosion_rate</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">diffusivity</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">rock_density</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">soil_density</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/hillslopes.html#hilltop_curvature"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.hilltop_curvature" title="Link to this definition">#</a></dt>
+<dd><p>Hilltop curvature of a diffusive hillslope in steady state.</p>
+<p>Where creep balances uniform lowering, faster erosion makes sharper ridges, so the curvature of a hilltop measures
+its erosion rate.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>erosion_rate</strong> (<em>float</em><em> or </em><em>array_like</em>) – m/s of bedrock lowering; constraint: nonnegative.</p></li>
+<li><p><strong>diffusivity</strong> (<em>float</em><em> or </em><em>array_like</em>) – m^2/s; constraint: positive.</p></li>
+<li><p><strong>rock_density</strong> (<em>float</em><em> or </em><em>array_like</em>) – kg/m^3; constraint: positive.</p></li>
+<li><p><strong>soil_density</strong> (<em>float</em><em> or </em><em>array_like</em>) – kg/m^3; constraint: positive.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [1/m], the second derivative of elevation, negative for a convex ridge. Scalar input returns a
+NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Roering, Perron and Kirchner (2007): steady state with linear creep at the divide, where the gradient is small.
+Equation: <code class="docutils literal notranslate"><span class="pre">-rock_density</span> <span class="pre">*</span> <span class="pre">erosion_rate</span> <span class="pre">/</span> <span class="pre">(soil_density</span> <span class="pre">*</span> <span class="pre">diffusivity)</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">hilltop_curvature</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">hilltop_curvature</span><span class="p">(</span><span class="mf">1e-12</span><span class="p">,</span> <span class="mf">1e-10</span><span class="p">,</span> <span class="mi">2600</span><span class="p">,</span> <span class="mi">1300</span><span class="p">))</span>
+<span class="go">-0.02</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.kawamura_sand_flux">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">kawamura_sand_flux</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">shear_velocity</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">threshold_shear_velocity</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">air_density</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">gravity</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">coefficient</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/aeolian.html#kawamura_sand_flux"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.kawamura_sand_flux" title="Link to this definition">#</a></dt>
+<dd><p>Kawamura’s saltation mass flux with a threshold.</p>
+<p>Below the threshold the wind moves no sand at all, and just above it only a little, which Bagnold’s cube law
+misses.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>shear_velocity</strong> (<em>float</em><em> or </em><em>array_like</em>) – m/s; constraint: nonnegative.</p></li>
+<li><p><strong>threshold_shear_velocity</strong> (<em>float</em><em> or </em><em>array_like</em>) – m/s, from <a class="reference internal" href="#earthsciencekit.geomorphology.threshold_shear_velocity" title="earthsciencekit.geomorphology.threshold_shear_velocity"><code class="xref py py-func docutils literal notranslate"><span class="pre">threshold_shear_velocity()</span></code></a>; constraint: nonnegative.</p></li>
+<li><p><strong>air_density</strong> (<em>float</em><em> or </em><em>array_like</em>) – kg/m^3; constraint: positive.</p></li>
+<li><p><strong>gravity</strong> (<em>float</em><em> or </em><em>array_like</em>) – m/s^2; constraint: positive.</p></li>
+<li><p><strong>coefficient</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, about 2.78; constraint: positive.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [kg/(m s)], zero below the threshold. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Kawamura (1951): steady saltation over a flat dry sand bed; tends to the cube law far above the threshold.
+Equation: <code class="docutils literal notranslate"><span class="pre">coefficient</span> <span class="pre">*</span> <span class="pre">air_density</span> <span class="pre">/</span> <span class="pre">gravity</span> <span class="pre">*</span> <span class="pre">np.maximum(u</span> <span class="pre">-</span> <span class="pre">ut,</span> <span class="pre">0)</span> <span class="pre">*</span> <span class="pre">(u</span> <span class="pre">+</span> <span class="pre">ut)**2</span></code> with
+<code class="docutils literal notranslate"><span class="pre">u</span> <span class="pre">=</span> <span class="pre">shear_velocity</span></code> and <code class="docutils literal notranslate"><span class="pre">ut</span> <span class="pre">=</span> <span class="pre">threshold_shear_velocity</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">kawamura_sand_flux</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">kawamura_sand_flux</span><span class="p">(</span><span class="mf">0.5</span><span class="p">,</span> <span class="mf">0.2</span><span class="p">,</span> <span class="mf">1.2</span><span class="p">,</span> <span class="mf">9.81</span><span class="p">,</span> <span class="mf">2.78</span><span class="p">)),</span> <span class="mi">13</span><span class="p">)</span>
+<span class="go">0.0499889908257</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.keulegan_mean_velocity">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">keulegan_mean_velocity</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">shear_velocity</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">depth</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">roughness_height</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/sediment_transport.html#keulegan_mean_velocity"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.keulegan_mean_velocity" title="Link to this definition">#</a></dt>
+<dd><p>Depth-averaged velocity of a rough turbulent channel flow.</p>
+<p>Integrating the logarithmic velocity profile over the depth turns a bed shear stress into the mean velocity a
+current meter would record.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>shear_velocity</strong> (<em>float</em><em> or </em><em>array_like</em>) – m/s; constraint: nonnegative.</p></li>
+<li><p><strong>depth</strong> (<em>float</em><em> or </em><em>array_like</em>) – m; constraint: greater than roughness_height / 11.</p></li>
+<li><p><strong>roughness_height</strong> (<em>float</em><em> or </em><em>array_like</em>) – m, Nikuradse’s equivalent sand roughness, about 2.5 grain diameters on a flat bed; constraint: positive.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [m/s]. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Keulegan (1938): fully rough flow in a wide channel with the von Karman constant 0.41; the depth should exceed
+the roughness several times.
+Equation: <code class="docutils literal notranslate"><span class="pre">shear_velocity</span> <span class="pre">/</span> <span class="pre">VON_KARMAN</span> <span class="pre">*</span> <span class="pre">np.log(11</span> <span class="pre">*</span> <span class="pre">depth</span> <span class="pre">/</span> <span class="pre">roughness_height)</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">keulegan_mean_velocity</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">keulegan_mean_velocity</span><span class="p">(</span><span class="mf">0.1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mf">0.022</span><span class="p">)),</span> <span class="mi">11</span><span class="p">)</span>
+<span class="go">1.68481836073</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.knickpoint_celerity">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">knickpoint_celerity</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">drainage_area</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">slope</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">erodibility</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">area_exponent</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">slope_exponent</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/rivers.html#knickpoint_celerity"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.knickpoint_celerity" title="Link to this definition">#</a></dt>
+<dd><p>Upstream migration speed of a knickpoint under stream power.</p>
+<p>A drop in base level travels up a river as a step that moves fastest on the large trunk streams and slows as it
+climbs into the headwaters.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>drainage_area</strong> (<em>float</em><em> or </em><em>array_like</em>) – m^2; constraint: positive.</p></li>
+<li><p><strong>slope</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, the channel slope at the knickpoint; constraint: positive.</p></li>
+<li><p><strong>erodibility</strong> (<em>float</em><em> or </em><em>array_like</em>) – m^(1 - 2 area_exponent)/s for a slope exponent of 1; constraint: nonnegative.</p></li>
+<li><p><strong>area_exponent</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1; constraint: nonnegative.</p></li>
+<li><p><strong>slope_exponent</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1; constraint: positive.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [m/s], horizontal and upstream. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Whipple and Tucker (1999), the characteristic speed of <a class="reference internal" href="#earthsciencekit.geomorphology.stream_power_erosion" title="earthsciencekit.geomorphology.stream_power_erosion"><code class="xref py py-func docutils literal notranslate"><span class="pre">stream_power_erosion()</span></code></a>; independent of the slope
+only when <code class="docutils literal notranslate"><span class="pre">slope_exponent</span> <span class="pre">=</span> <span class="pre">1</span></code>, where knickpoints keep their shape.
+Equation: <code class="docutils literal notranslate"><span class="pre">erodibility</span> <span class="pre">*</span> <span class="pre">drainage_area**area_exponent</span> <span class="pre">*</span> <span class="pre">slope**(slope_exponent</span> <span class="pre">-</span> <span class="pre">1)</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">knickpoint_celerity</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">knickpoint_celerity</span><span class="p">(</span><span class="mf">1000000.0</span><span class="p">,</span> <span class="mf">0.01</span><span class="p">,</span> <span class="mf">1e-10</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">,</span> <span class="mi">1</span><span class="p">)),</span> <span class="mi">18</span><span class="p">)</span>
+<span class="go">1e-07</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.luminescence_age">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">luminescence_age</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">equivalent_dose</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dose_rate</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/dating.html#luminescence_age"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.luminescence_age" title="Link to this definition">#</a></dt>
+<dd><p>Luminescence burial age of a sediment.</p>
+<p>Quartz and feldspar grains store the radiation dose received since sunlight last emptied their traps, which
+dates when a dune or flood deposit was buried.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>equivalent_dose</strong> (<em>float</em><em> or </em><em>array_like</em>) – Gy, the laboratory dose that reproduces the natural signal; constraint: nonnegative.</p></li>
+<li><p><strong>dose_rate</strong> (<em>float</em><em> or </em><em>array_like</em>) – Gy/s from the surrounding sediment and cosmic rays; constraint: positive.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [s]. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Aitken (1985): complete bleaching at deposition, a constant dose rate and no fading or saturation of the signal.
+Equation: <code class="docutils literal notranslate"><span class="pre">equivalent_dose</span> <span class="pre">/</span> <span class="pre">dose_rate</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">luminescence_age</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">luminescence_age</span><span class="p">(</span><span class="mi">50</span><span class="p">,</span> <span class="mf">2e-11</span><span class="p">))</span>
+<span class="go">2500000000000.0</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.meyer_peter_muller_transport">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">meyer_peter_muller_transport</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">shields_number</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">critical_shields_number</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/sediment_transport.html#meyer_peter_muller_transport"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.meyer_peter_muller_transport" title="Link to this definition">#</a></dt>
+<dd><p>Meyer-Peter and Müller dimensionless bedload transport rate.</p>
+<p>Bedload grows as the 3/2 power of the excess of the bed stress over its threshold, so a modest flood moves far
+more gravel than a long ordinary flow.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>shields_number</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, from <a class="reference internal" href="#earthsciencekit.geomorphology.shields_number" title="earthsciencekit.geomorphology.shields_number"><code class="xref py py-func docutils literal notranslate"><span class="pre">shields_number()</span></code></a>; constraint: nonnegative.</p></li>
+<li><p><strong>critical_shields_number</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, 0.047 in the original fit; constraint: nonnegative.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [1], the Einstein number, zero below the threshold. Scalar input returns a NumPy scalar; arrays
+broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Meyer-Peter and Müller (1948): flume data for well-sorted sand and gravel on a plane bed, with the skin friction
+part of the stress; Wong and Parker (2006) correct it to <code class="docutils literal notranslate"><span class="pre">3.97</span> <span class="pre">(theta</span> <span class="pre">-</span> <span class="pre">0.0495)**1.5</span></code>.
+Equation: <code class="docutils literal notranslate"><span class="pre">8</span> <span class="pre">*</span> <span class="pre">np.maximum(shields_number</span> <span class="pre">-</span> <span class="pre">critical_shields_number,</span> <span class="pre">0)**1.5</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">meyer_peter_muller_transport</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">meyer_peter_muller_transport</span><span class="p">(</span><span class="mf">0.147</span><span class="p">,</span> <span class="mf">0.047</span><span class="p">)),</span> <span class="mi">12</span><span class="p">)</span>
+<span class="go">0.252982212813</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.morphologic_age">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">morphologic_age</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">half_offset</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">maximum_gradient</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">far_field_gradient</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/dating.html#morphologic_age"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.morphologic_age" title="Link to this definition">#</a></dt>
+<dd><p>Morphologic age of a fault scarp from its steepest gradient.</p>
+<p>Measuring a scarp’s height and steepest slope gives the product of diffusivity and age, which dates the
+earthquake once the diffusivity is calibrated.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>half_offset</strong> (<em>float</em><em> or </em><em>array_like</em>) – m; constraint: positive.</p></li>
+<li><p><strong>maximum_gradient</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1; constraint: greater than far_field_gradient.</p></li>
+<li><p><strong>far_field_gradient</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1; constraint: real.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [m^2], the diffusivity times the age. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Hanks et al. (1984), inverting <a class="reference internal" href="#earthsciencekit.geomorphology.scarp_maximum_gradient" title="earthsciencekit.geomorphology.scarp_maximum_gradient"><code class="xref py py-func docutils literal notranslate"><span class="pre">scarp_maximum_gradient()</span></code></a>: one rupture, linear diffusion and no base-level
+change at the foot.
+Equation: <code class="docutils literal notranslate"><span class="pre">half_offset**2</span> <span class="pre">/</span> <span class="pre">(np.pi</span> <span class="pre">*</span> <span class="pre">(maximum_gradient</span> <span class="pre">-</span> <span class="pre">far_field_gradient)**2)</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">morphologic_age</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">morphologic_age</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mf">0.6</span><span class="p">,</span> <span class="mf">0.1</span><span class="p">)),</span> <span class="mi">11</span><span class="p">)</span>
+<span class="go">5.09295817894</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.nonlinear_hillslope_flux">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">nonlinear_hillslope_flux</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">diffusivity</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">gradient</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">critical_gradient</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/hillslopes.html#nonlinear_hillslope_flux"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.nonlinear_hillslope_flux" title="Link to this definition">#</a></dt>
+<dd><p>Nonlinear soil flux that diverges at a critical gradient.</p>
+<p>Steep slopes shed soil far faster than linear creep predicts, which is why hillslopes near their threshold angle
+become planar.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>diffusivity</strong> (<em>float</em><em> or </em><em>array_like</em>) – m^2/s; constraint: nonnegative.</p></li>
+<li><p><strong>gradient</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, the elevation gradient dz/dx; constraint: magnitude less than critical_gradient.</p></li>
+<li><p><strong>critical_gradient</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, about 1.25 on soil-mantled slopes; constraint: positive.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [m^2/s], positive toward increasing x. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Roering, Kirchner and Dietrich (1999): reduces to <a class="reference internal" href="#earthsciencekit.geomorphology.diffusive_hillslope_flux" title="earthsciencekit.geomorphology.diffusive_hillslope_flux"><code class="xref py py-func docutils literal notranslate"><span class="pre">diffusive_hillslope_flux()</span></code></a> on gentle slopes; landslides
+take over at the critical gradient.
+Equation: <code class="docutils literal notranslate"><span class="pre">-diffusivity</span> <span class="pre">*</span> <span class="pre">gradient</span> <span class="pre">/</span> <span class="pre">(1</span> <span class="pre">-</span> <span class="pre">(gradient</span> <span class="pre">/</span> <span class="pre">critical_gradient)**2)</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">nonlinear_hillslope_flux</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">nonlinear_hillslope_flux</span><span class="p">(</span><span class="mf">0.01</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">)),</span> <span class="mi">14</span><span class="p">)</span>
+<span class="go">-0.00666666666667</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.rouse_concentration">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">rouse_concentration</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">height</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">depth</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">reference_height</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">reference_concentration</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">rouse_number</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/sediment_transport.html#rouse_concentration"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.rouse_concentration" title="Link to this definition">#</a></dt>
+<dd><p>Rouse profile of suspended-sediment concentration.</p>
+<p>The balance of settling and turbulent mixing concentrates sediment near the bed, the more so the coarser the
+grains.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>height</strong> (<em>float</em><em> or </em><em>array_like</em>) – m above the bed; constraint: between reference_height and depth.</p></li>
+<li><p><strong>depth</strong> (<em>float</em><em> or </em><em>array_like</em>) – m; constraint: greater than reference_height.</p></li>
+<li><p><strong>reference_height</strong> (<em>float</em><em> or </em><em>array_like</em>) – m, where the concentration is known; constraint: positive.</p></li>
+<li><p><strong>reference_concentration</strong> (<em>float</em><em> or </em><em>array_like</em>) – Any concentration unit, at the reference height; constraint: nonnegative.</p></li>
+<li><p><strong>rouse_number</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, from <a class="reference internal" href="#earthsciencekit.geomorphology.rouse_number" title="earthsciencekit.geomorphology.rouse_number"><code class="xref py py-func docutils literal notranslate"><span class="pre">rouse_number()</span></code></a>; constraint: nonnegative.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value in the unit of reference_concentration. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Rouse (1937): steady uniform flow with a parabolic eddy diffusivity and dilute suspension; zero at the surface.
+Equation: <code class="docutils literal notranslate"><span class="pre">reference_concentration</span> <span class="pre">*</span> <span class="pre">((depth</span> <span class="pre">-</span> <span class="pre">height)</span> <span class="pre">/</span> <span class="pre">height</span> <span class="pre">*</span> <span class="pre">reference_height</span> <span class="pre">/</span> <span class="pre">(depth</span> <span class="pre">-</span> <span class="pre">reference_height))**rouse_number</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">rouse_concentration</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">rouse_concentration</span><span class="p">(</span><span class="mf">0.5</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mf">0.05</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">)),</span> <span class="mi">12</span><span class="p">)</span>
+<span class="go">0.105263157895</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.rouse_number">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">rouse_number</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">settling_velocity</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">shear_velocity</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/sediment_transport.html#rouse_number"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.rouse_number" title="Link to this definition">#</a></dt>
+<dd><p>Rouse number of suspended sediment.</p>
+<p>Settling pulls grains down while turbulence mixes them up; the ratio of the two sets how evenly they fill the
+flow.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>settling_velocity</strong> (<em>float</em><em> or </em><em>array_like</em>) – m/s; constraint: nonnegative.</p></li>
+<li><p><strong>shear_velocity</strong> (<em>float</em><em> or </em><em>array_like</em>) – m/s; constraint: positive.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [1]: below about 0.8 the load is nearly uniform, above about 2.5 it is bedload. Scalar input
+returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Rouse (1937), with the eddy diffusivity of sediment equal to that of momentum and the von Karman constant 0.41.
+Equation: <code class="docutils literal notranslate"><span class="pre">settling_velocity</span> <span class="pre">/</span> <span class="pre">(VON_KARMAN</span> <span class="pre">*</span> <span class="pre">shear_velocity)</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">rouse_number</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">rouse_number</span><span class="p">(</span><span class="mf">0.041</span><span class="p">,</span> <span class="mf">0.1</span><span class="p">))</span>
+<span class="go">1.0</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.scarp_elevation">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">scarp_elevation</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">distance</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">half_offset</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">diffusivity</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">time</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">far_field_gradient</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/hillslopes.html#scarp_elevation"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.scarp_elevation" title="Link to this definition">#</a></dt>
+<dd><p>Elevation across a fault scarp degraded by linear diffusion.</p>
+<p>A fresh step in the land rounds off at a rate set by the hillslope diffusivity, so its shape records its age.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>distance</strong> (<em>float</em><em> or </em><em>array_like</em>) – m from the scarp midpoint, positive toward the upthrown side; constraint: real.</p></li>
+<li><p><strong>half_offset</strong> (<em>float</em><em> or </em><em>array_like</em>) – m, half the vertical offset of the initial step; constraint: nonnegative.</p></li>
+<li><p><strong>diffusivity</strong> (<em>float</em><em> or </em><em>array_like</em>) – m^2/s; constraint: nonnegative.</p></li>
+<li><p><strong>time</strong> (<em>float</em><em> or </em><em>array_like</em>) – s since the scarp formed; constraint: nonnegative.</p></li>
+<li><p><strong>far_field_gradient</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, the regional slope on both sides; constraint: real.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [m] relative to the midpoint. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Culling (1960) and Hanks et al. (1984): a vertical step on a uniform slope degraded by linear diffusion without
+base-level change; a fresh step (<code class="docutils literal notranslate"><span class="pre">diffusivity</span> <span class="pre">*</span> <span class="pre">time</span> <span class="pre">=</span> <span class="pre">0</span></code>) is returned exactly.
+Equation: <code class="docutils literal notranslate"><span class="pre">half_offset</span> <span class="pre">*</span> <span class="pre">erf(distance</span> <span class="pre">/</span> <span class="pre">(2</span> <span class="pre">*</span> <span class="pre">np.sqrt(diffusivity</span> <span class="pre">*</span> <span class="pre">time)))</span> <span class="pre">+</span> <span class="pre">far_field_gradient</span> <span class="pre">*</span> <span class="pre">distance</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">scarp_elevation</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">scarp_elevation</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mf">0.25</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mf">0.1</span><span class="p">)),</span> <span class="mi">11</span><span class="p">)</span>
+<span class="go">1.7854015859</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.scarp_maximum_gradient">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">scarp_maximum_gradient</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">half_offset</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">diffusivity</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">time</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">far_field_gradient</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/hillslopes.html#scarp_maximum_gradient"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.scarp_maximum_gradient" title="Link to this definition">#</a></dt>
+<dd><p>Steepest gradient of a diffusively degraded fault scarp.</p>
+<p>The midpoint slope of a scarp falls as the inverse square root of its age, the measurement behind morphologic
+dating.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>half_offset</strong> (<em>float</em><em> or </em><em>array_like</em>) – m; constraint: nonnegative.</p></li>
+<li><p><strong>diffusivity</strong> (<em>float</em><em> or </em><em>array_like</em>) – m^2/s; constraint: positive.</p></li>
+<li><p><strong>time</strong> (<em>float</em><em> or </em><em>array_like</em>) – s; constraint: positive.</p></li>
+<li><p><strong>far_field_gradient</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1; constraint: real.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [1], the gradient at the scarp midpoint. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Hanks et al. (1984), the derivative of <a class="reference internal" href="#earthsciencekit.geomorphology.scarp_elevation" title="earthsciencekit.geomorphology.scarp_elevation"><code class="xref py py-func docutils literal notranslate"><span class="pre">scarp_elevation()</span></code></a> at its midpoint; same assumptions.
+Equation: <code class="docutils literal notranslate"><span class="pre">half_offset</span> <span class="pre">/</span> <span class="pre">np.sqrt(np.pi</span> <span class="pre">*</span> <span class="pre">diffusivity</span> <span class="pre">*</span> <span class="pre">time)</span> <span class="pre">+</span> <span class="pre">far_field_gradient</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">scarp_maximum_gradient</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">scarp_maximum_gradient</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mf">0.25</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mf">0.1</span><span class="p">)),</span> <span class="mi">11</span><span class="p">)</span>
+<span class="go">1.2283791671</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.shear_velocity">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">shear_velocity</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">shear_stress</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">density</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/sediment_transport.html#shear_velocity"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.shear_velocity" title="Link to this definition">#</a></dt>
+<dd><p>Shear velocity of a flow over its bed.</p>
+<p>The bed shear stress expressed as a velocity sets the scale of near-bed turbulence.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>shear_stress</strong> (<em>float</em><em> or </em><em>array_like</em>) – Pa; constraint: nonnegative.</p></li>
+<li><p><strong>density</strong> (<em>float</em><em> or </em><em>array_like</em>) – kg/m^3 of the fluid; constraint: positive.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [m/s]. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>A definition; it applies to any turbulent boundary layer, in water or air.
+Equation: <code class="docutils literal notranslate"><span class="pre">np.sqrt(shear_stress</span> <span class="pre">/</span> <span class="pre">density)</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">shear_velocity</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">shear_velocity</span><span class="p">(</span><span class="mf">19.62</span><span class="p">,</span> <span class="mi">1000</span><span class="p">)),</span> <span class="mi">12</span><span class="p">)</span>
+<span class="go">0.140071410359</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.shields_number">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">shields_number</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">shear_stress</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">diameter</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sediment_density</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fluid_density</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">gravity</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/sediment_transport.html#shields_number"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.shields_number" title="Link to this definition">#</a></dt>
+<dd><p>Shields number, the dimensionless bed shear stress.</p>
+<p>The ratio of the force that drives a grain to the submerged weight that holds it decides whether the bed moves.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>shear_stress</strong> (<em>float</em><em> or </em><em>array_like</em>) – Pa; constraint: nonnegative.</p></li>
+<li><p><strong>diameter</strong> (<em>float</em><em> or </em><em>array_like</em>) – m; constraint: positive.</p></li>
+<li><p><strong>sediment_density</strong> (<em>float</em><em> or </em><em>array_like</em>) – kg/m^3; constraint: greater than fluid_density.</p></li>
+<li><p><strong>fluid_density</strong> (<em>float</em><em> or </em><em>array_like</em>) – kg/m^3; constraint: positive.</p></li>
+<li><p><strong>gravity</strong> (<em>float</em><em> or </em><em>array_like</em>) – m/s^2; constraint: positive.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [1]. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Shields (1936): uniform cohesionless grains on a nearly flat bed.
+Equation: <code class="docutils literal notranslate"><span class="pre">shear_stress</span> <span class="pre">/</span> <span class="pre">((sediment_density</span> <span class="pre">-</span> <span class="pre">fluid_density)</span> <span class="pre">*</span> <span class="pre">gravity</span> <span class="pre">*</span> <span class="pre">diameter)</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">shields_number</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">shields_number</span><span class="p">(</span><span class="mf">19.62</span><span class="p">,</span> <span class="mf">0.01</span><span class="p">,</span> <span class="mi">2650</span><span class="p">,</span> <span class="mi">1000</span><span class="p">,</span> <span class="mf">9.81</span><span class="p">)),</span> <span class="mi">12</span><span class="p">)</span>
+<span class="go">0.121212121212</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.simulate_river_profile">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">simulate_river_profile</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">distance</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">drainage_area</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">uplift_rate</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">erodibility</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">time</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">area_exponent</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.5</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">slope_exponent</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">initial_elevation</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/rivers.html#simulate_river_profile"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.simulate_river_profile" title="Link to this definition">#</a></dt>
+<dd><p>Detachment-limited river long profile under uplift and stream-power incision.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>distance</strong> (<em>array_like</em><em>, </em><em>shape</em><em> (</em><em>m</em><em>,</em><em>)</em><em>, </em><em>m &gt;= 2</em>) – Strictly increasing distance upstream of the outlet, outlet first [m].</p></li>
+<li><p><strong>drainage_area</strong> (<em>array_like</em><em>, </em><em>shape</em><em> (</em><em>m</em><em>,</em><em>)</em>) – Positive drainage area at each node [m^2].</p></li>
+<li><p><strong>uplift_rate</strong> (<em>float</em>) – Nonnegative scalar rock uplift rate relative to the fixed outlet [m/s].</p></li>
+<li><p><strong>erodibility</strong> (<em>float</em>) – Positive scalar stream-power erodibility [m^(1 - 2 area_exponent)/s for a slope exponent of 1].</p></li>
+<li><p><strong>time</strong> (<em>array_like</em>) – Nonnegative strictly increasing output times [s]; the initial state belongs to the first sample.</p></li>
+<li><p><strong>area_exponent</strong> (<em>float</em><em>, </em><em>optional</em>) – Nonnegative scalar <code class="docutils literal notranslate"><span class="pre">m</span></code> [1].</p></li>
+<li><p><strong>slope_exponent</strong> (<em>float</em><em>, </em><em>optional</em>) – Positive scalar <code class="docutils literal notranslate"><span class="pre">n</span></code> [1].</p></li>
+<li><p><strong>initial_elevation</strong> (<em>array_like</em><em>, </em><em>shape</em><em> (</em><em>m</em><em>,</em><em>)</em><em>, </em><em>optional</em>) – Elevation at the first sample [m], flat at zero by default; the outlet keeps its value throughout. Pass the
+steady profile for one uplift rate with another to send a knickpoint upstream.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Relief (highest node above the outlet) [m], mean elevation of the nodes [m] and the elevation of every node
+[m], labeled elevation_&lt;node&gt; from the outlet.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference internal" href="results.html#earthsciencekit.results.TimeSeries" title="earthsciencekit.results.TimeSeries">TimeSeries</a></p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Solves <code class="docutils literal notranslate"><span class="pre">dz/dt</span> <span class="pre">=</span> <span class="pre">U</span> <span class="pre">-</span> <span class="pre">K</span> <span class="pre">A**m</span> <span class="pre">max(dz/dx,</span> <span class="pre">0)**n</span></code> by the method of lines, with the slope of each node taken toward
+its downstream neighbour (first-order upwind, since knickpoints travel upstream) and <code class="docutils literal notranslate"><span class="pre">integrators.integrate_ode</span></code>
+(BDF) in time. The outlet is a fixed base level; reversed slopes do not erode, and there is no sediment flux,
+erosion threshold, hillslope coupling, channel-width change or isostasy. The upwind scheme smears a knickpoint over
+a few nodes.</p>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.soil_production_rate">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">soil_production_rate</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">soil_depth</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">maximum_rate</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">decay_depth</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/hillslopes.html#soil_production_rate"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.soil_production_rate" title="Link to this definition">#</a></dt>
+<dd><p>Exponential soil production function.</p>
+<p>Bedrock turns into soil fastest where it is bare and more slowly under a thick soil that shields it, which keeps
+soil-mantled hillslopes in balance.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>soil_depth</strong> (<em>float</em><em> or </em><em>array_like</em>) – m, vertical thickness of mobile soil; constraint: nonnegative.</p></li>
+<li><p><strong>maximum_rate</strong> (<em>float</em><em> or </em><em>array_like</em>) – m/s of bedrock lowering under bare ground; constraint: nonnegative.</p></li>
+<li><p><strong>decay_depth</strong> (<em>float</em><em> or </em><em>array_like</em>) – m, about 0.5 m; constraint: positive.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [m/s] of bedrock converted to soil. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Heimsath et al. (1997), from cosmogenic nuclides under soils of a few metres at most; some sites show a humped
+function with a maximum under a thin soil.
+Equation: <code class="docutils literal notranslate"><span class="pre">maximum_rate</span> <span class="pre">*</span> <span class="pre">np.exp(-soil_depth</span> <span class="pre">/</span> <span class="pre">decay_depth)</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">soil_production_rate</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">soil_production_rate</span><span class="p">(</span><span class="mf">0.5</span><span class="p">,</span> <span class="mf">1e-11</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">)),</span> <span class="mi">23</span><span class="p">)</span>
+<span class="go">3.67879441171e-12</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.steady_state_erosion_rate">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">steady_state_erosion_rate</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">concentration</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">production_rate</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">decay_constant</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">density</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">attenuation_length</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/dating.html#steady_state_erosion_rate"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.steady_state_erosion_rate" title="Link to this definition">#</a></dt>
+<dd><p>Erosion rate from a steady-state cosmogenic-nuclide concentration.</p>
+<p>A surface that has eroded steadily for long enough carries a concentration inversely proportional to its erosion
+rate, the basis of catchment-wide denudation rates from river sand.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>concentration</strong> (<em>float</em><em> or </em><em>array_like</em>) – atoms/kg; constraint: positive, at most production_rate / decay_constant.</p></li>
+<li><p><strong>production_rate</strong> (<em>float</em><em> or </em><em>array_like</em>) – atoms/(kg s); constraint: positive.</p></li>
+<li><p><strong>decay_constant</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1/s; constraint: nonnegative.</p></li>
+<li><p><strong>density</strong> (<em>float</em><em> or </em><em>array_like</em>) – kg/m^3; constraint: positive.</p></li>
+<li><p><strong>attenuation_length</strong> (<em>float</em><em> or </em><em>array_like</em>) – kg/m^2; constraint: positive.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [m/s]. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Lal (1991), the inverse of <a class="reference internal" href="#earthsciencekit.geomorphology.cosmogenic_concentration" title="earthsciencekit.geomorphology.cosmogenic_concentration"><code class="xref py py-func docutils literal notranslate"><span class="pre">cosmogenic_concentration()</span></code></a> at long times; valid once the surface has been
+exposed for several times <code class="docutils literal notranslate"><span class="pre">attenuation_length</span> <span class="pre">/</span> <span class="pre">(density</span> <span class="pre">*</span> <span class="pre">erosion_rate)</span></code>.
+Equation: <code class="docutils literal notranslate"><span class="pre">(production_rate</span> <span class="pre">/</span> <span class="pre">concentration</span> <span class="pre">-</span> <span class="pre">decay_constant)</span> <span class="pre">*</span> <span class="pre">attenuation_length</span> <span class="pre">/</span> <span class="pre">density</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">steady_state_erosion_rate</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">steady_state_erosion_rate</span><span class="p">(</span><span class="mi">100</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mf">0.05</span><span class="p">,</span> <span class="mi">2000</span><span class="p">,</span> <span class="mi">1600</span><span class="p">))</span>
+<span class="go">0.04</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.steady_state_slope">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">steady_state_slope</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">uplift_rate</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">drainage_area</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">erodibility</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">area_exponent</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">slope_exponent</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/rivers.html#steady_state_slope"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.steady_state_slope" title="Link to this definition">#</a></dt>
+<dd><p>Channel slope at which stream-power incision balances uplift.</p>
+<p>A graded bedrock river steepens until it cuts down as fast as the rock rises, so its slope falls with drainage
+area along a concave profile.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>uplift_rate</strong> (<em>float</em><em> or </em><em>array_like</em>) – m/s relative to base level; constraint: nonnegative.</p></li>
+<li><p><strong>drainage_area</strong> (<em>float</em><em> or </em><em>array_like</em>) – m^2; constraint: positive.</p></li>
+<li><p><strong>erodibility</strong> (<em>float</em><em> or </em><em>array_like</em>) – m^(1 - 2 area_exponent)/s for a slope exponent of 1; constraint: positive.</p></li>
+<li><p><strong>area_exponent</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1; constraint: nonnegative.</p></li>
+<li><p><strong>slope_exponent</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1; constraint: positive.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [1]. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Steady state of <a class="reference internal" href="#earthsciencekit.geomorphology.stream_power_erosion" title="earthsciencekit.geomorphology.stream_power_erosion"><code class="xref py py-func docutils literal notranslate"><span class="pre">stream_power_erosion()</span></code></a> under uniform uplift; the slope follows Flint’s law with concavity
+<code class="docutils literal notranslate"><span class="pre">area_exponent</span> <span class="pre">/</span> <span class="pre">slope_exponent</span></code>.
+Equation: <code class="docutils literal notranslate"><span class="pre">(uplift_rate</span> <span class="pre">/</span> <span class="pre">(erodibility</span> <span class="pre">*</span> <span class="pre">drainage_area**area_exponent))**(1</span> <span class="pre">/</span> <span class="pre">slope_exponent)</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">steady_state_slope</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">steady_state_slope</span><span class="p">(</span><span class="mf">1e-09</span><span class="p">,</span> <span class="mf">1000000.0</span><span class="p">,</span> <span class="mf">1e-10</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
+<span class="go">0.01</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.stokes_settling_velocity">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">stokes_settling_velocity</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">diameter</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sediment_density</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fluid_density</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">viscosity</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">gravity</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/sediment_transport.html#stokes_settling_velocity"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.stokes_settling_velocity" title="Link to this definition">#</a></dt>
+<dd><p>Stokes settling velocity of a small sphere.</p>
+<p>Fine grains fall so slowly that viscosity alone resists them, which is why silt and clay stay in suspension.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>diameter</strong> (<em>float</em><em> or </em><em>array_like</em>) – m; constraint: positive.</p></li>
+<li><p><strong>sediment_density</strong> (<em>float</em><em> or </em><em>array_like</em>) – kg/m^3; constraint: greater than fluid_density.</p></li>
+<li><p><strong>fluid_density</strong> (<em>float</em><em> or </em><em>array_like</em>) – kg/m^3; constraint: positive.</p></li>
+<li><p><strong>viscosity</strong> (<em>float</em><em> or </em><em>array_like</em>) – Pa s, dynamic viscosity of the fluid; constraint: positive.</p></li>
+<li><p><strong>gravity</strong> (<em>float</em><em> or </em><em>array_like</em>) – m/s^2; constraint: positive.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [m/s], positive downward. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Stokes (1851): a smooth sphere at particle Reynolds number below about 1, roughly quartz finer than 0.1 mm in water.
+Equation: <code class="docutils literal notranslate"><span class="pre">(sediment_density</span> <span class="pre">-</span> <span class="pre">fluid_density)</span> <span class="pre">*</span> <span class="pre">gravity</span> <span class="pre">*</span> <span class="pre">diameter**2</span> <span class="pre">/</span> <span class="pre">(18</span> <span class="pre">*</span> <span class="pre">viscosity)</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">stokes_settling_velocity</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">stokes_settling_velocity</span><span class="p">(</span><span class="mf">0.0001</span><span class="p">,</span> <span class="mi">2650</span><span class="p">,</span> <span class="mi">1000</span><span class="p">,</span> <span class="mf">0.001</span><span class="p">,</span> <span class="mf">9.81</span><span class="p">)),</span> <span class="mi">14</span><span class="p">)</span>
+<span class="go">0.0089925</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.strahler_order">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">strahler_order</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">downstream</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/rivers.html#strahler_order"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.strahler_order" title="Link to this definition">#</a></dt>
+<dd><p>Strahler order of every link in a river network.</p>
+<p>Ordering streams from the headwaters down, rising by one only where two streams of equal order meet, gives the
+network a hierarchy whose counts and lengths follow Horton’s laws.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>downstream</strong> (<em>array_like</em><em>, </em><em>shape</em><em> (</em><em>n</em><em>,</em><em>)</em>) – Index of the link each link drains into, -1 at an outlet; constraint: integer vector forming a tree.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [1], the order of each link, 1 for a source.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>ndarray, shape (n,)</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Strahler (1952, 1957): a link takes the highest order among those draining into it, plus one when two or more
+share that highest order; several outlets are allowed.
+Equation: <code class="docutils literal notranslate"><span class="pre">order</span> <span class="pre">=</span> <span class="pre">max(upstream</span> <span class="pre">orders)</span> <span class="pre">+</span> <span class="pre">(count</span> <span class="pre">of</span> <span class="pre">that</span> <span class="pre">maximum</span> <span class="pre">&gt;=</span> <span class="pre">2)</span></code>, 1 at sources.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">strahler_order</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">strahler_order</span><span class="p">([</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">3</span><span class="p">]),</span> <span class="mi">6</span><span class="p">)</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
+<span class="go">[1.0, 1.0, 2.0, 1.0, 2.0, 1.0]</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.stream_power_erosion">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">stream_power_erosion</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">drainage_area</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">slope</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">erodibility</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">area_exponent</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">slope_exponent</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/rivers.html#stream_power_erosion"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.stream_power_erosion" title="Link to this definition">#</a></dt>
+<dd><p>Bedrock incision rate of the stream-power law.</p>
+<p>A river cuts its bed faster where it carries more water down a steeper slope, the rule behind most models of
+mountain landscapes.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>drainage_area</strong> (<em>float</em><em> or </em><em>array_like</em>) – m^2, the area upstream, a proxy for discharge; constraint: positive.</p></li>
+<li><p><strong>slope</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, tangent of the channel slope; constraint: nonnegative.</p></li>
+<li><p><strong>erodibility</strong> (<em>float</em><em> or </em><em>array_like</em>) – m^(1 - 2 area_exponent)/s for a slope exponent of 1; constraint: nonnegative.</p></li>
+<li><p><strong>area_exponent</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, <code class="docutils literal notranslate"><span class="pre">m</span></code>, about 0.5; constraint: nonnegative.</p></li>
+<li><p><strong>slope_exponent</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, <code class="docutils literal notranslate"><span class="pre">n</span></code>, about 1; constraint: positive.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [m/s] of bed lowering. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Howard and Kerby (1983): detachment-limited bedrock channels, with discharge and width folded into powers of the
+area; no threshold, sediment cover or tools effect.
+Equation: <code class="docutils literal notranslate"><span class="pre">erodibility</span> <span class="pre">*</span> <span class="pre">drainage_area**area_exponent</span> <span class="pre">*</span> <span class="pre">slope**slope_exponent</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">stream_power_erosion</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">stream_power_erosion</span><span class="p">(</span><span class="mf">1000000.0</span><span class="p">,</span> <span class="mf">0.01</span><span class="p">,</span> <span class="mf">1e-10</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">,</span> <span class="mi">1</span><span class="p">)),</span> <span class="mi">20</span><span class="p">)</span>
+<span class="go">1e-09</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="earthsciencekit.geomorphology.threshold_shear_velocity">
+<span class="sig-prename descclassname"><span class="pre">earthsciencekit.geomorphology.</span></span><span class="sig-name descname"><span class="pre">threshold_shear_velocity</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">diameter</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sediment_density</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">air_density</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">gravity</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">coefficient</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/earthsciencekit/geomorphology/systems/aeolian.html#threshold_shear_velocity"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#earthsciencekit.geomorphology.threshold_shear_velocity" title="Link to this definition">#</a></dt>
+<dd><p>Fluid threshold shear velocity for wind to lift sand.</p>
+<p>Wind starts to move sand once the drag on a grain overcomes its weight, which takes a stronger wind for coarser
+grains.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>diameter</strong> (<em>float</em><em> or </em><em>array_like</em>) – m; constraint: positive.</p></li>
+<li><p><strong>sediment_density</strong> (<em>float</em><em> or </em><em>array_like</em>) – kg/m^3; constraint: greater than air_density.</p></li>
+<li><p><strong>air_density</strong> (<em>float</em><em> or </em><em>array_like</em>) – kg/m^3; constraint: positive.</p></li>
+<li><p><strong>gravity</strong> (<em>float</em><em> or </em><em>array_like</em>) – m/s^2; constraint: positive.</p></li>
+<li><p><strong>coefficient</strong> (<em>float</em><em> or </em><em>array_like</em>) – 1, about 0.1 for the fluid threshold and 0.08 for the lower impact threshold; constraint: positive.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Model value [m/s]. Scalar input returns a NumPy scalar; arrays broadcast.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>numpy scalar or ndarray</p>
+</dd>
+</dl>
+<p class="rubric">Notes</p>
+<p>Bagnold (1941): dry cohesionless sand coarser than about 0.1 mm; moisture, crusts and fine grains raise the
+threshold.
+Equation: <code class="docutils literal notranslate"><span class="pre">coefficient</span> <span class="pre">*</span> <span class="pre">np.sqrt((sediment_density</span> <span class="pre">-</span> <span class="pre">air_density)</span> <span class="pre">/</span> <span class="pre">air_density</span> <span class="pre">*</span> <span class="pre">gravity</span> <span class="pre">*</span> <span class="pre">diameter)</span></code>.
+Invalid, empty, nonreal or nonfinite inputs raise ValueError.
+NumPy broadcasting applies; singular and overflowing outputs raise ValueError.</p>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">earthsciencekit.geomorphology</span><span class="w"> </span><span class="kn">import</span> <span class="n">threshold_shear_velocity</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">threshold_shear_velocity</span><span class="p">(</span><span class="mf">0.00025</span><span class="p">,</span> <span class="mi">2650</span><span class="p">,</span> <span class="mf">1.2</span><span class="p">,</span> <span class="mf">9.81</span><span class="p">,</span> <span class="mf">0.1</span><span class="p">)),</span> <span class="mi">12</span><span class="p">)</span>
+<span class="go">0.232668970858</span>
+</pre></div>
+</div>
+</dd></dl>
+
+</section>
+
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="glaciology.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">earthsciencekit.glaciology</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="integrators.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">earthsciencekit.integrators</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.bagnold_sand_flux"><code class="docutils literal notranslate"><span class="pre">bagnold_sand_flux()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.bed_shear_stress"><code class="docutils literal notranslate"><span class="pre">bed_shear_stress()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.bedload_flux"><code class="docutils literal notranslate"><span class="pre">bedload_flux()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.chi_coordinate"><code class="docutils literal notranslate"><span class="pre">chi_coordinate()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.cosmogenic_concentration"><code class="docutils literal notranslate"><span class="pre">cosmogenic_concentration()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.cosmogenic_production_at_depth"><code class="docutils literal notranslate"><span class="pre">cosmogenic_production_at_depth()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.critical_shields_number"><code class="docutils literal notranslate"><span class="pre">critical_shields_number()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.diffusive_hillslope_flux"><code class="docutils literal notranslate"><span class="pre">diffusive_hillslope_flux()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.dimensionless_grain_size"><code class="docutils literal notranslate"><span class="pre">dimensionless_grain_size()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.downstream_hydraulic_geometry"><code class="docutils literal notranslate"><span class="pre">downstream_hydraulic_geometry()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.dune_migration_rate"><code class="docutils literal notranslate"><span class="pre">dune_migration_rate()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.effective_discharge"><code class="docutils literal notranslate"><span class="pre">effective_discharge()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.ferguson_church_settling_velocity"><code class="docutils literal notranslate"><span class="pre">ferguson_church_settling_velocity()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.flint_slope"><code class="docutils literal notranslate"><span class="pre">flint_slope()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.hack_length"><code class="docutils literal notranslate"><span class="pre">hack_length()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.hilltop_curvature"><code class="docutils literal notranslate"><span class="pre">hilltop_curvature()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.kawamura_sand_flux"><code class="docutils literal notranslate"><span class="pre">kawamura_sand_flux()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.keulegan_mean_velocity"><code class="docutils literal notranslate"><span class="pre">keulegan_mean_velocity()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.knickpoint_celerity"><code class="docutils literal notranslate"><span class="pre">knickpoint_celerity()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.luminescence_age"><code class="docutils literal notranslate"><span class="pre">luminescence_age()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.meyer_peter_muller_transport"><code class="docutils literal notranslate"><span class="pre">meyer_peter_muller_transport()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.morphologic_age"><code class="docutils literal notranslate"><span class="pre">morphologic_age()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.nonlinear_hillslope_flux"><code class="docutils literal notranslate"><span class="pre">nonlinear_hillslope_flux()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.rouse_concentration"><code class="docutils literal notranslate"><span class="pre">rouse_concentration()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.rouse_number"><code class="docutils literal notranslate"><span class="pre">rouse_number()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.scarp_elevation"><code class="docutils literal notranslate"><span class="pre">scarp_elevation()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.scarp_maximum_gradient"><code class="docutils literal notranslate"><span class="pre">scarp_maximum_gradient()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.shear_velocity"><code class="docutils literal notranslate"><span class="pre">shear_velocity()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.shields_number"><code class="docutils literal notranslate"><span class="pre">shields_number()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.simulate_river_profile"><code class="docutils literal notranslate"><span class="pre">simulate_river_profile()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.soil_production_rate"><code class="docutils literal notranslate"><span class="pre">soil_production_rate()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.steady_state_erosion_rate"><code class="docutils literal notranslate"><span class="pre">steady_state_erosion_rate()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.steady_state_slope"><code class="docutils literal notranslate"><span class="pre">steady_state_slope()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.stokes_settling_velocity"><code class="docutils literal notranslate"><span class="pre">stokes_settling_velocity()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.strahler_order"><code class="docutils literal notranslate"><span class="pre">strahler_order()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.stream_power_erosion"><code class="docutils literal notranslate"><span class="pre">stream_power_erosion()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#earthsciencekit.geomorphology.threshold_shear_velocity"><code class="docutils literal notranslate"><span class="pre">threshold_shear_velocity()</span></code></a></li>
+</ul>
+  </nav></div>
+
+  <div class="sidebar-secondary-item">
+
+  <div class="tocsection sourcelink">
+    <a href="../_sources/api/geomorphology.rst.txt">
+      <i class="fa-solid fa-file-lines"></i> Show Source
+    </a>
+  </div>
+</div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  
+  <script defer src="../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.26.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

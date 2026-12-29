@@ -228,14 +228,31 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. raw:: html
 
+    <div class="sphx-glr-thumbcontainer" tooltip="L. E. Scriven solved the growth of a bubble that feeds on gas diffusing out of a supersaturated liquid. The radius grows as 2 beta sqrt(D t), and the constant beta depends on the supersaturation and on the flow the expanding bubble pushes into the liquid. In a magma that has just risen from 200 to 50 MPa, water held at the old pressure diffuses into bubbles. Each bubble grows until its share of the melt is saturated again, and the magma ends up 40 % gas by volume.">
+
+.. only:: html
+
+  .. image:: /api/gallery/volcanology/images/thumb/sphx_glr_plot_13_scriven_bubble_growth_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/volcanology/plot_13_scriven_bubble_growth`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Scriven's bubble growth (1959)</div>
+    </div>
+
+
+.. raw:: html
+
     <div class="sphx-glr-thumbcontainer" tooltip="Louis Nicolaysen showed how to date a rock without knowing how much daughter it started with. Minerals that crystallized together share the initial 87Sr/86Sr but take up different amounts of rubidium. As 87Rb decays they move along lines of slope one, so at any time they lie on a straight isochron whose slope gives the age and whose intercept gives the initial ratio.">
 
 .. only:: html
 
-  .. image:: /api/gallery/volcanology/images/thumb/sphx_glr_plot_13_nicolaysen_isochron_thumb.png
+  .. image:: /api/gallery/volcanology/images/thumb/sphx_glr_plot_14_nicolaysen_isochron_thumb.png
     :alt:
 
-  :doc:`/api/gallery/volcanology/plot_13_nicolaysen_isochron`
+  :doc:`/api/gallery/volcanology/plot_14_nicolaysen_isochron`
 
 .. raw:: html
 
@@ -249,10 +266,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/volcanology/images/thumb/sphx_glr_plot_14_shaw_magma_viscosity_thumb.png
+  .. image:: /api/gallery/volcanology/images/thumb/sphx_glr_plot_15_shaw_magma_viscosity_thumb.png
     :alt:
 
-  :doc:`/api/gallery/volcanology/plot_14_shaw_magma_viscosity`
+  :doc:`/api/gallery/volcanology/plot_15_shaw_magma_viscosity`
 
 .. raw:: html
 
@@ -266,10 +283,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/volcanology/images/thumb/sphx_glr_plot_15_wilson_sparks_eruption_columns_thumb.png
+  .. image:: /api/gallery/volcanology/images/thumb/sphx_glr_plot_16_wilson_sparks_eruption_columns_thumb.png
     :alt:
 
-  :doc:`/api/gallery/volcanology/plot_15_wilson_sparks_eruption_columns`
+  :doc:`/api/gallery/volcanology/plot_16_wilson_sparks_eruption_columns`
 
 .. raw:: html
 
@@ -283,10 +300,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/volcanology/images/thumb/sphx_glr_plot_16_wilson_head_dike_ascent_thumb.png
+  .. image:: /api/gallery/volcanology/images/thumb/sphx_glr_plot_17_wilson_head_dike_ascent_thumb.png
     :alt:
 
-  :doc:`/api/gallery/volcanology/plot_16_wilson_head_dike_ascent`
+  :doc:`/api/gallery/volcanology/plot_17_wilson_head_dike_ascent`
 
 .. raw:: html
 
@@ -300,10 +317,10 @@ limits; all examples use deterministic synthetic inputs and require no downloads
 
 .. only:: html
 
-  .. image:: /api/gallery/volcanology/images/thumb/sphx_glr_plot_17_newhall_self_volcanic_explosivity_index_thumb.png
+  .. image:: /api/gallery/volcanology/images/thumb/sphx_glr_plot_18_newhall_self_volcanic_explosivity_index_thumb.png
     :alt:
 
-  :doc:`/api/gallery/volcanology/plot_17_newhall_self_volcanic_explosivity_index`
+  :doc:`/api/gallery/volcanology/plot_18_newhall_self_volcanic_explosivity_index`
 
 .. raw:: html
 
@@ -333,11 +350,12 @@ limits; all examples use deterministic synthetic inputs and require no downloads
    /api/gallery/volcanology/plot_10_wetherill_concordia
    /api/gallery/volcanology/plot_11_morton_taylor_turner_buoyant_plumes
    /api/gallery/volcanology/plot_12_mogi_point_source
-   /api/gallery/volcanology/plot_13_nicolaysen_isochron
-   /api/gallery/volcanology/plot_14_shaw_magma_viscosity
-   /api/gallery/volcanology/plot_15_wilson_sparks_eruption_columns
-   /api/gallery/volcanology/plot_16_wilson_head_dike_ascent
-   /api/gallery/volcanology/plot_17_newhall_self_volcanic_explosivity_index
+   /api/gallery/volcanology/plot_13_scriven_bubble_growth
+   /api/gallery/volcanology/plot_14_nicolaysen_isochron
+   /api/gallery/volcanology/plot_15_shaw_magma_viscosity
+   /api/gallery/volcanology/plot_16_wilson_sparks_eruption_columns
+   /api/gallery/volcanology/plot_17_wilson_head_dike_ascent
+   /api/gallery/volcanology/plot_18_newhall_self_volcanic_explosivity_index
 
 
 .. only:: html

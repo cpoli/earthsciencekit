@@ -1,0 +1,360 @@
+:orphan:
+
+.. include:: /_generated/nav/geomorphology.rst
+
+Geomorphology examples
+======================
+
+One executed example per breakthrough in :doc:`/history/geomorphology_breakthroughs`,
+in chronological order, each with an asserted check of the result it shows.
+Download the Python source or notebook from each page. :doc:`/guides/geomorphology` records units and
+limits; all examples use deterministic synthetic inputs and require no downloads.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="John Playfair, explaining Hutton&#x27;s theory, observed that every tributary joins its main valley at exactly the level of the main stream, neither hanging above it nor cutting below. Only rivers that had carved their own valleys could fit together so precisely. In a steady landscape eroded by stream power the elevation is proportional to the chi coordinate, which integrates distance scaled by drainage area, so a tributary and its trunk fall on one straight line in chi and meet at the same height.">
+
+.. only:: html
+
+  .. image:: /api/gallery/geomorphology/images/thumb/sphx_glr_plot_01_playfair_accordant_junctions_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/geomorphology/plot_01_playfair_accordant_junctions`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Playfair's law of accordant junctions (1802)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="George Gabriel Stokes computed the drag on a sphere moving slowly through a viscous fluid, in a paper on the internal friction of fluids and the motion of pendulums. Balanced against the submerged weight, it gives a settling velocity growing as the square of the diameter. The law holds for silt and clay, but drag on sand and gravel grows faster than viscosity alone, and the Ferguson-Church (2004) formula bends over to a square-root law. A quartz grain of 2 mm falls at about 0.2 m/s, not the 3.6 m/s Stokes&#x27;s law predicts.">
+
+.. only:: html
+
+  .. image:: /api/gallery/geomorphology/images/thumb/sphx_glr_plot_02_stokes_settling_velocity_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/geomorphology/plot_02_stokes_settling_velocity`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Stokes settling (1851)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="In his report on the Henry Mountains of Utah, Grove Karl Gilbert argued that a river adjusts its slope until it can just do the work demanded of it: steep in the headwaters, where little water flows, and gentle downstream, where the discharge is large. The result is the concave &quot;profile of equilibrium&quot;. Here a flat plain rises at 1 mm/year above a fixed outlet and stream power cuts into it; within about two million years the river is graded, its profile concave and its incision everywhere equal to the uplift.">
+
+.. only:: html
+
+  .. image:: /api/gallery/geomorphology/images/thumb/sphx_glr_plot_03_gilbert_graded_river_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/geomorphology/plot_03_gilbert_graded_river`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Gilbert's graded river (1877)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="William Morris Davis described landscapes as passing through youth, maturity and old age: after a pulse of uplift, rivers cut down quickly, then ever more slowly as their slopes decline, until only a low &quot;peneplain&quot; remains. Here a graded river stops rising and stream power wears it down. With a slope exponent of 1 the erosion sweeps upstream as a wave and the relief falls almost linearly; with an exponent of 2, erosion slows as the slopes flatten and the relief decays ever more slowly, much as Davis drew it. Airy isostasy (``plate_tectonics.airy_root``) means far more rock must be removed than the mean elevation loses.">
+
+.. only:: html
+
+  .. image:: /api/gallery/geomorphology/images/thumb/sphx_glr_plot_04_davis_geographical_cycle_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/geomorphology/plot_04_davis_geographical_cycle`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Davis's geographical cycle (1899)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Filip Hjulström gathered flume and river measurements into one diagram of mean flow velocity against grain size, with a band where grains are eroded from the bed, a field where they stay in transport and a line below which they settle out. Its lesson is the wide transport field of fine grains: once lifted, silt stays in suspension at velocities far below those that eroded it, while gravel is dropped almost as soon as it stops rolling. The diagram is rebuilt here for a 1 m deep flow from grain-scale physics: erosion at the Shields threshold through Keulegan&#x27;s log-law velocity, suspension where the shear velocity exceeds the settling velocity, and deposition where the flow can do neither. Hjulström&#x27;s erosion curve also rises again for silt and clay, from the cohesion of mud, which these cohesionless formulas leave out.">
+
+.. only:: html
+
+  .. image:: /api/gallery/geomorphology/images/thumb/sphx_glr_plot_05_hjulstrom_curve_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/geomorphology/plot_05_hjulstrom_curve`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Hjulström's erosion-deposition diagram (1935)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Albert Shields measured in a flume the stress at which grains of different sizes and densities begin to move, and collapsed the results with similarity arguments onto one curve: the critical ratio of bed stress to submerged grain weight depends only on a grain Reynolds number. The curve falls through the sand sizes and levels off near 0.055 for gravel. Here it is drawn with the Soulsby-Whitehouse (1997) fit against the dimensionless grain size, with quartz in water marked from silt to cobbles.">
+
+.. only:: html
+
+  .. image:: /api/gallery/geomorphology/images/thumb/sphx_glr_plot_06_shields_threshold_of_motion_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/geomorphology/plot_06_shields_threshold_of_motion`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Shields's threshold of motion (1936)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Hunter Rouse balanced the settling of suspended grains against their upward mixing by turbulence, with the eddy diffusivity of a logarithmic boundary layer, and found the concentration profile as a power of height whose exponent, the Rouse number, compares the settling velocity with the shear velocity. Fine sand fills the whole depth of a river almost uniformly; medium and coarse sand stay near the bed and travel close to it.">
+
+.. only:: html
+
+  .. image:: /api/gallery/geomorphology/images/thumb/sphx_glr_plot_07_rouse_suspended_sediment_profile_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/geomorphology/plot_07_rouse_suspended_sediment_profile`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Rouse's suspended-sediment profile (1937)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Ralph Bagnold, back from exploring the Libyan desert, built a wind tunnel and measured how wind moves sand. Grains start to move at a threshold shear velocity that grows with the square root of their size; above it they hop in saltation, and the mass they carry grows as the cube of the shear velocity. Kawamura (1951) added the threshold to the cube law. Bagnold also showed that a dune keeping its shape advances by the sand flux over its crest divided by its height, so small dunes overtake large ones.">
+
+.. only:: html
+
+  .. image:: /api/gallery/geomorphology/images/thumb/sphx_glr_plot_08_bagnold_blown_sand_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/geomorphology/plot_08_bagnold_blown_sand`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Bagnold's physics of blown sand (1941)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Eugen Meyer-Peter and Robert Müller ran flume experiments at ETH Zürich with sand and gravel and fitted a bedload law still used in river engineering: the dimensionless transport rate grows as the 3/2 power of the excess of the Shields stress over a threshold of 0.047. Applied to a gravel river in flood, with the bed stress from the depth-slope product and the hydraulic radius of hydrology.hydraulic_radius, transport starts only once the water is about a metre deep and then rises steeply. Wong and Parker (2006) found the original coefficient about twice too high on a plane bed.">
+
+.. only:: html
+
+  .. image:: /api/gallery/geomorphology/images/thumb/sphx_glr_plot_09_meyer_peter_muller_bedload_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/geomorphology/plot_09_meyer_peter_muller_bedload`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Meyer-Peter and Müller bedload (1948)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Arthur Strahler simplified Horton&#x27;s ordering of streams: every unbranched headwater channel is first order, and the order rises by one only where two streams of equal order meet; a smaller tributary leaves the order unchanged. Unlike Horton&#x27;s scheme it needs no decision about which branch continues upstream, so it can be computed from a network&#x27;s links alone. The example orders a random synthetic network and draws each link with a width set by its order.">
+
+.. only:: html
+
+  .. image:: /api/gallery/geomorphology/images/thumb/sphx_glr_plot_10_strahler_stream_order_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/geomorphology/plot_10_strahler_stream_order`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Strahler stream order (1952)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Luna Leopold and Thomas Maddock plotted width, depth and velocity against discharge at gauging stations across the American Midwest and Southwest and found straight lines on log-log axes: downstream, at the mean annual flow, width grows about as the square root of discharge, depth as the 0.4 power and velocity barely at all. Continuity requires the three exponents to sum to one. The example fits the power laws to synthetic stations and, through Manning&#x27;s equation (``hydrology.manning_velocity``), shows that the slope those channels need falls downstream: the concave long profile again.">
+
+.. only:: html
+
+  .. image:: /api/gallery/geomorphology/images/thumb/sphx_glr_plot_11_leopold_maddock_hydraulic_geometry_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/geomorphology/plot_11_leopold_maddock_hydraulic_geometry`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Leopold and Maddock's hydraulic geometry (1953)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="John Hack measured streams in the Shenandoah Valley and the Maryland Piedmont and found that the length of the main stream grows as about the 0.6 power of drainage area, L = 1.4 A^0.6 with miles. An exponent above one-half means that basins elongate as they grow: large basins are not scaled-up small ones. The example fits Hack&#x27;s law to a synthetic sample of basins whose lengths scatter about it.">
+
+.. only:: html
+
+  .. image:: /api/gallery/geomorphology/images/thumb/sphx_glr_plot_12_hack_law_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/geomorphology/plot_12_hack_law`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Hack's law (1957)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="W. E. H. Culling showed that if soil creeps downhill at a rate proportional to the slope, as Gilbert had argued in 1909, the land surface obeys the diffusion equation, and the whole mathematics of heat conduction applies to hillslopes. A fault scarp is the textbook case: a step that rounds into an error function whose midpoint slope falls as one over the square root of age. Hanks et al. (1984) inverted that slope into a &quot;morphologic age&quot;, the diffusivity times the time since the earthquake.">
+
+.. only:: html
+
+  .. image:: /api/gallery/geomorphology/images/thumb/sphx_glr_plot_13_culling_hillslope_diffusion_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/geomorphology/plot_13_culling_hillslope_diffusion`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Culling's hillslope diffusion (1960)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="M. Gordon Wolman and John Miller asked which events do most of the work of shaping landscapes: the rare catastrophe or the ordinary flood. Sediment transport grows faster than linearly with discharge, but large flows are rare, so the product of transport rate and frequency peaks at a moderate, frequent discharge, the &quot;effective discharge&quot;, which in many rivers is close to the bankfull flow that returns every year or two. Here a synthetic record of daily flows, lognormally distributed, is binned and compared with the closed form for a lognormal frequency and a power-law rating.">
+
+.. only:: html
+
+  .. image:: /api/gallery/geomorphology/images/thumb/sphx_glr_plot_14_wolman_miller_effective_discharge_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/geomorphology/plot_14_wolman_miller_effective_discharge`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Wolman and Miller's magnitude and frequency (1960)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="J. J. Flint showed that along the streams of a basin the channel slope falls as a power of the drainage area, with an exponent, now called the concavity index, of about one-half. It is the quantitative form of the concave long profile, and the coefficient, the steepness index, has since become a map of uplift and erosion rates. The example fits both to a synthetic slope-area plot from a graded stream-power river with scatter.">
+
+.. only:: html
+
+  .. image:: /api/gallery/geomorphology/images/thumb/sphx_glr_plot_15_flint_slope_area_relation_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/geomorphology/plot_15_flint_slope_area_relation`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Flint's slope-area relation (1974)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Alan Howard and Gordon Kerby measured channel lowering in the badlands of Virginia and found it proportional to powers of drainage area and slope, the stream-power law now used in most models of bedrock rivers. A drop of base level, or here a doubling of the uplift rate, does not lower the whole river at once: a knickpoint travels upstream at the speed K Am S(n - 1), fast on the trunk and slowly in the headwaters, separating the new steep profile below from the old one above.">
+
+.. only:: html
+
+  .. image:: /api/gallery/geomorphology/images/thumb/sphx_glr_plot_16_howard_kerby_knickpoint_migration_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/geomorphology/plot_16_howard_kerby_knickpoint_migration`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Howard and Kerby's stream-power incision (1983)</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Devendra Lal worked out how cosmic rays build up nuclides such as beryllium-10 in quartz near the ground, and how erosion and radioactive decay remove them. Production falls off exponentially with depth over about 60 cm of rock, so a grain collects nuclides as erosion brings it up, and the concentration of a steadily eroding surface settles to production divided by the sum of decay and erosion terms. Measured in river sand, it gives the erosion rate of a whole catchment averaged over thousands of years.">
+
+.. only:: html
+
+  .. image:: /api/gallery/geomorphology/images/thumb/sphx_glr_plot_17_lal_cosmogenic_erosion_rates_thumb.png
+    :alt:
+
+  :doc:`/api/gallery/geomorphology/plot_17_lal_cosmogenic_erosion_rates`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Lal's cosmogenic-nuclide erosion rates (1991)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /api/gallery/geomorphology/plot_01_playfair_accordant_junctions
+   /api/gallery/geomorphology/plot_02_stokes_settling_velocity
+   /api/gallery/geomorphology/plot_03_gilbert_graded_river
+   /api/gallery/geomorphology/plot_04_davis_geographical_cycle
+   /api/gallery/geomorphology/plot_05_hjulstrom_curve
+   /api/gallery/geomorphology/plot_06_shields_threshold_of_motion
+   /api/gallery/geomorphology/plot_07_rouse_suspended_sediment_profile
+   /api/gallery/geomorphology/plot_08_bagnold_blown_sand
+   /api/gallery/geomorphology/plot_09_meyer_peter_muller_bedload
+   /api/gallery/geomorphology/plot_10_strahler_stream_order
+   /api/gallery/geomorphology/plot_11_leopold_maddock_hydraulic_geometry
+   /api/gallery/geomorphology/plot_12_hack_law
+   /api/gallery/geomorphology/plot_13_culling_hillslope_diffusion
+   /api/gallery/geomorphology/plot_14_wolman_miller_effective_discharge
+   /api/gallery/geomorphology/plot_15_flint_slope_area_relation
+   /api/gallery/geomorphology/plot_16_howard_kerby_knickpoint_migration
+   /api/gallery/geomorphology/plot_17_lal_cosmogenic_erosion_rates
+
+
+.. only:: html
+
+  .. container:: sphx-glr-footer sphx-glr-footer-gallery
+
+    .. container:: sphx-glr-download sphx-glr-download-python
+
+      :download:`Download all examples in Python source code: geomorphology_python.zip </api/gallery/geomorphology/geomorphology_python.zip>`
+
+    .. container:: sphx-glr-download sphx-glr-download-jupyter
+
+      :download:`Download all examples in Jupyter notebooks: geomorphology_jupyter.zip </api/gallery/geomorphology/geomorphology_jupyter.zip>`
+
+
+.. only:: html
+
+ .. rst-class:: sphx-glr-signature
+
+    `Gallery generated by Sphinx-Gallery <https://sphinx-gallery.github.io>`_
