@@ -4,6 +4,9 @@
 
 - Building the documentation runs only the new gallery examples and those that ran code
   changed since; the other plots are reused.
+- CI runs only the tests affected by a push or pull request (`docs/affected_tests.py`),
+  on Linux. Every test, with coverage, runs nightly and before a release, which is not
+  published if one fails.
 - Releases (ROADMAP item 1): `CITATION.cff` and the README badge cite the
   0.3.0 version DOI 10.5281/zenodo.23465493; a `zenodo-doi` job in
   `release.yml` records each later release's version DOI automatically;

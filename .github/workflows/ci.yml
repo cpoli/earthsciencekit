@@ -1,15 +1,33 @@
 name: CI
 
+# A push or pull request runs only the tests that its changes affect
+# (docs/affected_tests.py). The full suite, with coverage,
+# runs every night, before a release (release.yml), and by hand (Actions → CI →
+# Run workflow).
+
 on:
   push:
     branches: [main]
   pull_request:
     branches: [main]
+  schedule:
+    - cron: "23 6 * * *"
+  workflow_dispatch:
+    inputs:
+      full:
+        description: Run every test, not only the affected ones
+        type: boolean
+        default: true
+  workflow_call:
+    inputs:
+      full:
+        type: boolean
+        default: true
 
 # A newer push to the same PR supersedes the run in progress; every run on
 # the default branch finishes.
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  group: ${{ github.workflow }}-${{ github.ref }}-${{ github.event_name }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
@@ -37,6 +55,7 @@ jobs:
       OMP_NUM_THREADS: 1
       OPENBLAS_NUM_THREADS: 1
       MKL_NUM_THREADS: 1
+      FULL: ${{ github.event_name == 'schedule' || inputs.full }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -44,10 +63,24 @@ jobs:
           python-version: ${{ matrix.python-version }}
           cache: pip
       - run: pip install -e ".[test]"
+      # What each test used when it last passed. Without it, every test runs.
+      - uses: actions/cache/restore@v5
+        if: env.FULL != 'true'
+        with:
+          path: .affected
+          key: tests-ubuntu-py${{ matrix.python-version }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: tests-ubuntu-py${{ matrix.python-version }}-
       # fail_under=100 and branch=true in pyproject.toml make this the
       # statement and branch coverage gate.
-      # Coverage is measured once, on 3.14, where tracing is cheapest.
-      - run: MPLBACKEND=Agg python -m pytest -n auto --dist worksteal ${{ matrix.python-version == '3.14' && '--cov=earthsciencekit --cov-report=term-missing' || '' }}
+      # Coverage is measured once, on 3.14, where tracing is cheapest, and only
+      # when every test runs.
+      - run: MPLBACKEND=Agg python -m pytest -p docs.affected_tests --affected=.affected/unit.json -n auto --dist worksteal ${{ env.FULL == 'true' && matrix.python-version == '3.14' && '--cov=earthsciencekit --cov-report=term-missing' || '' }}
+      # Also after a failure: the failed tests are not in the record, so they run again.
+      - uses: actions/cache/save@v5
+        if: always()
+        with:
+          path: .affected
+          key: tests-ubuntu-py${{ matrix.python-version }}-${{ github.run_id }}-${{ github.run_attempt }}
 
   minimum-versions:
     # The dependency floors in pyproject.toml, installed exactly. pyparsing is
