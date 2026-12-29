@@ -21,7 +21,7 @@ jobs:
       # since then run again. The HTML itself is not cached: writing every page
       # each time is what checks the cross-references between them.
       - name: Restore the last build
-        uses: actions/cache/restore@v5
+        uses: actions/cache/restore@v6
         with:
           path: |
             docs/source/api/gallery
@@ -42,7 +42,7 @@ jobs:
       # Only after a passing build, so a warning cannot hide in a cached page.
       - name: Save this build
         if: github.ref == 'refs/heads/main'
-        uses: actions/cache/save@v5
+        uses: actions/cache/save@v6
         with:
           path: |
             docs/source/api/gallery
