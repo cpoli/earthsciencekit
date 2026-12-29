@@ -32,6 +32,11 @@ jobs:
       fail-fast: false
       matrix:
         python-version: ["3.10", "3.11", "3.12", "3.13", "3.14"]
+    # One BLAS thread per pytest-xdist worker, or the workers compete for the cores.
+    env:
+      OMP_NUM_THREADS: 1
+      OPENBLAS_NUM_THREADS: 1
+      MKL_NUM_THREADS: 1
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -41,7 +46,8 @@ jobs:
       - run: pip install -e ".[test]"
       # fail_under=100 and branch=true in pyproject.toml make this the
       # statement and branch coverage gate.
-      - run: MPLBACKEND=Agg python -m pytest --cov=earthsciencekit --cov-report=term-missing
+      # Coverage is measured once, on 3.14, where tracing is cheapest.
+      - run: MPLBACKEND=Agg python -m pytest -n auto --dist worksteal ${{ matrix.python-version == '3.14' && '--cov=earthsciencekit --cov-report=term-missing' || '' }}
 
   minimum-versions:
     # The dependency floors in pyproject.toml, installed exactly. pyparsing is

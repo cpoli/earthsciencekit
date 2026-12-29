@@ -12,7 +12,7 @@ EarthScienceKit (v0.3.0, on PyPI) is an educational Python library of inspectabl
 python -m pip install -e '.[dev]'
 
 # Full test suite with the statement and branch coverage gate (fail_under=100, enforced in CI)
-MPLBACKEND=Agg python -m pytest --cov=earthsciencekit --cov-report=term-missing
+MPLBACKEND=Agg python -m pytest -n auto --dist worksteal --cov=earthsciencekit --cov-report=term-missing
 
 # Single domain / single test
 MPLBACKEND=Agg python -m pytest earthsciencekit/climate/tests/test_models.py

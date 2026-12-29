@@ -62,7 +62,7 @@ conventions and independent checks. One executed gallery script per breakthrough
 provides figures and Python/notebook downloads.
 
 ```bash
-MPLBACKEND=Agg python -m pytest --cov=earthsciencekit --cov-report=term-missing
+MPLBACKEND=Agg python -m pytest -n auto --dist worksteal --cov=earthsciencekit --cov-report=term-missing
 python -m ruff check .
 python -m ruff format --check .
 cd docs && make html
