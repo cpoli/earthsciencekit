@@ -10,7 +10,7 @@ import numpy as np
 import pytest
 
 from earthsciencekit import __version__, atmosphere, oceanography, seismology
-from earthsciencekit._validation import model, quantity, require, time_grid
+from earthsciencekit._validation import model, quantity, require, safe_arithmetic, time_grid
 from earthsciencekit.integrators import integrate_ode
 from earthsciencekit.results import TimeSeries
 from earthsciencekit.units import available_units, convert
@@ -146,6 +146,36 @@ def test_ode_failures(monkeypatch):
     monkeypatch.setattr("earthsciencekit.integrators.solve_ivp", lambda *a, **k: SimpleNamespace(success=False, message="test failure"))
     with pytest.raises(ValueError, match="test failure"):
         integrate_ode(lambda t, y: -y, [1], [0, 1])
+
+
+def test_stiff_solver_ignores_leftover_memory(monkeypatch):
+    """SciPy's BDF reads uninitialised entries, which may hold signalling NaNs."""
+    empty = np.empty
+
+    def signalling_empty(*args, **kwargs):
+        array = empty(*args, **kwargs)
+        if array.dtype == np.float64:
+            array.view(np.uint64)[...] = 0x7FF0000000000001
+        return array
+
+    @safe_arithmetic
+    def decay():
+        return integrate_ode(lambda t, y: -50 * y, [1.0], np.linspace(0, 1, 5), method="BDF").values
+
+    expected = decay()
+    monkeypatch.setattr(np, "empty", signalling_empty)
+    np.testing.assert_array_equal(decay(), expected)
+
+
+@pytest.mark.parametrize("method", ["RK45", "BDF"])
+def test_invalid_arithmetic_in_rhs_is_still_reported(method):
+    @safe_arithmetic
+    def simulate():
+        # The invalid square root is hidden from the finite-derivative check.
+        return integrate_ode(lambda t, y: np.nan_to_num(np.sqrt(y - 2)), [1.0], [0, 1], method=method)
+
+    with pytest.raises(ValueError, match="arithmetic"):
+        simulate()
 
 
 def test_humidity_and_wave_limits():

@@ -52,11 +52,17 @@ def integrate_ode(rhs, initial, time, *, names=None, units=None, rtol=1e-8, atol
     # Validate labels before invoking potentially expensive or stateful callbacks.
     TimeSeries(time, np.broadcast_to(initial, (time.size, initial.size)), names, units)
 
+    caller = np.geterr()
+
     def checked_rhs(t, state):
-        derivative = quantity("rhs derivative", rhs(t, state))
+        with np.errstate(**caller):
+            derivative = quantity("rhs derivative", rhs(t, state))
         require(derivative.shape == initial.shape, "rhs must return a matching state vector")
         return derivative
 
-    solution = solve_ivp(checked_rhs, (time[0], time[-1]), initial, t_eval=time, rtol=rtol, atol=atol, method=method)
+    # SciPy's BDF subtracts entries of an uninitialised array before it overwrites them. If the leftover
+    # bits are a signalling NaN, that harmless step is reported as invalid; only the rhs keeps the caller's check.
+    with np.errstate(invalid="ignore"):
+        solution = solve_ivp(checked_rhs, (time[0], time[-1]), initial, t_eval=time, rtol=rtol, atol=atol, method=method)
     require(solution.success, f"integration failed: {solution.message}")
     return TimeSeries(solution.t, solution.y.T, names, units)

@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- `integrate_ode` no longer reports "singular or overflowing arithmetic" at random for
+  valid stiff simulations: leftover memory in SciPy's BDF solver could trigger it.
 - Building the documentation runs only the new gallery examples and those that ran code
   changed since; the other plots are reused.
 - CI runs only the tests affected by a push or pull request (`docs/affected_tests.py`),
