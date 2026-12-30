@@ -70,7 +70,7 @@ jobs:
           cache: pip
       - run: pip install -e ".[test]"
       # What each test used when it last passed. Without it, every test runs.
-      - uses: actions/cache/restore@v5
+      - uses: actions/cache/restore@v6
         if: env.FULL != 'true'
         with:
           path: .affected
@@ -82,7 +82,7 @@ jobs:
       # when every test runs.
       - run: MPLBACKEND=Agg python -m pytest -p docs.affected_tests --affected=.affected/unit.json -n auto --dist worksteal ${{ env.FULL == 'true' && matrix.python-version == '3.14' && '--cov=earthsciencekit --cov-report=term-missing' || '' }}
       # Also after a failure: the failed tests are not in the record, so they run again.
-      - uses: actions/cache/save@v5
+      - uses: actions/cache/save@v6
         if: always()
         with:
           path: .affected
