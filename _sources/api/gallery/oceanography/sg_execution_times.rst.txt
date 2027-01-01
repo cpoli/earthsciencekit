@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.862** total execution time for 16 files **from api/gallery/oceanography**:
+**00:02.400** total execution time for 16 files **from api/gallery/oceanography**:
 
 .. container::
 
@@ -32,51 +32,51 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
-   * - :ref:`sphx_glr_api_gallery_oceanography_plot_10_gustafson_kullenberg_inertial_oscillations.py` (``plot_10_gustafson_kullenberg_inertial_oscillations.py``)
-     - 00:00.113
-     - 0.0
    * - :ref:`sphx_glr_api_gallery_oceanography_plot_16_teos10_seawater_density.py` (``plot_16_teos10_seawater_density.py``)
-     - 00:00.102
+     - 00:00.326
      - 0.0
    * - :ref:`sphx_glr_api_gallery_oceanography_plot_14_stommel_thermohaline_boxes.py` (``plot_14_stommel_thermohaline_boxes.py``)
-     - 00:00.100
+     - 00:00.322
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_oceanography_plot_10_gustafson_kullenberg_inertial_oscillations.py` (``plot_10_gustafson_kullenberg_inertial_oscillations.py``)
+     - 00:00.295
      - 0.0
    * - :ref:`sphx_glr_api_gallery_oceanography_plot_13_stommel_western_intensification.py` (``plot_13_stommel_western_intensification.py``)
-     - 00:00.076
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_oceanography_plot_04_stokes_deep_water_waves.py` (``plot_04_stokes_deep_water_waves.py``)
-     - 00:00.069
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_oceanography_plot_15_munk_abyssal_recipes.py` (``plot_15_munk_abyssal_recipes.py``)
-     - 00:00.056
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_oceanography_plot_06_knudsen_equation_of_state.py` (``plot_06_knudsen_equation_of_state.py``)
-     - 00:00.051
+     - 00:00.203
      - 0.0
    * - :ref:`sphx_glr_api_gallery_oceanography_plot_02_laplace_tidal_equations.py` (``plot_02_laplace_tidal_equations.py``)
-     - 00:00.046
+     - 00:00.187
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_oceanography_plot_11_rossby_adjustment_radius.py` (``plot_11_rossby_adjustment_radius.py``)
-     - 00:00.041
+   * - :ref:`sphx_glr_api_gallery_oceanography_plot_15_munk_abyssal_recipes.py` (``plot_15_munk_abyssal_recipes.py``)
+     - 00:00.186
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_oceanography_plot_04_stokes_deep_water_waves.py` (``plot_04_stokes_deep_water_waves.py``)
+     - 00:00.150
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_oceanography_plot_09_ekman_spiral.py` (``plot_09_ekman_spiral.py``)
+     - 00:00.139
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_oceanography_plot_12_sverdrup_balance.py` (``plot_12_sverdrup_balance.py``)
+     - 00:00.119
      - 0.0
    * - :ref:`sphx_glr_api_gallery_oceanography_plot_01_newton_equilibrium_tide.py` (``plot_01_newton_equilibrium_tide.py``)
-     - 00:00.036
+     - 00:00.104
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_oceanography_plot_11_rossby_adjustment_radius.py` (``plot_11_rossby_adjustment_radius.py``)
+     - 00:00.103
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_oceanography_plot_06_knudsen_equation_of_state.py` (``plot_06_knudsen_equation_of_state.py``)
+     - 00:00.079
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_oceanography_plot_07_sandstrom_helland_hansen_dynamic_method.py` (``plot_07_sandstrom_helland_hansen_dynamic_method.py``)
+     - 00:00.056
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_oceanography_plot_03_gerstner_trochoidal_wave.py` (``plot_03_gerstner_trochoidal_wave.py``)
+     - 00:00.056
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_oceanography_plot_05_challenger_soundings.py` (``plot_05_challenger_soundings.py``)
+     - 00:00.041
      - 0.0
    * - :ref:`sphx_glr_api_gallery_oceanography_plot_08_ekman_dead_water.py` (``plot_08_ekman_dead_water.py``)
      - 00:00.036
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_oceanography_plot_12_sverdrup_balance.py` (``plot_12_sverdrup_balance.py``)
-     - 00:00.030
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_oceanography_plot_09_ekman_spiral.py` (``plot_09_ekman_spiral.py``)
-     - 00:00.029
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_oceanography_plot_03_gerstner_trochoidal_wave.py` (``plot_03_gerstner_trochoidal_wave.py``)
-     - 00:00.028
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_oceanography_plot_07_sandstrom_helland_hansen_dynamic_method.py` (``plot_07_sandstrom_helland_hansen_dynamic_method.py``)
-     - 00:00.027
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_oceanography_plot_05_challenger_soundings.py` (``plot_05_challenger_soundings.py``)
-     - 00:00.023
      - 0.0

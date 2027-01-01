@@ -70,7 +70,7 @@ in the pores moves faster than the flux by the inverse porosity.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.027 seconds)
+   **Total running time of the script:** (0 minutes 0.046 seconds)
 
 
 .. _sphx_glr_download_api_gallery_hydrology_plot_04_darcy_law.py:

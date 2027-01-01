@@ -73,7 +73,7 @@ exponentially in the isothermal layer above.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.104 seconds)
+   **Total running time of the script:** (0 minutes 0.190 seconds)
 
 
 .. _sphx_glr_download_api_gallery_atmosphere_plot_12_teisserenc_de_bort_stratosphere.py:

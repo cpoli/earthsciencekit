@@ -113,7 +113,7 @@ an ice core.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.126 seconds)
+   **Total running time of the script:** (0 minutes 0.806 seconds)
 
 
 .. _sphx_glr_download_api_gallery_glaciology_plot_15_herron_langway_firn_densification.py:

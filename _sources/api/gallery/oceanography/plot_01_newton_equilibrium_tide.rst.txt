@@ -74,7 +74,7 @@ beat into spring and neap tides every 14.8 days.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.036 seconds)
+   **Total running time of the script:** (0 minutes 0.104 seconds)
 
 
 .. _sphx_glr_download_api_gallery_oceanography_plot_01_newton_equilibrium_tide.py:

@@ -67,7 +67,7 @@ the drawdown is plotted against ``t / r**2``.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.189 seconds)
+   **Total running time of the script:** (0 minutes 0.822 seconds)
 
 
 .. _sphx_glr_download_api_gallery_hydrology_plot_12_theis_well_solution.py:

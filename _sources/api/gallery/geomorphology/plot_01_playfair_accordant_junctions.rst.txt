@@ -94,7 +94,7 @@ fall on one straight line in chi and meet at the same height.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.089 seconds)
+   **Total running time of the script:** (0 minutes 0.276 seconds)
 
 
 .. _sphx_glr_download_api_gallery_geomorphology_plot_01_playfair_accordant_junctions.py:

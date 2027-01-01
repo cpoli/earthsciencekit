@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:01.407** total execution time for 20 files **from api/gallery/hydrology**:
+**00:05.090** total execution time for 20 files **from api/gallery/hydrology**:
 
 .. container::
 
@@ -32,63 +32,63 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_17_lighthill_whitham_kinematic_waves.py` (``plot_17_lighthill_whitham_kinematic_waves.py``)
-     - 00:00.191
-     - 0.0
    * - :ref:`sphx_glr_api_gallery_hydrology_plot_12_theis_well_solution.py` (``plot_12_theis_well_solution.py``)
-     - 00:00.189
+     - 00:00.822
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_17_lighthill_whitham_kinematic_waves.py` (``plot_17_lighthill_whitham_kinematic_waves.py``)
+     - 00:00.822
      - 0.0
    * - :ref:`sphx_glr_api_gallery_hydrology_plot_19_beven_kirkby_topmodel.py` (``plot_19_beven_kirkby_topmodel.py``)
-     - 00:00.143
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_20_celia_mass_conservative_richards.py` (``plot_20_celia_mass_conservative_richards.py``)
-     - 00:00.134
+     - 00:00.602
      - 0.0
    * - :ref:`sphx_glr_api_gallery_hydrology_plot_07_manning_formula.py` (``plot_07_manning_formula.py``)
-     - 00:00.115
+     - 00:00.491
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_20_celia_mass_conservative_richards.py` (``plot_20_celia_mass_conservative_richards.py``)
+     - 00:00.442
      - 0.0
    * - :ref:`sphx_glr_api_gallery_hydrology_plot_06_finsterwalder_schunk_degree_day.py` (``plot_06_finsterwalder_schunk_degree_day.py``)
-     - 00:00.086
+     - 00:00.337
      - 0.0
    * - :ref:`sphx_glr_api_gallery_hydrology_plot_14_horton_laws_of_stream_numbers.py` (``plot_14_horton_laws_of_stream_numbers.py``)
-     - 00:00.051
+     - 00:00.223
      - 0.0
    * - :ref:`sphx_glr_api_gallery_hydrology_plot_15_cooper_jacob_straight_line_method.py` (``plot_15_cooper_jacob_straight_line_method.py``)
-     - 00:00.049
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_01_perrault_catchment_water_balance.py` (``plot_01_perrault_catchment_water_balance.py``)
-     - 00:00.047
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_18_monteith_canopy_resistance.py` (``plot_18_monteith_canopy_resistance.py``)
-     - 00:00.044
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_16_penman_evaporation.py` (``plot_16_penman_evaporation.py``)
-     - 00:00.043
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_13_mccarthy_muskingum_routing.py` (``plot_13_mccarthy_muskingum_routing.py``)
-     - 00:00.043
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_05_dupuit_unconfined_flow.py` (``plot_05_dupuit_unconfined_flow.py``)
-     - 00:00.041
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_09_richards_equation.py` (``plot_09_richards_equation.py``)
-     - 00:00.041
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_03_dalton_evaporation_law.py` (``plot_03_dalton_evaporation_law.py``)
-     - 00:00.037
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_08_green_ampt_infiltration.py` (``plot_08_green_ampt_infiltration.py``)
-     - 00:00.034
+     - 00:00.178
      - 0.0
    * - :ref:`sphx_glr_api_gallery_hydrology_plot_11_horton_infiltration_capacity.py` (``plot_11_horton_infiltration_capacity.py``)
-     - 00:00.032
+     - 00:00.145
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_02_chezy_open_channel_formula.py` (``plot_02_chezy_open_channel_formula.py``)
-     - 00:00.031
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_16_penman_evaporation.py` (``plot_16_penman_evaporation.py``)
+     - 00:00.144
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_13_mccarthy_muskingum_routing.py` (``plot_13_mccarthy_muskingum_routing.py``)
+     - 00:00.136
      - 0.0
    * - :ref:`sphx_glr_api_gallery_hydrology_plot_10_sherman_unit_hydrograph.py` (``plot_10_sherman_unit_hydrograph.py``)
-     - 00:00.030
+     - 00:00.121
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_05_dupuit_unconfined_flow.py` (``plot_05_dupuit_unconfined_flow.py``)
+     - 00:00.116
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_03_dalton_evaporation_law.py` (``plot_03_dalton_evaporation_law.py``)
+     - 00:00.110
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_18_monteith_canopy_resistance.py` (``plot_18_monteith_canopy_resistance.py``)
+     - 00:00.086
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_02_chezy_open_channel_formula.py` (``plot_02_chezy_open_channel_formula.py``)
+     - 00:00.075
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_01_perrault_catchment_water_balance.py` (``plot_01_perrault_catchment_water_balance.py``)
+     - 00:00.071
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_09_richards_equation.py` (``plot_09_richards_equation.py``)
+     - 00:00.069
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_08_green_ampt_infiltration.py` (``plot_08_green_ampt_infiltration.py``)
+     - 00:00.053
      - 0.0
    * - :ref:`sphx_glr_api_gallery_hydrology_plot_04_darcy_law.py` (``plot_04_darcy_law.py``)
-     - 00:00.027
+     - 00:00.046
      - 0.0

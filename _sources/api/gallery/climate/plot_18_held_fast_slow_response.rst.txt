@@ -95,7 +95,7 @@ ocean fills with heat.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.089 seconds)
+   **Total running time of the script:** (0 minutes 0.382 seconds)
 
 
 .. _sphx_glr_download_api_gallery_climate_plot_18_held_fast_slow_response.py:

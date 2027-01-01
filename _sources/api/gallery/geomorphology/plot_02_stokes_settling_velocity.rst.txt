@@ -75,7 +75,7 @@ grain of 2 mm falls at about 0.2 m/s, not the 3.6 m/s Stokes's law predicts.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.071 seconds)
+   **Total running time of the script:** (0 minutes 0.308 seconds)
 
 
 .. _sphx_glr_download_api_gallery_geomorphology_plot_02_stokes_settling_velocity.py:

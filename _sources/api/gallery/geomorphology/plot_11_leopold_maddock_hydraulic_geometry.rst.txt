@@ -79,7 +79,7 @@ slope those channels need falls downstream: the concave long profile again.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.169 seconds)
+   **Total running time of the script:** (0 minutes 0.670 seconds)
 
 
 .. _sphx_glr_download_api_gallery_geomorphology_plot_11_leopold_maddock_hydraulic_geometry.py:

@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:21.448** total execution time for 178 files **from all galleries**:
+**01:00.761** total execution time for 178 files **from all galleries**:
 
 .. container::
 
@@ -33,536 +33,536 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_climate_plot_12_hasselmann_stochastic_climate.py` (``../../examples/climate/plot_12_hasselmann_stochastic_climate.py``)
-     - 00:04.678
+     - 00:05.217
      - 0.0
    * - :ref:`sphx_glr_api_gallery_climate_plot_11_north_diffusive_energy_balance.py` (``../../examples/climate/plot_11_north_diffusive_energy_balance.py``)
-     - 00:01.682
+     - 00:05.082
      - 0.0
    * - :ref:`sphx_glr_api_gallery_glaciology_plot_14_mahaffy_shallow_ice_model.py` (``../../examples/glaciology/plot_14_mahaffy_shallow_ice_model.py``)
-     - 00:00.741
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_03_kelvin_cooling_earth.py` (``../../examples/plate_tectonics/plot_03_kelvin_cooling_earth.py``)
-     - 00:00.523
+     - 00:02.427
      - 0.0
    * - :ref:`sphx_glr_api_gallery_geophysics_plot_13_rikitake_two_disc_dynamo.py` (``../../examples/geophysics/plot_13_rikitake_two_disc_dynamo.py``)
-     - 00:00.493
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_03_kelvin_cooling_earth_grid.py` (``../../examples/plate_tectonics/plot_03_kelvin_cooling_earth_grid.py``)
-     - 00:00.378
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_01_euler_rotation_theorem.py` (``../../examples/plate_tectonics/plot_01_euler_rotation_theorem.py``)
-     - 00:00.345
+     - 00:02.009
      - 0.0
    * - :ref:`sphx_glr_api_gallery_glaciology_plot_01_agassiz_ice_age.py` (``../../examples/glaciology/plot_01_agassiz_ice_age.py``)
-     - 00:00.335
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_02_airy_isostasy.py` (``../../examples/plate_tectonics/plot_02_airy_isostasy.py``)
-     - 00:00.311
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_13_scriven_bubble_growth.py` (``../../examples/volcanology/plot_13_scriven_bubble_growth.py``)
-     - 00:00.305
+     - 00:01.085
      - 0.0
    * - :ref:`sphx_glr_api_gallery_geomorphology_plot_04_davis_geographical_cycle.py` (``../../examples/geomorphology/plot_04_davis_geographical_cycle.py``)
-     - 00:00.275
+     - 00:00.972
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_13_scriven_bubble_growth.py` (``../../examples/volcanology/plot_13_scriven_bubble_growth.py``)
+     - 00:00.938
      - 0.0
    * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_06_holmes_mantle_convection.py` (``../../examples/plate_tectonics/plot_06_holmes_mantle_convection.py``)
-     - 00:00.224
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_09_buys_ballot_law.py` (``../../examples/atmosphere/plot_09_buys_ballot_law.py``)
-     - 00:00.202
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_17_lighthill_whitham_kinematic_waves.py` (``../../examples/hydrology/plot_17_lighthill_whitham_kinematic_waves.py``)
-     - 00:00.191
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_12_theis_well_solution.py` (``../../examples/hydrology/plot_12_theis_well_solution.py``)
-     - 00:00.189
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_10_hertz_moist_adiabats.py` (``../../examples/atmosphere/plot_10_hertz_moist_adiabats.py``)
-     - 00:00.185
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_03_gilbert_graded_river.py` (``../../examples/geomorphology/plot_03_gilbert_graded_river.py``)
-     - 00:00.180
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_11_leopold_maddock_hydraulic_geometry.py` (``../../examples/geomorphology/plot_11_leopold_maddock_hydraulic_geometry.py``)
-     - 00:00.169
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_seismology_plot_08_zoeppritz_reflection.py` (``../../examples/seismology/plot_08_zoeppritz_reflection.py``)
-     - 00:00.166
+     - 00:00.878
      - 0.0
    * - :ref:`sphx_glr_api_gallery_glaciology_plot_07_glen_flow_law.py` (``../../examples/glaciology/plot_07_glen_flow_law.py``)
-     - 00:00.164
+     - 00:00.864
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_04_hertz_floating_plate.py` (``../../examples/plate_tectonics/plot_04_hertz_floating_plate.py``)
-     - 00:00.162
+   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_03_kelvin_cooling_earth.py` (``../../examples/plate_tectonics/plot_03_kelvin_cooling_earth.py``)
+     - 00:00.823
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_climate_plot_08_keeling_curve.py` (``../../examples/climate/plot_08_keeling_curve.py``)
-     - 00:00.160
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_12_theis_well_solution.py` (``../../examples/hydrology/plot_12_theis_well_solution.py``)
+     - 00:00.822
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_17_lal_cosmogenic_erosion_rates.py` (``../../examples/geomorphology/plot_17_lal_cosmogenic_erosion_rates.py``)
-     - 00:00.156
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_geophysics_plot_10_larmor_self_exciting_dynamo.py` (``../../examples/geophysics/plot_10_larmor_self_exciting_dynamo.py``)
-     - 00:00.154
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_19_beven_kirkby_topmodel.py` (``../../examples/hydrology/plot_19_beven_kirkby_topmodel.py``)
-     - 00:00.143
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_20_celia_mass_conservative_richards.py` (``../../examples/hydrology/plot_20_celia_mass_conservative_richards.py``)
-     - 00:00.134
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_seismology_plot_03_omori_aftershock_decay.py` (``../../examples/seismology/plot_03_omori_aftershock_decay.py``)
-     - 00:00.130
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_17_lighthill_whitham_kinematic_waves.py` (``../../examples/hydrology/plot_17_lighthill_whitham_kinematic_waves.py``)
+     - 00:00.822
      - 0.0
    * - :ref:`sphx_glr_api_gallery_glaciology_plot_15_herron_langway_firn_densification.py` (``../../examples/glaciology/plot_15_herron_langway_firn_densification.py``)
-     - 00:00.126
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_16_howard_kerby_knickpoint_migration.py` (``../../examples/geomorphology/plot_16_howard_kerby_knickpoint_migration.py``)
-     - 00:00.125
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_geophysics_plot_06_gauss_spherical_harmonic_field.py` (``../../examples/geophysics/plot_06_gauss_spherical_harmonic_field.py``)
-     - 00:00.123
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_07_manning_formula.py` (``../../examples/hydrology/plot_07_manning_formula.py``)
-     - 00:00.115
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_oceanography_plot_10_gustafson_kullenberg_inertial_oscillations.py` (``../../examples/oceanography/plot_10_gustafson_kullenberg_inertial_oscillations.py``)
-     - 00:00.113
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_07_espy_cloud_base.py` (``../../examples/atmosphere/plot_07_espy_cloud_base.py``)
-     - 00:00.112
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_11_morton_taylor_turner_buoyant_plumes.py` (``../../examples/volcanology/plot_11_morton_taylor_turner_buoyant_plumes.py``)
-     - 00:00.109
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_geophysics_plot_16_igrf_reference_field.py` (``../../examples/geophysics/plot_16_igrf_reference_field.py``)
-     - 00:00.108
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_glaciology_plot_10_meier_glacier_mass_balance.py` (``../../examples/glaciology/plot_10_meier_glacier_mass_balance.py``)
-     - 00:00.106
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_seismology_plot_05_reid_elastic_rebound.py` (``../../examples/seismology/plot_05_reid_elastic_rebound.py``)
-     - 00:00.106
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_13_culling_hillslope_diffusion.py` (``../../examples/geomorphology/plot_13_culling_hillslope_diffusion.py``)
-     - 00:00.105
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_12_teisserenc_de_bort_stratosphere.py` (``../../examples/atmosphere/plot_12_teisserenc_de_bort_stratosphere.py``)
-     - 00:00.104
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_climate_plot_05_milankovic_orbital_insolation.py` (``../../examples/climate/plot_05_milankovic_orbital_insolation.py``)
-     - 00:00.103
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_17_wilson_head_dike_ascent.py` (``../../examples/volcanology/plot_17_wilson_head_dike_ascent.py``)
-     - 00:00.102
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_oceanography_plot_16_teos10_seawater_density.py` (``../../examples/oceanography/plot_16_teos10_seawater_density.py``)
-     - 00:00.102
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_05_hjulstrom_curve.py` (``../../examples/geomorphology/plot_05_hjulstrom_curve.py``)
-     - 00:00.101
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_oceanography_plot_14_stommel_thermohaline_boxes.py` (``../../examples/oceanography/plot_14_stommel_thermohaline_boxes.py``)
-     - 00:00.100
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_geophysics_plot_04_bouguer_mountain_attraction.py` (``../../examples/geophysics/plot_04_bouguer_mountain_attraction.py``)
-     - 00:00.097
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_glaciology_plot_12_dansgaard_johnsen_age_depth_model.py` (``../../examples/glaciology/plot_12_dansgaard_johnsen_age_depth_model.py``)
-     - 00:00.096
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_geophysics_plot_07_stokes_geoid_formula.py` (``../../examples/geophysics/plot_07_stokes_geoid_formula.py``)
-     - 00:00.092
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_seismology_plot_13_ricker_wavelet.py` (``../../examples/seismology/plot_13_ricker_wavelet.py``)
-     - 00:00.091
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_01_playfair_accordant_junctions.py` (``../../examples/geomorphology/plot_01_playfair_accordant_junctions.py``)
-     - 00:00.089
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_climate_plot_18_held_fast_slow_response.py` (``../../examples/climate/plot_18_held_fast_slow_response.py``)
-     - 00:00.089
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_18_charney_eniac_forecast.py` (``../../examples/atmosphere/plot_18_charney_eniac_forecast.py``)
-     - 00:00.088
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_06_finsterwalder_schunk_degree_day.py` (``../../examples/hydrology/plot_06_finsterwalder_schunk_degree_day.py``)
-     - 00:00.086
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_seismology_plot_11_jeffreys_bullen_travel_times.py` (``../../examples/seismology/plot_11_jeffreys_bullen_travel_times.py``)
-     - 00:00.086
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_glaciology_plot_18_schoof_grounding_line_flux.py` (``../../examples/glaciology/plot_18_schoof_grounding_line_flux.py``)
-     - 00:00.085
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_09_bullard_fit_of_the_continents.py` (``../../examples/plate_tectonics/plot_09_bullard_fit_of_the_continents.py``)
-     - 00:00.084
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_02_rutherford_soddy_decay_law.py` (``../../examples/volcanology/plot_02_rutherford_soddy_decay_law.py``)
-     - 00:00.084
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_glaciology_plot_16_barnola_vostok_co2_record.py` (``../../examples/glaciology/plot_16_barnola_vostok_co2_record.py``)
-     - 00:00.084
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_16_wilson_sparks_eruption_columns.py` (``../../examples/volcanology/plot_16_wilson_sparks_eruption_columns.py``)
-     - 00:00.084
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_climate_plot_15_myhre_forcing_formulas.py` (``../../examples/climate/plot_15_myhre_forcing_formulas.py``)
-     - 00:00.082
+     - 00:00.806
      - 0.0
    * - :ref:`sphx_glr_api_gallery_climate_plot_03_stefan_t4_law.py` (``../../examples/climate/plot_03_stefan_t4_law.py``)
-     - 00:00.081
+     - 00:00.748
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_geophysics_plot_01_gilbert_magnetic_earth.py` (``../../examples/geophysics/plot_01_gilbert_magnetic_earth.py``)
-     - 00:00.080
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_17_lal_cosmogenic_erosion_rates.py` (``../../examples/geomorphology/plot_17_lal_cosmogenic_erosion_rates.py``)
+     - 00:00.704
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_glaciology_plot_17_reeh_positive_degree_day_melt.py` (``../../examples/glaciology/plot_17_reeh_positive_degree_day_melt.py``)
-     - 00:00.080
+   * - :ref:`sphx_glr_api_gallery_climate_plot_08_keeling_curve.py` (``../../examples/climate/plot_08_keeling_curve.py``)
+     - 00:00.702
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_geophysics_plot_12_runcorn_apparent_polar_wander.py` (``../../examples/geophysics/plot_12_runcorn_apparent_polar_wander.py``)
-     - 00:00.079
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_11_leopold_maddock_hydraulic_geometry.py` (``../../examples/geomorphology/plot_11_leopold_maddock_hydraulic_geometry.py``)
+     - 00:00.670
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_04_hadley_circulation.py` (``../../examples/atmosphere/plot_04_hadley_circulation.py``)
-     - 00:00.079
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_03_gilbert_graded_river.py` (``../../examples/geomorphology/plot_03_gilbert_graded_river.py``)
+     - 00:00.647
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_09_meyer_peter_muller_bedload.py` (``../../examples/geomorphology/plot_09_meyer_peter_muller_bedload.py``)
-     - 00:00.079
+   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_04_hertz_floating_plate.py` (``../../examples/plate_tectonics/plot_04_hertz_floating_plate.py``)
+     - 00:00.647
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_08_bagnold_blown_sand.py` (``../../examples/geomorphology/plot_08_bagnold_blown_sand.py``)
-     - 00:00.078
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_06_shields_threshold_of_motion.py` (``../../examples/geomorphology/plot_06_shields_threshold_of_motion.py``)
-     - 00:00.077
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_oceanography_plot_13_stommel_western_intensification.py` (``../../examples/oceanography/plot_13_stommel_western_intensification.py``)
-     - 00:00.076
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_15_flint_slope_area_relation.py` (``../../examples/geomorphology/plot_15_flint_slope_area_relation.py``)
-     - 00:00.074
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_climate_plot_14_hansen_ocean_heat_uptake.py` (``../../examples/climate/plot_14_hansen_ocean_heat_uptake.py``)
-     - 00:00.074
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_06_goldschmidt_ionic_substitution.py` (``../../examples/volcanology/plot_06_goldschmidt_ionic_substitution.py``)
-     - 00:00.074
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_seismology_plot_14_knopoff_q.py` (``../../examples/seismology/plot_14_knopoff_q.py``)
-     - 00:00.073
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_12_hack_law.py` (``../../examples/geomorphology/plot_12_hack_law.py``)
-     - 00:00.073
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_geophysics_plot_05_cavendish_weighs_the_earth.py` (``../../examples/geophysics/plot_05_cavendish_weighs_the_earth.py``)
-     - 00:00.072
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_02_stokes_settling_velocity.py` (``../../examples/geomorphology/plot_02_stokes_settling_velocity.py``)
-     - 00:00.071
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_12_isacks_oliver_sykes_subducting_slabs.py` (``../../examples/plate_tectonics/plot_12_isacks_oliver_sykes_subducting_slabs.py``)
-     - 00:00.070
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_oceanography_plot_04_stokes_deep_water_waves.py` (``../../examples/oceanography/plot_04_stokes_deep_water_waves.py``)
-     - 00:00.069
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_08_magnus_vapour_pressure.py` (``../../examples/atmosphere/plot_08_magnus_vapour_pressure.py``)
-     - 00:00.067
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_seismology_plot_09_richter_magnitude.py` (``../../examples/seismology/plot_09_richter_magnitude.py``)
-     - 00:00.067
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_seismology_plot_12_gutenberg_richter_law.py` (``../../examples/seismology/plot_12_gutenberg_richter_law.py``)
-     - 00:00.065
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_climate_plot_06_callendar_measured_warming.py` (``../../examples/climate/plot_06_callendar_measured_warming.py``)
-     - 00:00.065
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_15_richardson_numerical_forecast.py` (``../../examples/atmosphere/plot_15_richardson_numerical_forecast.py``)
-     - 00:00.064
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_06_poisson_adiabat.py` (``../../examples/atmosphere/plot_06_poisson_adiabat.py``)
-     - 00:00.064
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_geophysics_plot_02_newton_oblate_earth.py` (``../../examples/geophysics/plot_02_newton_oblate_earth.py``)
-     - 00:00.064
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_climate_plot_09_manabe_wetherald_radiative_convective.py` (``../../examples/climate/plot_09_manabe_wetherald_radiative_convective.py``)
-     - 00:00.063
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_10_wilson_transform_faults.py` (``../../examples/plate_tectonics/plot_10_wilson_transform_faults.py``)
-     - 00:00.060
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_seismology_plot_17_prem_travel_time.py` (``../../examples/seismology/plot_17_prem_travel_time.py``)
-     - 00:00.059
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_geophysics_plot_09_love_numbers.py` (``../../examples/geophysics/plot_09_love_numbers.py``)
-     - 00:00.059
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_07_urey_isotope_paleothermometer.py` (``../../examples/volcanology/plot_07_urey_isotope_paleothermometer.py``)
-     - 00:00.058
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_oceanography_plot_15_munk_abyssal_recipes.py` (``../../examples/oceanography/plot_15_munk_abyssal_recipes.py``)
-     - 00:00.056
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_geophysics_plot_03_clairaut_theorem.py` (``../../examples/geophysics/plot_03_clairaut_theorem.py``)
-     - 00:00.056
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_geophysics_plot_15_cox_doell_dalrymple_polarity_timescale.py` (``../../examples/geophysics/plot_15_cox_doell_dalrymple_polarity_timescale.py``)
-     - 00:00.056
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_19_moncrieff_miller_cape.py` (``../../examples/atmosphere/plot_19_moncrieff_miller_cape.py``)
-     - 00:00.056
+   * - :ref:`sphx_glr_api_gallery_geophysics_plot_10_larmor_self_exciting_dynamo.py` (``../../examples/geophysics/plot_10_larmor_self_exciting_dynamo.py``)
+     - 00:00.633
      - 0.0
    * - :ref:`sphx_glr_api_gallery_seismology_plot_15_aki_seismic_moment.py` (``../../examples/seismology/plot_15_aki_seismic_moment.py``)
-     - 00:00.054
+     - 00:00.629
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_03_halley_barometric_altitude.py` (``../../examples/atmosphere/plot_03_halley_barometric_altitude.py``)
-     - 00:00.053
+   * - :ref:`sphx_glr_api_gallery_seismology_plot_08_zoeppritz_reflection.py` (``../../examples/seismology/plot_08_zoeppritz_reflection.py``)
+     - 00:00.619
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_16_parsons_sclater_depth_age.py` (``../../examples/plate_tectonics/plot_16_parsons_sclater_depth_age.py``)
-     - 00:00.052
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_19_beven_kirkby_topmodel.py` (``../../examples/hydrology/plot_19_beven_kirkby_topmodel.py``)
+     - 00:00.602
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_01_torricelli_barometer.py` (``../../examples/atmosphere/plot_01_torricelli_barometer.py``)
-     - 00:00.052
+   * - :ref:`sphx_glr_api_gallery_seismology_plot_09_richter_magnitude.py` (``../../examples/seismology/plot_09_richter_magnitude.py``)
+     - 00:00.598
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_05_bowen_reaction_series.py` (``../../examples/volcanology/plot_05_bowen_reaction_series.py``)
-     - 00:00.051
+   * - :ref:`sphx_glr_api_gallery_geophysics_plot_16_igrf_reference_field.py` (``../../examples/geophysics/plot_16_igrf_reference_field.py``)
+     - 00:00.592
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_oceanography_plot_06_knudsen_equation_of_state.py` (``../../examples/oceanography/plot_06_knudsen_equation_of_state.py``)
-     - 00:00.051
+   * - :ref:`sphx_glr_api_gallery_seismology_plot_12_gutenberg_richter_law.py` (``../../examples/seismology/plot_12_gutenberg_richter_law.py``)
+     - 00:00.571
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_14_horton_laws_of_stream_numbers.py` (``../../examples/hydrology/plot_14_horton_laws_of_stream_numbers.py``)
-     - 00:00.051
+   * - :ref:`sphx_glr_api_gallery_geophysics_plot_06_gauss_spherical_harmonic_field.py` (``../../examples/geophysics/plot_06_gauss_spherical_harmonic_field.py``)
+     - 00:00.553
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_seismology_plot_16_hanks_kanamori_moment_magnitude.py` (``../../examples/seismology/plot_16_hanks_kanamori_moment_magnitude.py``)
-     - 00:00.050
+   * - :ref:`sphx_glr_api_gallery_glaciology_plot_10_meier_glacier_mass_balance.py` (``../../examples/glaciology/plot_10_meier_glacier_mass_balance.py``)
+     - 00:00.546
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_15_cooper_jacob_straight_line_method.py` (``../../examples/hydrology/plot_15_cooper_jacob_straight_line_method.py``)
-     - 00:00.049
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_16_howard_kerby_knickpoint_migration.py` (``../../examples/geomorphology/plot_16_howard_kerby_knickpoint_migration.py``)
+     - 00:00.493
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_10_strahler_stream_order.py` (``../../examples/geomorphology/plot_10_strahler_stream_order.py``)
-     - 00:00.048
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_07_manning_formula.py` (``../../examples/hydrology/plot_07_manning_formula.py``)
+     - 00:00.491
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_climate_plot_05_milankovic_orbital_insolation.py` (``../../examples/climate/plot_05_milankovic_orbital_insolation.py``)
+     - 00:00.477
      - 0.0
    * - :ref:`sphx_glr_api_gallery_seismology_plot_06_love_waves.py` (``../../examples/seismology/plot_06_love_waves.py``)
-     - 00:00.047
+     - 00:00.447
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_01_perrault_catchment_water_balance.py` (``../../examples/hydrology/plot_01_perrault_catchment_water_balance.py``)
-     - 00:00.047
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_20_celia_mass_conservative_richards.py` (``../../examples/hydrology/plot_20_celia_mass_conservative_richards.py``)
+     - 00:00.442
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_oceanography_plot_02_laplace_tidal_equations.py` (``../../examples/oceanography/plot_02_laplace_tidal_equations.py``)
-     - 00:00.046
+   * - :ref:`sphx_glr_api_gallery_glaciology_plot_12_dansgaard_johnsen_age_depth_model.py` (``../../examples/glaciology/plot_12_dansgaard_johnsen_age_depth_model.py``)
+     - 00:00.431
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_glaciology_plot_13_weertman_marine_ice_sheet_instability.py` (``../../examples/glaciology/plot_13_weertman_marine_ice_sheet_instability.py``)
-     - 00:00.046
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_10_hertz_moist_adiabats.py` (``../../examples/atmosphere/plot_10_hertz_moist_adiabats.py``)
+     - 00:00.423
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_glaciology_plot_06_nye_perfectly_plastic_ice_sheet.py` (``../../examples/glaciology/plot_06_nye_perfectly_plastic_ice_sheet.py``)
-     - 00:00.045
+   * - :ref:`sphx_glr_api_gallery_glaciology_plot_16_barnola_vostok_co2_record.py` (``../../examples/glaciology/plot_16_barnola_vostok_co2_record.py``)
+     - 00:00.412
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_18_newhall_self_volcanic_explosivity_index.py` (``../../examples/volcanology/plot_18_newhall_self_volcanic_explosivity_index.py``)
-     - 00:00.045
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_16_wilson_sparks_eruption_columns.py` (``../../examples/volcanology/plot_16_wilson_sparks_eruption_columns.py``)
+     - 00:00.406
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_18_monteith_canopy_resistance.py` (``../../examples/hydrology/plot_18_monteith_canopy_resistance.py``)
-     - 00:00.044
+   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_03_kelvin_cooling_earth_grid.py` (``../../examples/plate_tectonics/plot_03_kelvin_cooling_earth_grid.py``)
+     - 00:00.387
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_geophysics_plot_08_brunhes_reversed_magnetization.py` (``../../examples/geophysics/plot_08_brunhes_reversed_magnetization.py``)
-     - 00:00.044
+   * - :ref:`sphx_glr_api_gallery_climate_plot_18_held_fast_slow_response.py` (``../../examples/climate/plot_18_held_fast_slow_response.py``)
+     - 00:00.382
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_seismology_plot_11_jeffreys_bullen_travel_times.py` (``../../examples/seismology/plot_11_jeffreys_bullen_travel_times.py``)
+     - 00:00.378
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_02_rutherford_soddy_decay_law.py` (``../../examples/volcanology/plot_02_rutherford_soddy_decay_law.py``)
+     - 00:00.378
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_12_hack_law.py` (``../../examples/geomorphology/plot_12_hack_law.py``)
+     - 00:00.378
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_09_bullard_fit_of_the_continents.py` (``../../examples/plate_tectonics/plot_09_bullard_fit_of_the_continents.py``)
+     - 00:00.370
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_11_morton_taylor_turner_buoyant_plumes.py` (``../../examples/volcanology/plot_11_morton_taylor_turner_buoyant_plumes.py``)
+     - 00:00.369
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_13_culling_hillslope_diffusion.py` (``../../examples/geomorphology/plot_13_culling_hillslope_diffusion.py``)
+     - 00:00.368
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_seismology_plot_03_omori_aftershock_decay.py` (``../../examples/seismology/plot_03_omori_aftershock_decay.py``)
+     - 00:00.366
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_seismology_plot_05_reid_elastic_rebound.py` (``../../examples/seismology/plot_05_reid_elastic_rebound.py``)
+     - 00:00.358
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geophysics_plot_15_cox_doell_dalrymple_polarity_timescale.py` (``../../examples/geophysics/plot_15_cox_doell_dalrymple_polarity_timescale.py``)
+     - 00:00.350
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_17_wilson_head_dike_ascent.py` (``../../examples/volcanology/plot_17_wilson_head_dike_ascent.py``)
+     - 00:00.337
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_06_finsterwalder_schunk_degree_day.py` (``../../examples/hydrology/plot_06_finsterwalder_schunk_degree_day.py``)
+     - 00:00.337
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_05_hjulstrom_curve.py` (``../../examples/geomorphology/plot_05_hjulstrom_curve.py``)
+     - 00:00.330
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_oceanography_plot_16_teos10_seawater_density.py` (``../../examples/oceanography/plot_16_teos10_seawater_density.py``)
+     - 00:00.326
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_oceanography_plot_14_stommel_thermohaline_boxes.py` (``../../examples/oceanography/plot_14_stommel_thermohaline_boxes.py``)
+     - 00:00.322
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geophysics_plot_07_stokes_geoid_formula.py` (``../../examples/geophysics/plot_07_stokes_geoid_formula.py``)
+     - 00:00.319
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_06_shields_threshold_of_motion.py` (``../../examples/geomorphology/plot_06_shields_threshold_of_motion.py``)
+     - 00:00.318
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geophysics_plot_12_runcorn_apparent_polar_wander.py` (``../../examples/geophysics/plot_12_runcorn_apparent_polar_wander.py``)
+     - 00:00.316
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_02_stokes_settling_velocity.py` (``../../examples/geomorphology/plot_02_stokes_settling_velocity.py``)
+     - 00:00.308
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_climate_plot_15_myhre_forcing_formulas.py` (``../../examples/climate/plot_15_myhre_forcing_formulas.py``)
+     - 00:00.307
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_07_espy_cloud_base.py` (``../../examples/atmosphere/plot_07_espy_cloud_base.py``)
+     - 00:00.295
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_oceanography_plot_10_gustafson_kullenberg_inertial_oscillations.py` (``../../examples/oceanography/plot_10_gustafson_kullenberg_inertial_oscillations.py``)
+     - 00:00.295
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_seismology_plot_14_knopoff_q.py` (``../../examples/seismology/plot_14_knopoff_q.py``)
+     - 00:00.281
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_glaciology_plot_17_reeh_positive_degree_day_melt.py` (``../../examples/glaciology/plot_17_reeh_positive_degree_day_melt.py``)
+     - 00:00.281
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_climate_plot_14_hansen_ocean_heat_uptake.py` (``../../examples/climate/plot_14_hansen_ocean_heat_uptake.py``)
+     - 00:00.281
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_01_playfair_accordant_junctions.py` (``../../examples/geomorphology/plot_01_playfair_accordant_junctions.py``)
+     - 00:00.276
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_glaciology_plot_18_schoof_grounding_line_flux.py` (``../../examples/glaciology/plot_18_schoof_grounding_line_flux.py``)
+     - 00:00.269
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_12_isacks_oliver_sykes_subducting_slabs.py` (``../../examples/plate_tectonics/plot_12_isacks_oliver_sykes_subducting_slabs.py``)
+     - 00:00.256
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_seismology_plot_13_ricker_wavelet.py` (``../../examples/seismology/plot_13_ricker_wavelet.py``)
+     - 00:00.254
      - 0.0
    * - :ref:`sphx_glr_api_gallery_volcanology_plot_15_shaw_magma_viscosity.py` (``../../examples/volcanology/plot_15_shaw_magma_viscosity.py``)
-     - 00:00.044
+     - 00:00.250
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_16_penman_evaporation.py` (``../../examples/hydrology/plot_16_penman_evaporation.py``)
-     - 00:00.043
+   * - :ref:`sphx_glr_api_gallery_geophysics_plot_01_gilbert_magnetic_earth.py` (``../../examples/geophysics/plot_01_gilbert_magnetic_earth.py``)
+     - 00:00.247
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_13_mccarthy_muskingum_routing.py` (``../../examples/hydrology/plot_13_mccarthy_muskingum_routing.py``)
-     - 00:00.043
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_04_hadley_circulation.py` (``../../examples/atmosphere/plot_04_hadley_circulation.py``)
+     - 00:00.243
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_glaciology_plot_08_nye_crevasse_depth.py` (``../../examples/glaciology/plot_08_nye_crevasse_depth.py``)
-     - 00:00.042
+   * - :ref:`sphx_glr_api_gallery_geophysics_plot_11_matuyama_reversed_epoch.py` (``../../examples/geophysics/plot_11_matuyama_reversed_epoch.py``)
+     - 00:00.236
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_seismology_plot_01_poisson_two_elastic_waves.py` (``../../examples/seismology/plot_01_poisson_two_elastic_waves.py``)
-     - 00:00.042
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_15_flint_slope_area_relation.py` (``../../examples/geomorphology/plot_15_flint_slope_area_relation.py``)
+     - 00:00.233
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_04_holmes_age_of_the_earth.py` (``../../examples/volcanology/plot_04_holmes_age_of_the_earth.py``)
-     - 00:00.042
+   * - :ref:`sphx_glr_api_gallery_geophysics_plot_02_newton_oblate_earth.py` (``../../examples/geophysics/plot_02_newton_oblate_earth.py``)
+     - 00:00.230
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_14_richardson_turbulence_criterion.py` (``../../examples/atmosphere/plot_14_richardson_turbulence_criterion.py``)
-     - 00:00.041
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_03_halley_barometric_altitude.py` (``../../examples/atmosphere/plot_03_halley_barometric_altitude.py``)
+     - 00:00.228
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_geophysics_plot_14_king_hele_satellite_flattening.py` (``../../examples/geophysics/plot_14_king_hele_satellite_flattening.py``)
-     - 00:00.041
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_09_buys_ballot_law.py` (``../../examples/atmosphere/plot_09_buys_ballot_law.py``)
+     - 00:00.225
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_05_bowen_reaction_series.py` (``../../examples/volcanology/plot_05_bowen_reaction_series.py``)
+     - 00:00.224
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_14_horton_laws_of_stream_numbers.py` (``../../examples/hydrology/plot_14_horton_laws_of_stream_numbers.py``)
+     - 00:00.223
      - 0.0
    * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_08_vine_matthews_magnetic_stripes.py` (``../../examples/plate_tectonics/plot_08_vine_matthews_magnetic_stripes.py``)
-     - 00:00.041
+     - 00:00.221
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_05_dupuit_unconfined_flow.py` (``../../examples/hydrology/plot_05_dupuit_unconfined_flow.py``)
-     - 00:00.041
+   * - :ref:`sphx_glr_api_gallery_glaciology_plot_13_weertman_marine_ice_sheet_instability.py` (``../../examples/glaciology/plot_13_weertman_marine_ice_sheet_instability.py``)
+     - 00:00.211
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_09_richards_equation.py` (``../../examples/hydrology/plot_09_richards_equation.py``)
-     - 00:00.041
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_01_torricelli_barometer.py` (``../../examples/atmosphere/plot_01_torricelli_barometer.py``)
+     - 00:00.208
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_oceanography_plot_11_rossby_adjustment_radius.py` (``../../examples/oceanography/plot_11_rossby_adjustment_radius.py``)
-     - 00:00.041
+   * - :ref:`sphx_glr_api_gallery_seismology_plot_16_hanks_kanamori_moment_magnitude.py` (``../../examples/seismology/plot_16_hanks_kanamori_moment_magnitude.py``)
+     - 00:00.207
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_seismology_plot_10_lehmann_inner_core.py` (``../../examples/seismology/plot_10_lehmann_inner_core.py``)
-     - 00:00.041
+   * - :ref:`sphx_glr_api_gallery_oceanography_plot_13_stommel_western_intensification.py` (``../../examples/oceanography/plot_13_stommel_western_intensification.py``)
+     - 00:00.203
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_05_dalton_partial_pressures.py` (``../../examples/atmosphere/plot_05_dalton_partial_pressures.py``)
-     - 00:00.040
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_07_urey_isotope_paleothermometer.py` (``../../examples/volcanology/plot_07_urey_isotope_paleothermometer.py``)
+     - 00:00.201
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_climate_plot_07_revelle_suess_buffer_factor.py` (``../../examples/climate/plot_07_revelle_suess_buffer_factor.py``)
-     - 00:00.039
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_11_von_bezold_potential_temperature.py` (``../../examples/atmosphere/plot_11_von_bezold_potential_temperature.py``)
-     - 00:00.039
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_15_forsyth_uyeda_slab_pull.py` (``../../examples/plate_tectonics/plot_15_forsyth_uyeda_slab_pull.py``)
-     - 00:00.037
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_seismology_plot_02_rayleigh_surface_waves.py` (``../../examples/seismology/plot_02_rayleigh_surface_waves.py``)
-     - 00:00.037
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_03_dalton_evaporation_law.py` (``../../examples/hydrology/plot_03_dalton_evaporation_law.py``)
-     - 00:00.037
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_geophysics_plot_17_grace_gravity_changes.py` (``../../examples/geophysics/plot_17_grace_gravity_changes.py``)
-     - 00:00.037
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_climate_plot_16_gregory_forcing_feedback_regression.py` (``../../examples/climate/plot_16_gregory_forcing_feedback_regression.py``)
-     - 00:00.037
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_07_hess_seafloor_spreading.py` (``../../examples/plate_tectonics/plot_07_hess_seafloor_spreading.py``)
-     - 00:00.037
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_oceanography_plot_01_newton_equilibrium_tide.py` (``../../examples/oceanography/plot_01_newton_equilibrium_tide.py``)
-     - 00:00.036
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_17_rossby_planetary_waves.py` (``../../examples/atmosphere/plot_17_rossby_planetary_waves.py``)
-     - 00:00.036
+   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_10_wilson_transform_faults.py` (``../../examples/plate_tectonics/plot_10_wilson_transform_faults.py``)
+     - 00:00.200
      - 0.0
    * - :ref:`sphx_glr_api_gallery_geomorphology_plot_14_wolman_miller_effective_discharge.py` (``../../examples/geomorphology/plot_14_wolman_miller_effective_discharge.py``)
-     - 00:00.036
+     - 00:00.200
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_16_vaisala_brunt_buoyancy_frequency.py` (``../../examples/atmosphere/plot_16_vaisala_brunt_buoyancy_frequency.py``)
-     - 00:00.036
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_08_bagnold_blown_sand.py` (``../../examples/geomorphology/plot_08_bagnold_blown_sand.py``)
+     - 00:00.198
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_07_hess_seafloor_spreading.py` (``../../examples/plate_tectonics/plot_07_hess_seafloor_spreading.py``)
+     - 00:00.192
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_01_euler_rotation_theorem.py` (``../../examples/plate_tectonics/plot_01_euler_rotation_theorem.py``)
+     - 00:00.191
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_seismology_plot_17_prem_travel_time.py` (``../../examples/seismology/plot_17_prem_travel_time.py``)
+     - 00:00.191
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_climate_plot_09_manabe_wetherald_radiative_convective.py` (``../../examples/climate/plot_09_manabe_wetherald_radiative_convective.py``)
+     - 00:00.191
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_12_teisserenc_de_bort_stratosphere.py` (``../../examples/atmosphere/plot_12_teisserenc_de_bort_stratosphere.py``)
+     - 00:00.190
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_glaciology_plot_05_haskell_mantle_viscosity.py` (``../../examples/glaciology/plot_05_haskell_mantle_viscosity.py``)
+     - 00:00.189
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_18_charney_eniac_forecast.py` (``../../examples/atmosphere/plot_18_charney_eniac_forecast.py``)
+     - 00:00.188
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_oceanography_plot_02_laplace_tidal_equations.py` (``../../examples/oceanography/plot_02_laplace_tidal_equations.py``)
+     - 00:00.187
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_oceanography_plot_15_munk_abyssal_recipes.py` (``../../examples/oceanography/plot_15_munk_abyssal_recipes.py``)
+     - 00:00.186
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_15_cooper_jacob_straight_line_method.py` (``../../examples/hydrology/plot_15_cooper_jacob_straight_line_method.py``)
+     - 00:00.178
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_10_strahler_stream_order.py` (``../../examples/geomorphology/plot_10_strahler_stream_order.py``)
+     - 00:00.174
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geophysics_plot_05_cavendish_weighs_the_earth.py` (``../../examples/geophysics/plot_05_cavendish_weighs_the_earth.py``)
+     - 00:00.173
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_18_newhall_self_volcanic_explosivity_index.py` (``../../examples/volcanology/plot_18_newhall_self_volcanic_explosivity_index.py``)
+     - 00:00.171
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_seismology_plot_02_rayleigh_surface_waves.py` (``../../examples/seismology/plot_02_rayleigh_surface_waves.py``)
+     - 00:00.164
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_06_goldschmidt_ionic_substitution.py` (``../../examples/volcanology/plot_06_goldschmidt_ionic_substitution.py``)
+     - 00:00.162
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geophysics_plot_17_grace_gravity_changes.py` (``../../examples/geophysics/plot_17_grace_gravity_changes.py``)
+     - 00:00.162
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_16_parsons_sclater_depth_age.py` (``../../examples/plate_tectonics/plot_16_parsons_sclater_depth_age.py``)
+     - 00:00.162
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_08_magnus_vapour_pressure.py` (``../../examples/atmosphere/plot_08_magnus_vapour_pressure.py``)
+     - 00:00.160
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_02_airy_isostasy.py` (``../../examples/plate_tectonics/plot_02_airy_isostasy.py``)
+     - 00:00.159
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_climate_plot_07_revelle_suess_buffer_factor.py` (``../../examples/climate/plot_07_revelle_suess_buffer_factor.py``)
+     - 00:00.159
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_05_wegener_continental_drift.py` (``../../examples/plate_tectonics/plot_05_wegener_continental_drift.py``)
+     - 00:00.158
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_climate_plot_06_callendar_measured_warming.py` (``../../examples/climate/plot_06_callendar_measured_warming.py``)
+     - 00:00.156
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_glaciology_plot_11_dansgaard_isotope_thermometer.py` (``../../examples/glaciology/plot_11_dansgaard_isotope_thermometer.py``)
+     - 00:00.155
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_15_richardson_numerical_forecast.py` (``../../examples/atmosphere/plot_15_richardson_numerical_forecast.py``)
+     - 00:00.154
      - 0.0
    * - :ref:`sphx_glr_api_gallery_glaciology_plot_02_forbes_viscous_glacier_flow.py` (``../../examples/glaciology/plot_02_forbes_viscous_glacier_flow.py``)
-     - 00:00.036
+     - 00:00.151
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_glaciology_plot_03_jamieson_glacial_isostasy.py` (``../../examples/glaciology/plot_03_jamieson_glacial_isostasy.py``)
+     - 00:00.151
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_oceanography_plot_04_stokes_deep_water_waves.py` (``../../examples/oceanography/plot_04_stokes_deep_water_waves.py``)
+     - 00:00.150
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_14_richardson_turbulence_criterion.py` (``../../examples/atmosphere/plot_14_richardson_turbulence_criterion.py``)
+     - 00:00.148
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_11_horton_infiltration_capacity.py` (``../../examples/hydrology/plot_11_horton_infiltration_capacity.py``)
+     - 00:00.145
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_16_penman_evaporation.py` (``../../examples/hydrology/plot_16_penman_evaporation.py``)
+     - 00:00.144
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geomorphology_plot_09_meyer_peter_muller_bedload.py` (``../../examples/geomorphology/plot_09_meyer_peter_muller_bedload.py``)
+     - 00:00.142
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_oceanography_plot_09_ekman_spiral.py` (``../../examples/oceanography/plot_09_ekman_spiral.py``)
+     - 00:00.139
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geophysics_plot_04_bouguer_mountain_attraction.py` (``../../examples/geophysics/plot_04_bouguer_mountain_attraction.py``)
+     - 00:00.139
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_climate_plot_13_charney_report_sensitivity.py` (``../../examples/climate/plot_13_charney_report_sensitivity.py``)
+     - 00:00.139
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_13_mccarthy_muskingum_routing.py` (``../../examples/hydrology/plot_13_mccarthy_muskingum_routing.py``)
+     - 00:00.136
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_16_vaisala_brunt_buoyancy_frequency.py` (``../../examples/atmosphere/plot_16_vaisala_brunt_buoyancy_frequency.py``)
+     - 00:00.133
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_seismology_plot_04_mohorovicic_discontinuity.py` (``../../examples/seismology/plot_04_mohorovicic_discontinuity.py``)
+     - 00:00.127
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_05_dalton_partial_pressures.py` (``../../examples/atmosphere/plot_05_dalton_partial_pressures.py``)
+     - 00:00.127
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_09_patterson_age_of_the_earth.py` (``../../examples/volcanology/plot_09_patterson_age_of_the_earth.py``)
+     - 00:00.123
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geophysics_plot_14_king_hele_satellite_flattening.py` (``../../examples/geophysics/plot_14_king_hele_satellite_flattening.py``)
+     - 00:00.123
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_02_pascal_perier_puy_de_dome.py` (``../../examples/atmosphere/plot_02_pascal_perier_puy_de_dome.py``)
+     - 00:00.121
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_10_sherman_unit_hydrograph.py` (``../../examples/hydrology/plot_10_sherman_unit_hydrograph.py``)
+     - 00:00.121
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_14_morgan_hotspot_tracks.py` (``../../examples/plate_tectonics/plot_14_morgan_hotspot_tracks.py``)
+     - 00:00.121
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_oceanography_plot_12_sverdrup_balance.py` (``../../examples/oceanography/plot_12_sverdrup_balance.py``)
+     - 00:00.119
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_climate_plot_10_budyko_sellers_ice_albedo.py` (``../../examples/climate/plot_10_budyko_sellers_ice_albedo.py``)
+     - 00:00.118
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_14_nicolaysen_isochron.py` (``../../examples/volcanology/plot_14_nicolaysen_isochron.py``)
+     - 00:00.116
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_05_dupuit_unconfined_flow.py` (``../../examples/hydrology/plot_05_dupuit_unconfined_flow.py``)
+     - 00:00.116
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_06_poisson_adiabat.py` (``../../examples/atmosphere/plot_06_poisson_adiabat.py``)
+     - 00:00.113
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_19_moncrieff_miller_cape.py` (``../../examples/atmosphere/plot_19_moncrieff_miller_cape.py``)
+     - 00:00.112
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_13_walcott_lithospheric_flexure.py` (``../../examples/plate_tectonics/plot_13_walcott_lithospheric_flexure.py``)
+     - 00:00.112
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_03_boltwood_uranium_lead_ages.py` (``../../examples/volcanology/plot_03_boltwood_uranium_lead_ages.py``)
+     - 00:00.111
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_03_dalton_evaporation_law.py` (``../../examples/hydrology/plot_03_dalton_evaporation_law.py``)
+     - 00:00.110
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_climate_plot_16_gregory_forcing_feedback_regression.py` (``../../examples/climate/plot_16_gregory_forcing_feedback_regression.py``)
+     - 00:00.108
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_11_mckenzie_parker_plates_on_sphere.py` (``../../examples/plate_tectonics/plot_11_mckenzie_parker_plates_on_sphere.py``)
+     - 00:00.106
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_oceanography_plot_01_newton_equilibrium_tide.py` (``../../examples/oceanography/plot_01_newton_equilibrium_tide.py``)
+     - 00:00.104
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geophysics_plot_03_clairaut_theorem.py` (``../../examples/geophysics/plot_03_clairaut_theorem.py``)
+     - 00:00.103
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_oceanography_plot_11_rossby_adjustment_radius.py` (``../../examples/oceanography/plot_11_rossby_adjustment_radius.py``)
+     - 00:00.103
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_15_forsyth_uyeda_slab_pull.py` (``../../examples/plate_tectonics/plot_15_forsyth_uyeda_slab_pull.py``)
+     - 00:00.101
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_glaciology_plot_08_nye_crevasse_depth.py` (``../../examples/glaciology/plot_08_nye_crevasse_depth.py``)
+     - 00:00.094
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_13_bjerknes_forecasting_programme.py` (``../../examples/atmosphere/plot_13_bjerknes_forecasting_programme.py``)
+     - 00:00.088
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_climate_plot_02_foote_heated_co2.py` (``../../examples/climate/plot_02_foote_heated_co2.py``)
+     - 00:00.087
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_18_monteith_canopy_resistance.py` (``../../examples/hydrology/plot_18_monteith_canopy_resistance.py``)
+     - 00:00.086
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_17_rossby_planetary_waves.py` (``../../examples/atmosphere/plot_17_rossby_planetary_waves.py``)
+     - 00:00.081
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_climate_plot_04_arrhenius_co2_sensitivity.py` (``../../examples/climate/plot_04_arrhenius_co2_sensitivity.py``)
+     - 00:00.080
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_climate_plot_17_sea_level_budget.py` (``../../examples/climate/plot_17_sea_level_budget.py``)
+     - 00:00.079
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_oceanography_plot_06_knudsen_equation_of_state.py` (``../../examples/oceanography/plot_06_knudsen_equation_of_state.py``)
+     - 00:00.079
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_climate_plot_01_fourier_greenhouse.py` (``../../examples/climate/plot_01_fourier_greenhouse.py``)
+     - 00:00.078
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_02_chezy_open_channel_formula.py` (``../../examples/hydrology/plot_02_chezy_open_channel_formula.py``)
+     - 00:00.075
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geophysics_plot_09_love_numbers.py` (``../../examples/geophysics/plot_09_love_numbers.py``)
+     - 00:00.073
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_08_libby_radiocarbon.py` (``../../examples/volcanology/plot_08_libby_radiocarbon.py``)
+     - 00:00.073
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_01_perrault_catchment_water_balance.py` (``../../examples/hydrology/plot_01_perrault_catchment_water_balance.py``)
+     - 00:00.071
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_glaciology_plot_06_nye_perfectly_plastic_ice_sheet.py` (``../../examples/glaciology/plot_06_nye_perfectly_plastic_ice_sheet.py``)
+     - 00:00.071
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_09_richards_equation.py` (``../../examples/hydrology/plot_09_richards_equation.py``)
+     - 00:00.069
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_11_von_bezold_potential_temperature.py` (``../../examples/atmosphere/plot_11_von_bezold_potential_temperature.py``)
+     - 00:00.067
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_17_nuvel1_euler_circuit.py` (``../../examples/plate_tectonics/plot_17_nuvel1_euler_circuit.py``)
+     - 00:00.066
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_seismology_plot_07_gutenberg_core_shadow.py` (``../../examples/seismology/plot_07_gutenberg_core_shadow.py``)
+     - 00:00.066
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_04_holmes_age_of_the_earth.py` (``../../examples/volcanology/plot_04_holmes_age_of_the_earth.py``)
+     - 00:00.064
      - 0.0
    * - :ref:`sphx_glr_api_gallery_geomorphology_plot_07_rouse_suspended_sediment_profile.py` (``../../examples/geomorphology/plot_07_rouse_suspended_sediment_profile.py``)
-     - 00:00.036
+     - 00:00.060
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_10_wetherill_concordia.py` (``../../examples/volcanology/plot_10_wetherill_concordia.py``)
+     - 00:00.059
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_seismology_plot_01_poisson_two_elastic_waves.py` (``../../examples/seismology/plot_01_poisson_two_elastic_waves.py``)
+     - 00:00.058
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_oceanography_plot_07_sandstrom_helland_hansen_dynamic_method.py` (``../../examples/oceanography/plot_07_sandstrom_helland_hansen_dynamic_method.py``)
+     - 00:00.056
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_oceanography_plot_03_gerstner_trochoidal_wave.py` (``../../examples/oceanography/plot_03_gerstner_trochoidal_wave.py``)
+     - 00:00.056
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_geophysics_plot_08_brunhes_reversed_magnetization.py` (``../../examples/geophysics/plot_08_brunhes_reversed_magnetization.py``)
+     - 00:00.055
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_08_green_ampt_infiltration.py` (``../../examples/hydrology/plot_08_green_ampt_infiltration.py``)
+     - 00:00.053
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_12_mogi_point_source.py` (``../../examples/volcanology/plot_12_mogi_point_source.py``)
+     - 00:00.049
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_glaciology_plot_04_stefan_sea_ice_growth.py` (``../../examples/glaciology/plot_04_stefan_sea_ice_growth.py``)
+     - 00:00.048
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_hydrology_plot_04_darcy_law.py` (``../../examples/hydrology/plot_04_darcy_law.py``)
+     - 00:00.046
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_oceanography_plot_05_challenger_soundings.py` (``../../examples/oceanography/plot_05_challenger_soundings.py``)
+     - 00:00.041
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_01_rayleigh_fractional_distillation.py` (``../../examples/volcanology/plot_01_rayleigh_fractional_distillation.py``)
+     - 00:00.039
      - 0.0
    * - :ref:`sphx_glr_api_gallery_oceanography_plot_08_ekman_dead_water.py` (``../../examples/oceanography/plot_08_ekman_dead_water.py``)
      - 00:00.036
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_climate_plot_01_fourier_greenhouse.py` (``../../examples/climate/plot_01_fourier_greenhouse.py``)
-     - 00:00.036
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_02_pascal_perier_puy_de_dome.py` (``../../examples/atmosphere/plot_02_pascal_perier_puy_de_dome.py``)
-     - 00:00.035
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_12_mogi_point_source.py` (``../../examples/volcanology/plot_12_mogi_point_source.py``)
-     - 00:00.035
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_08_green_ampt_infiltration.py` (``../../examples/hydrology/plot_08_green_ampt_infiltration.py``)
-     - 00:00.034
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_geophysics_plot_11_matuyama_reversed_epoch.py` (``../../examples/geophysics/plot_11_matuyama_reversed_epoch.py``)
-     - 00:00.034
-     - 0.0
    * - :ref:`sphx_glr_api_gallery_glaciology_plot_09_weertman_sliding_law.py` (``../../examples/glaciology/plot_09_weertman_sliding_law.py``)
-     - 00:00.034
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_glaciology_plot_03_jamieson_glacial_isostasy.py` (``../../examples/glaciology/plot_03_jamieson_glacial_isostasy.py``)
-     - 00:00.034
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_14_nicolaysen_isochron.py` (``../../examples/volcanology/plot_14_nicolaysen_isochron.py``)
-     - 00:00.034
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_climate_plot_10_budyko_sellers_ice_albedo.py` (``../../examples/climate/plot_10_budyko_sellers_ice_albedo.py``)
-     - 00:00.034
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_05_wegener_continental_drift.py` (``../../examples/plate_tectonics/plot_05_wegener_continental_drift.py``)
-     - 00:00.033
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_glaciology_plot_04_stefan_sea_ice_growth.py` (``../../examples/glaciology/plot_04_stefan_sea_ice_growth.py``)
-     - 00:00.033
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_seismology_plot_07_gutenberg_core_shadow.py` (``../../examples/seismology/plot_07_gutenberg_core_shadow.py``)
      - 00:00.032
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_climate_plot_17_sea_level_budget.py` (``../../examples/climate/plot_17_sea_level_budget.py``)
-     - 00:00.032
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_climate_plot_04_arrhenius_co2_sensitivity.py` (``../../examples/climate/plot_04_arrhenius_co2_sensitivity.py``)
-     - 00:00.032
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_11_horton_infiltration_capacity.py` (``../../examples/hydrology/plot_11_horton_infiltration_capacity.py``)
-     - 00:00.032
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_climate_plot_02_foote_heated_co2.py` (``../../examples/climate/plot_02_foote_heated_co2.py``)
+   * - :ref:`sphx_glr_api_gallery_seismology_plot_10_lehmann_inner_core.py` (``../../examples/seismology/plot_10_lehmann_inner_core.py``)
      - 00:00.031
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_09_patterson_age_of_the_earth.py` (``../../examples/volcanology/plot_09_patterson_age_of_the_earth.py``)
-     - 00:00.031
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_02_chezy_open_channel_formula.py` (``../../examples/hydrology/plot_02_chezy_open_channel_formula.py``)
-     - 00:00.031
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_10_wetherill_concordia.py` (``../../examples/volcanology/plot_10_wetherill_concordia.py``)
-     - 00:00.030
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_14_morgan_hotspot_tracks.py` (``../../examples/plate_tectonics/plot_14_morgan_hotspot_tracks.py``)
-     - 00:00.030
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_03_boltwood_uranium_lead_ages.py` (``../../examples/volcanology/plot_03_boltwood_uranium_lead_ages.py``)
-     - 00:00.030
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_atmosphere_plot_13_bjerknes_forecasting_programme.py` (``../../examples/atmosphere/plot_13_bjerknes_forecasting_programme.py``)
-     - 00:00.030
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_10_sherman_unit_hydrograph.py` (``../../examples/hydrology/plot_10_sherman_unit_hydrograph.py``)
-     - 00:00.030
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_oceanography_plot_12_sverdrup_balance.py` (``../../examples/oceanography/plot_12_sverdrup_balance.py``)
-     - 00:00.030
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_seismology_plot_04_mohorovicic_discontinuity.py` (``../../examples/seismology/plot_04_mohorovicic_discontinuity.py``)
-     - 00:00.029
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_glaciology_plot_05_haskell_mantle_viscosity.py` (``../../examples/glaciology/plot_05_haskell_mantle_viscosity.py``)
-     - 00:00.029
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_oceanography_plot_09_ekman_spiral.py` (``../../examples/oceanography/plot_09_ekman_spiral.py``)
-     - 00:00.029
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_08_libby_radiocarbon.py` (``../../examples/volcanology/plot_08_libby_radiocarbon.py``)
-     - 00:00.028
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_oceanography_plot_03_gerstner_trochoidal_wave.py` (``../../examples/oceanography/plot_03_gerstner_trochoidal_wave.py``)
-     - 00:00.028
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_01_rayleigh_fractional_distillation.py` (``../../examples/volcanology/plot_01_rayleigh_fractional_distillation.py``)
-     - 00:00.028
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_climate_plot_13_charney_report_sensitivity.py` (``../../examples/climate/plot_13_charney_report_sensitivity.py``)
-     - 00:00.027
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_oceanography_plot_07_sandstrom_helland_hansen_dynamic_method.py` (``../../examples/oceanography/plot_07_sandstrom_helland_hansen_dynamic_method.py``)
-     - 00:00.027
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_glaciology_plot_11_dansgaard_isotope_thermometer.py` (``../../examples/glaciology/plot_11_dansgaard_isotope_thermometer.py``)
-     - 00:00.027
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_hydrology_plot_04_darcy_law.py` (``../../examples/hydrology/plot_04_darcy_law.py``)
-     - 00:00.027
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_13_walcott_lithospheric_flexure.py` (``../../examples/plate_tectonics/plot_13_walcott_lithospheric_flexure.py``)
-     - 00:00.026
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_oceanography_plot_05_challenger_soundings.py` (``../../examples/oceanography/plot_05_challenger_soundings.py``)
-     - 00:00.023
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_11_mckenzie_parker_plates_on_sphere.py` (``../../examples/plate_tectonics/plot_11_mckenzie_parker_plates_on_sphere.py``)
-     - 00:00.022
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_plate_tectonics_plot_17_nuvel1_euler_circuit.py` (``../../examples/plate_tectonics/plot_17_nuvel1_euler_circuit.py``)
-     - 00:00.022
      - 0.0

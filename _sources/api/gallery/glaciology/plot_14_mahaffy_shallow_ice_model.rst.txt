@@ -94,7 +94,7 @@ mountain glacier, here grown on a bare bed and then shown responding to a
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.741 seconds)
+   **Total running time of the script:** (0 minutes 2.427 seconds)
 
 
 .. _sphx_glr_download_api_gallery_glaciology_plot_14_mahaffy_shallow_ice_model.py:

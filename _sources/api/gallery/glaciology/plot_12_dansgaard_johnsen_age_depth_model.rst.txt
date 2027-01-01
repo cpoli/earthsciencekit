@@ -73,7 +73,7 @@ bed. Integrating its reciprocal gives the age, older at depth than in Nye's
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.096 seconds)
+   **Total running time of the script:** (0 minutes 0.431 seconds)
 
 
 .. _sphx_glr_download_api_gallery_glaciology_plot_12_dansgaard_johnsen_age_depth_model.py:
