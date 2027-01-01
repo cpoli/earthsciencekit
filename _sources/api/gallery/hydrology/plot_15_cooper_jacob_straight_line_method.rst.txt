@@ -74,7 +74,7 @@ recovers both from a synthetic pumping test.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.178 seconds)
+   **Total running time of the script:** (0 minutes 0.118 seconds)
 
 
 .. _sphx_glr_download_api_gallery_hydrology_plot_15_cooper_jacob_straight_line_method.py:

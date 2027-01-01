@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:05.344** total execution time for 17 files **from api/gallery/seismology**:
+**00:02.317** total execution time for 17 files **from api/gallery/seismology**:
 
 .. container::
 
@@ -32,54 +32,54 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
-   * - :ref:`sphx_glr_api_gallery_seismology_plot_15_aki_seismic_moment.py` (``plot_15_aki_seismic_moment.py``)
-     - 00:00.629
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_seismology_plot_08_zoeppritz_reflection.py` (``plot_08_zoeppritz_reflection.py``)
-     - 00:00.619
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_seismology_plot_09_richter_magnitude.py` (``plot_09_richter_magnitude.py``)
-     - 00:00.598
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_seismology_plot_12_gutenberg_richter_law.py` (``plot_12_gutenberg_richter_law.py``)
-     - 00:00.571
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_seismology_plot_06_love_waves.py` (``plot_06_love_waves.py``)
-     - 00:00.447
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_seismology_plot_11_jeffreys_bullen_travel_times.py` (``plot_11_jeffreys_bullen_travel_times.py``)
-     - 00:00.378
+   * - :ref:`sphx_glr_api_gallery_seismology_plot_14_knopoff_q.py` (``plot_14_knopoff_q.py``)
+     - 00:00.270
      - 0.0
    * - :ref:`sphx_glr_api_gallery_seismology_plot_03_omori_aftershock_decay.py` (``plot_03_omori_aftershock_decay.py``)
-     - 00:00.366
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_seismology_plot_05_reid_elastic_rebound.py` (``plot_05_reid_elastic_rebound.py``)
-     - 00:00.358
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_seismology_plot_14_knopoff_q.py` (``plot_14_knopoff_q.py``)
-     - 00:00.281
+     - 00:00.241
      - 0.0
    * - :ref:`sphx_glr_api_gallery_seismology_plot_13_ricker_wavelet.py` (``plot_13_ricker_wavelet.py``)
-     - 00:00.254
+     - 00:00.204
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_seismology_plot_16_hanks_kanamori_moment_magnitude.py` (``plot_16_hanks_kanamori_moment_magnitude.py``)
-     - 00:00.207
+   * - :ref:`sphx_glr_api_gallery_seismology_plot_12_gutenberg_richter_law.py` (``plot_12_gutenberg_richter_law.py``)
+     - 00:00.199
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_seismology_plot_11_jeffreys_bullen_travel_times.py` (``plot_11_jeffreys_bullen_travel_times.py``)
+     - 00:00.185
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_seismology_plot_09_richter_magnitude.py` (``plot_09_richter_magnitude.py``)
+     - 00:00.168
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_seismology_plot_15_aki_seismic_moment.py` (``plot_15_aki_seismic_moment.py``)
+     - 00:00.148
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_seismology_plot_05_reid_elastic_rebound.py` (``plot_05_reid_elastic_rebound.py``)
+     - 00:00.137
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_seismology_plot_08_zoeppritz_reflection.py` (``plot_08_zoeppritz_reflection.py``)
+     - 00:00.130
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_seismology_plot_06_love_waves.py` (``plot_06_love_waves.py``)
+     - 00:00.103
      - 0.0
    * - :ref:`sphx_glr_api_gallery_seismology_plot_17_prem_travel_time.py` (``plot_17_prem_travel_time.py``)
-     - 00:00.191
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_seismology_plot_02_rayleigh_surface_waves.py` (``plot_02_rayleigh_surface_waves.py``)
-     - 00:00.164
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_seismology_plot_04_mohorovicic_discontinuity.py` (``plot_04_mohorovicic_discontinuity.py``)
-     - 00:00.127
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_seismology_plot_07_gutenberg_core_shadow.py` (``plot_07_gutenberg_core_shadow.py``)
-     - 00:00.066
+     - 00:00.090
      - 0.0
    * - :ref:`sphx_glr_api_gallery_seismology_plot_01_poisson_two_elastic_waves.py` (``plot_01_poisson_two_elastic_waves.py``)
-     - 00:00.058
+     - 00:00.079
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_seismology_plot_07_gutenberg_core_shadow.py` (``plot_07_gutenberg_core_shadow.py``)
+     - 00:00.077
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_seismology_plot_04_mohorovicic_discontinuity.py` (``plot_04_mohorovicic_discontinuity.py``)
+     - 00:00.073
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_seismology_plot_16_hanks_kanamori_moment_magnitude.py` (``plot_16_hanks_kanamori_moment_magnitude.py``)
+     - 00:00.072
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_seismology_plot_02_rayleigh_surface_waves.py` (``plot_02_rayleigh_surface_waves.py``)
+     - 00:00.072
      - 0.0
    * - :ref:`sphx_glr_api_gallery_seismology_plot_10_lehmann_inner_core.py` (``plot_10_lehmann_inner_core.py``)
-     - 00:00.031
+     - 00:00.068
      - 0.0

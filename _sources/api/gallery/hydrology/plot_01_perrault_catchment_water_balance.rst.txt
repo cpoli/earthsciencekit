@@ -73,7 +73,7 @@ falls in summer and returns to its starting value.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.071 seconds)
+   **Total running time of the script:** (0 minutes 0.085 seconds)
 
 
 .. _sphx_glr_download_api_gallery_hydrology_plot_01_perrault_catchment_water_balance.py:

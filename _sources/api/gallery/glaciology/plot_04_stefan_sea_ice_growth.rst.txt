@@ -69,7 +69,7 @@ twice the ice. The example integrates a synthetic Arctic winter.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.048 seconds)
+   **Total running time of the script:** (0 minutes 0.075 seconds)
 
 
 .. _sphx_glr_download_api_gallery_glaciology_plot_04_stefan_sea_ice_growth.py:

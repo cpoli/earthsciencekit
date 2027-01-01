@@ -74,7 +74,7 @@ slope gives the age and whose intercept gives the initial ratio.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.116 seconds)
+   **Total running time of the script:** (0 minutes 0.073 seconds)
 
 
 .. _sphx_glr_download_api_gallery_volcanology_plot_14_nicolaysen_isochron.py:

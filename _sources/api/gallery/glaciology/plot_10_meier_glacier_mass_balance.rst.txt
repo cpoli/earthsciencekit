@@ -79,7 +79,7 @@ valley glacier leaves about 60% of its area in the accumulation zone.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.546 seconds)
+   **Total running time of the script:** (0 minutes 0.255 seconds)
 
 
 .. _sphx_glr_download_api_gallery_glaciology_plot_10_meier_glacier_mass_balance.py:

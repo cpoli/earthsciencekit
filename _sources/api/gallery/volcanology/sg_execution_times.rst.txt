@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:04.071** total execution time for 18 files **from api/gallery/volcanology**:
+**00:02.559** total execution time for 18 files **from api/gallery/volcanology**:
 
 .. container::
 
@@ -33,56 +33,56 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_volcanology_plot_13_scriven_bubble_growth.py` (``plot_13_scriven_bubble_growth.py``)
-     - 00:00.938
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_16_wilson_sparks_eruption_columns.py` (``plot_16_wilson_sparks_eruption_columns.py``)
-     - 00:00.406
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_02_rutherford_soddy_decay_law.py` (``plot_02_rutherford_soddy_decay_law.py``)
-     - 00:00.378
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_11_morton_taylor_turner_buoyant_plumes.py` (``plot_11_morton_taylor_turner_buoyant_plumes.py``)
-     - 00:00.369
+     - 00:00.528
      - 0.0
    * - :ref:`sphx_glr_api_gallery_volcanology_plot_17_wilson_head_dike_ascent.py` (``plot_17_wilson_head_dike_ascent.py``)
-     - 00:00.337
+     - 00:00.256
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_15_shaw_magma_viscosity.py` (``plot_15_shaw_magma_viscosity.py``)
-     - 00:00.250
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_02_rutherford_soddy_decay_law.py` (``plot_02_rutherford_soddy_decay_law.py``)
+     - 00:00.191
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_05_bowen_reaction_series.py` (``plot_05_bowen_reaction_series.py``)
-     - 00:00.224
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_16_wilson_sparks_eruption_columns.py` (``plot_16_wilson_sparks_eruption_columns.py``)
+     - 00:00.189
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_07_urey_isotope_paleothermometer.py` (``plot_07_urey_isotope_paleothermometer.py``)
-     - 00:00.201
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_18_newhall_self_volcanic_explosivity_index.py` (``plot_18_newhall_self_volcanic_explosivity_index.py``)
-     - 00:00.171
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_11_morton_taylor_turner_buoyant_plumes.py` (``plot_11_morton_taylor_turner_buoyant_plumes.py``)
+     - 00:00.179
      - 0.0
    * - :ref:`sphx_glr_api_gallery_volcanology_plot_06_goldschmidt_ionic_substitution.py` (``plot_06_goldschmidt_ionic_substitution.py``)
-     - 00:00.162
+     - 00:00.175
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_09_patterson_age_of_the_earth.py` (``plot_09_patterson_age_of_the_earth.py``)
-     - 00:00.123
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_07_urey_isotope_paleothermometer.py` (``plot_07_urey_isotope_paleothermometer.py``)
+     - 00:00.154
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_14_nicolaysen_isochron.py` (``plot_14_nicolaysen_isochron.py``)
-     - 00:00.116
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_15_shaw_magma_viscosity.py` (``plot_15_shaw_magma_viscosity.py``)
+     - 00:00.121
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_03_boltwood_uranium_lead_ages.py` (``plot_03_boltwood_uranium_lead_ages.py``)
-     - 00:00.111
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_08_libby_radiocarbon.py` (``plot_08_libby_radiocarbon.py``)
-     - 00:00.073
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_05_bowen_reaction_series.py` (``plot_05_bowen_reaction_series.py``)
+     - 00:00.104
      - 0.0
    * - :ref:`sphx_glr_api_gallery_volcanology_plot_04_holmes_age_of_the_earth.py` (``plot_04_holmes_age_of_the_earth.py``)
-     - 00:00.064
+     - 00:00.096
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_10_wetherill_concordia.py` (``plot_10_wetherill_concordia.py``)
-     - 00:00.059
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_03_boltwood_uranium_lead_ages.py` (``plot_03_boltwood_uranium_lead_ages.py``)
+     - 00:00.080
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_volcanology_plot_12_mogi_point_source.py` (``plot_12_mogi_point_source.py``)
-     - 00:00.049
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_18_newhall_self_volcanic_explosivity_index.py` (``plot_18_newhall_self_volcanic_explosivity_index.py``)
+     - 00:00.078
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_14_nicolaysen_isochron.py` (``plot_14_nicolaysen_isochron.py``)
+     - 00:00.073
      - 0.0
    * - :ref:`sphx_glr_api_gallery_volcanology_plot_01_rayleigh_fractional_distillation.py` (``plot_01_rayleigh_fractional_distillation.py``)
-     - 00:00.039
+     - 00:00.071
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_10_wetherill_concordia.py` (``plot_10_wetherill_concordia.py``)
+     - 00:00.069
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_08_libby_radiocarbon.py` (``plot_08_libby_radiocarbon.py``)
+     - 00:00.068
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_09_patterson_age_of_the_earth.py` (``plot_09_patterson_age_of_the_earth.py``)
+     - 00:00.065
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_volcanology_plot_12_mogi_point_source.py` (``plot_12_mogi_point_source.py``)
+     - 00:00.062
      - 0.0

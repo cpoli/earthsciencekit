@@ -99,7 +99,7 @@ flow line the surface mass balance changes sign at the equilibrium line.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.281 seconds)
+   **Total running time of the script:** (0 minutes 0.167 seconds)
 
 
 .. _sphx_glr_download_api_gallery_glaciology_plot_17_reeh_positive_degree_day_melt.py:

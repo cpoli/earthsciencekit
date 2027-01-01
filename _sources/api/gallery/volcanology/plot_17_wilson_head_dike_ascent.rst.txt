@@ -77,7 +77,7 @@ a metre wide rises at metres per second; a viscous rhyolite barely moves.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.337 seconds)
+   **Total running time of the script:** (0 minutes 0.256 seconds)
 
 
 .. _sphx_glr_download_api_gallery_volcanology_plot_17_wilson_head_dike_ascent.py:

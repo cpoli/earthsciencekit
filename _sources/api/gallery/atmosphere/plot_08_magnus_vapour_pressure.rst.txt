@@ -81,7 +81,7 @@ give the 6-7% increase per kelvin that makes warm air hold so much more water.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.160 seconds)
+   **Total running time of the script:** (0 minutes 0.132 seconds)
 
 
 .. _sphx_glr_download_api_gallery_atmosphere_plot_08_magnus_vapour_pressure.py:

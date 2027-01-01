@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2027-01-01T07:12:52.330975Z",
+      "created": "2027-01-01T11:48:16.415760Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2027-01-01T07:12:52.331047Z",
+      "last_modified": "2027-01-01T11:48:16.415760Z",
       "mimetype": null,
       "name": "jupyterlite_contents",
       "path": "jupyterlite_contents",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2027-01-01T07:11:31.015680Z",
+      "created": "2027-01-01T11:48:16.444382Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2027-01-01T07:11:31.015680Z",
+      "last_modified": "2027-01-01T11:47:33.945230Z",
       "mimetype": null,
       "name": "quickstart.ipynb",
       "path": "quickstart.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2027-01-01T07:12:52.330878Z",
+  "created": "2027-01-01T11:48:16.444228Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2027-01-01T07:12:52.425476Z",
+  "last_modified": "2027-01-01T11:48:16.444228Z",
   "mimetype": null,
   "name": "",
   "path": "",

@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:08.224** total execution time for 18 files **from api/gallery/glaciology**:
+**00:04.154** total execution time for 18 files **from api/gallery/glaciology**:
 
 .. container::
 
@@ -33,56 +33,56 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_glaciology_plot_14_mahaffy_shallow_ice_model.py` (``plot_14_mahaffy_shallow_ice_model.py``)
-     - 00:02.427
+     - 00:01.200
      - 0.0
    * - :ref:`sphx_glr_api_gallery_glaciology_plot_01_agassiz_ice_age.py` (``plot_01_agassiz_ice_age.py``)
-     - 00:01.085
+     - 00:00.537
      - 0.0
    * - :ref:`sphx_glr_api_gallery_glaciology_plot_07_glen_flow_law.py` (``plot_07_glen_flow_law.py``)
-     - 00:00.864
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_glaciology_plot_15_herron_langway_firn_densification.py` (``plot_15_herron_langway_firn_densification.py``)
-     - 00:00.806
+     - 00:00.372
      - 0.0
    * - :ref:`sphx_glr_api_gallery_glaciology_plot_10_meier_glacier_mass_balance.py` (``plot_10_meier_glacier_mass_balance.py``)
-     - 00:00.546
+     - 00:00.255
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_glaciology_plot_12_dansgaard_johnsen_age_depth_model.py` (``plot_12_dansgaard_johnsen_age_depth_model.py``)
-     - 00:00.431
+   * - :ref:`sphx_glr_api_gallery_glaciology_plot_15_herron_langway_firn_densification.py` (``plot_15_herron_langway_firn_densification.py``)
+     - 00:00.238
      - 0.0
    * - :ref:`sphx_glr_api_gallery_glaciology_plot_16_barnola_vostok_co2_record.py` (``plot_16_barnola_vostok_co2_record.py``)
-     - 00:00.412
+     - 00:00.223
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_glaciology_plot_12_dansgaard_johnsen_age_depth_model.py` (``plot_12_dansgaard_johnsen_age_depth_model.py``)
+     - 00:00.219
      - 0.0
    * - :ref:`sphx_glr_api_gallery_glaciology_plot_17_reeh_positive_degree_day_melt.py` (``plot_17_reeh_positive_degree_day_melt.py``)
-     - 00:00.281
+     - 00:00.167
      - 0.0
    * - :ref:`sphx_glr_api_gallery_glaciology_plot_18_schoof_grounding_line_flux.py` (``plot_18_schoof_grounding_line_flux.py``)
-     - 00:00.269
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_glaciology_plot_13_weertman_marine_ice_sheet_instability.py` (``plot_13_weertman_marine_ice_sheet_instability.py``)
-     - 00:00.211
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_glaciology_plot_05_haskell_mantle_viscosity.py` (``plot_05_haskell_mantle_viscosity.py``)
-     - 00:00.189
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_glaciology_plot_11_dansgaard_isotope_thermometer.py` (``plot_11_dansgaard_isotope_thermometer.py``)
-     - 00:00.155
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_glaciology_plot_02_forbes_viscous_glacier_flow.py` (``plot_02_forbes_viscous_glacier_flow.py``)
-     - 00:00.151
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_glaciology_plot_03_jamieson_glacial_isostasy.py` (``plot_03_jamieson_glacial_isostasy.py``)
-     - 00:00.151
+     - 00:00.159
      - 0.0
    * - :ref:`sphx_glr_api_gallery_glaciology_plot_08_nye_crevasse_depth.py` (``plot_08_nye_crevasse_depth.py``)
-     - 00:00.094
+     - 00:00.149
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_glaciology_plot_13_weertman_marine_ice_sheet_instability.py` (``plot_13_weertman_marine_ice_sheet_instability.py``)
+     - 00:00.116
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_glaciology_plot_03_jamieson_glacial_isostasy.py` (``plot_03_jamieson_glacial_isostasy.py``)
+     - 00:00.084
      - 0.0
    * - :ref:`sphx_glr_api_gallery_glaciology_plot_06_nye_perfectly_plastic_ice_sheet.py` (``plot_06_nye_perfectly_plastic_ice_sheet.py``)
-     - 00:00.071
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_glaciology_plot_04_stefan_sea_ice_growth.py` (``plot_04_stefan_sea_ice_growth.py``)
-     - 00:00.048
+     - 00:00.082
      - 0.0
    * - :ref:`sphx_glr_api_gallery_glaciology_plot_09_weertman_sliding_law.py` (``plot_09_weertman_sliding_law.py``)
-     - 00:00.032
+     - 00:00.078
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_glaciology_plot_04_stefan_sea_ice_growth.py` (``plot_04_stefan_sea_ice_growth.py``)
+     - 00:00.075
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_glaciology_plot_02_forbes_viscous_glacier_flow.py` (``plot_02_forbes_viscous_glacier_flow.py``)
+     - 00:00.072
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_glaciology_plot_11_dansgaard_isotope_thermometer.py` (``plot_11_dansgaard_isotope_thermometer.py``)
+     - 00:00.068
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_glaciology_plot_05_haskell_mantle_viscosity.py` (``plot_05_haskell_mantle_viscosity.py``)
+     - 00:00.060
      - 0.0

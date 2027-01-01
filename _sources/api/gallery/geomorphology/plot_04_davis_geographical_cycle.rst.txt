@@ -87,7 +87,7 @@ rock must be removed than the mean elevation loses.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.972 seconds)
+   **Total running time of the script:** (0 minutes 0.373 seconds)
 
 
 .. _sphx_glr_download_api_gallery_geomorphology_plot_04_davis_geographical_cycle.py:
