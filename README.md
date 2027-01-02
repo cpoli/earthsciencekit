@@ -158,7 +158,7 @@ python -m build
 
 Tests include independent analytic solutions, conservation balances,
 limiting cases and invalid-input contracts, and treat every warning as an
-error. CI runs them on Python 3.10-3.14, and again on Python 3.10 at the
+error. CI runs them on Python 3.10 and 3.15, and again on Python 3.10 at the
 exact dependency floors. See [CONTRIBUTING.md](CONTRIBUTING.md) before
 opening a PR.
 

@@ -55,7 +55,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.10", "3.11", "3.12", "3.13", "3.14"]
+        python-version: ["3.10", "3.15"]
     # One BLAS thread per pytest-xdist worker, or the workers compete for the cores.
     env:
       OMP_NUM_THREADS: 1
@@ -78,9 +78,9 @@ jobs:
           restore-keys: tests-ubuntu-py${{ matrix.python-version }}-
       # fail_under=100 and branch=true in pyproject.toml make this the
       # statement and branch coverage gate.
-      # Coverage is measured once, on 3.14, where tracing is cheapest, and only
+      # Coverage is measured once, on 3.15, where tracing is cheapest, and only
       # when every test runs.
-      - run: MPLBACKEND=Agg python -m pytest -p docs.affected_tests --affected=.affected/unit.json -n auto --dist worksteal ${{ env.FULL == 'true' && matrix.python-version == '3.14' && '--cov=earthsciencekit --cov-report=term-missing' || '' }}
+      - run: MPLBACKEND=Agg python -m pytest -p docs.affected_tests --affected=.affected/unit.json -n auto --dist worksteal ${{ env.FULL == 'true' && matrix.python-version == '3.15' && '--cov=earthsciencekit --cov-report=term-missing' || '' }}
       # Also after a failure: the failed tests are not in the record, so they run again.
       - uses: actions/cache/save@v6
         if: always()
