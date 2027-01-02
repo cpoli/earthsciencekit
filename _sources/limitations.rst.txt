@@ -81,4 +81,4 @@ unit metadata. Algebraic broadcasting can allocate large arrays; callers manage
 memory. The shared tolerance wrapper uses scalar tolerances. Python 3.14 with
 current NumPy, SciPy and Matplotlib, and Python 3.10 with the minimum supported
 versions (NumPy 1.24, SciPy 1.10, Matplotlib 3.6), are the locally verified
-runtimes; CI runs Python 3.10-3.14 and the same minimum-version job.
+runtimes; CI runs Python 3.10 and 3.15 and the same minimum-version job.
